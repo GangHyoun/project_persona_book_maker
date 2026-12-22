@@ -3095,21 +3095,6 @@
         "skillId": "maeigaon",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "foul_stench",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "ailment_hunter",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "cursed_bloodline",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -3123,7 +3108,12 @@
     "location": {
       "area": "Sheriruth / Da'at",
       "floor": "L7-9. 11-13 (after Palace 7) / All"
-    }
+    },
+    "inheritanceTraitIds": [
+      "foul_stench",
+      "ailment_hunter",
+      "cursed_bloodline"
+    ]
   },
   {
     "id": "cu_chulainn",
@@ -3778,21 +3768,6 @@
         "skillId": "eigaon",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "frigid_bloodline",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "wind_bloodline",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "psychic_bloodline",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -3806,7 +3781,12 @@
     "location": {
       "area": "Sheriruth",
       "floor": "L7-9, 11-13 (after Palace 7)"
-    }
+    },
+    "inheritanceTraitIds": [
+      "frigid_bloodline",
+      "wind_bloodline",
+      "psychic_bloodline"
+    ]
   },
   {
     "id": "fafnir",
@@ -5116,21 +5096,6 @@
         "skillId": "fast_heal",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "internal_hypnosis",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "striking_weight",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "retaliating_body",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -5144,7 +5109,12 @@
     "location": {
       "area": "Sheriruth",
       "floor": "L7-9. 11-13 (after Palace 7)"
-    }
+    },
+    "inheritanceTraitIds": [
+      "internal_hypnosis",
+      "striking_weight",
+      "retaliating_body"
+    ]
   },
   {
     "id": "horus",
@@ -6510,21 +6480,6 @@
         "skillId": "dodge_curse",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "crisis_control",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "bloodstained_eyes",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "rare_antibody",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -6538,7 +6493,12 @@
     "location": {
       "area": "Adyeshach",
       "floor": "L1-4, 6-8, 10-12"
-    }
+    },
+    "inheritanceTraitIds": [
+      "crisis_control",
+      "bloodstained_eyes",
+      "rare_antibody"
+    ]
   },
   {
     "id": "kohryu",
@@ -10268,21 +10228,6 @@
         "skillId": "demonic_decree",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "immunity",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "mouth_of_savoring",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "blessed_bloodline",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -10292,7 +10237,12 @@
       "maxConfidant": false,
       "afterJanuary12": false,
       "newGamePlus": false
-    }
+    },
+    "inheritanceTraitIds": [
+      "immunity",
+      "mouth_of_savoring",
+      "blessed_bloodline"
+    ]
   },
   {
     "id": "orlov",
@@ -10360,21 +10310,6 @@
         "skillId": "maeiga",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "heated_bloodline",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "electric_bloodline",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "atomic_bloodline",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -10388,7 +10323,12 @@
     "location": {
       "area": "Sheriruth",
       "floor": "Any (before Palace 7) / L1-5 (after Palace 7)"
-    }
+    },
+    "inheritanceTraitIds": [
+      "heated_bloodline",
+      "electric_bloodline",
+      "atomic_bloodline"
+    ]
   },
   {
     "id": "orobas",
@@ -11322,21 +11262,6 @@
         "skillId": "sukunda",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "potent_hypnosis",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "relief_bloodline",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "savior_bloodline",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -11350,7 +11275,12 @@
     "location": {
       "area": "Kaitul",
       "floor": "L1-5, 7-9"
-    }
+    },
+    "inheritanceTraitIds": [
+      "potent_hypnosis",
+      "relief_bloodline",
+      "savior_bloodline"
+    ]
   },
   {
     "id": "quetzalcoatl",
@@ -11853,21 +11783,6 @@
         "skillId": "maeiha",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "mighty_gaze",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "skillful_technique",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "skillful_combo",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -11881,7 +11796,12 @@
     "location": {
       "area": "Qimranut / Aiyatsbus / Chemdah",
       "floor": "Any / L1-3, 5 & 6 / L1-4, 6 & 7"
-    }
+    },
+    "inheritanceTraitIds": [
+      "mighty_gaze",
+      "skillful_technique",
+      "skillful_combo"
+    ]
   },
   {
     "id": "saki_mitama",
@@ -13243,21 +13163,6 @@
         "skillId": "eiga",
         "learnLevel": null,
         "initial": true
-      },
-      {
-        "skillId": "relentless",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "gluttonmouth",
-        "learnLevel": null,
-        "initial": true
-      },
-      {
-        "skillId": "intense_focus",
-        "learnLevel": null,
-        "initial": true
       }
     ],
     "dlcGroupId": null,
@@ -13271,7 +13176,12 @@
     "location": {
       "area": "Akzeriyyuth",
       "floor": "L1-3, 5-7, 9-11"
-    }
+    },
+    "inheritanceTraitIds": [
+      "relentless",
+      "gluttonmouth",
+      "intense_focus"
+    ]
   },
   {
     "id": "succubus",

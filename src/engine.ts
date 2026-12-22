@@ -3,11 +3,12 @@ import nameData from './data/p5r/names.ko.candidates.json'
 import skillData from './data/p5r/skills.json'
 import traitData from './data/p5r/traits.json'
 import ruleData from './data/p5r/fusion-rules.json'
+import koreanLabels from './data/p5r/labels.ko.json'
 
 export type Persona = {
   id: string; nameEn: string; arcanaId: string; baseLevel: number
   stats: Record<string, number>; affinities: Record<string, string>
-  traitId: string | null; inheritanceType: string | null
+  traitId: string | null; inheritanceType: string | null; inheritanceTraitIds?: string[]
   skills: { skillId: string; learnLevel: number | null; initial: boolean }[]
   dlcGroupId: string | null; specialFusion: boolean; treasureDemon: boolean
 }
@@ -16,6 +17,10 @@ export const byId = new Map(personas.map(p => [p.id, p]))
 export const korean = new Map(nameData.personas.map(p => [p.id, p.nameKo]))
 export const skills = new Map(skillData.map(p => [p.id, p.nameEn]))
 export const traits = new Map(traitData.map(p => [p.id, p.nameEn]))
+const skillLabels: Record<string,string> = koreanLabels.skills
+const traitLabels: Record<string,string> = koreanLabels.traits
+export const skillName = (id: string) => skillLabels[id] || skills.get(id) || id
+export const traitName = (id: string) => traitLabels[id] || traits.get(id) || id
 export const nameOf = (p: Persona) => korean.get(p.id) || p.nameEn
 export const arcanaNames: Record<string, string> = {
   fool:'광대', magician:'마법사', priestess:'여법황', empress:'여황제', emperor:'황제',
