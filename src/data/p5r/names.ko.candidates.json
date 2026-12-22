@@ -108,7 +108,7 @@
       "id": "asura",
       "nameEn": "Asura",
       "nameKo": "아수라왕",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "atavaka",
@@ -132,13 +132,13 @@
       "id": "baal",
       "nameEn": "Baal",
       "nameKo": "바알",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "baphomet",
       "nameEn": "Baphomet",
       "nameKo": "바포멧",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "barong",
@@ -168,7 +168,7 @@
       "id": "berith",
       "nameEn": "Berith",
       "nameKo": "베리스",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "bicorn",
@@ -204,7 +204,7 @@
       "id": "bugs",
       "nameEn": "Bugs",
       "nameKo": "벅스",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "byakhee",
@@ -228,7 +228,7 @@
       "id": "cerberus",
       "nameEn": "Cerberus",
       "nameKo": "케르베로스",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "chernobog",
@@ -240,7 +240,7 @@
       "id": "chi_you",
       "nameEn": "Chi You",
       "nameKo": "치우",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "chimera",
@@ -252,7 +252,7 @@
       "id": "choronzon",
       "nameEn": "Choronzon",
       "nameKo": "코론존",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "clotho",
@@ -264,7 +264,7 @@
       "id": "crystal_skull",
       "nameEn": "Crystal Skull",
       "nameKo": "수정 해골",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "cu_chulainn",
@@ -288,7 +288,7 @@
       "id": "dakini",
       "nameEn": "Dakini",
       "nameKo": "다키니",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "decarabia",
@@ -318,7 +318,7 @@
       "id": "emperor_s_amulet",
       "nameEn": "Emperor's Amulet",
       "nameKo": "대제의 호부",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "fafnir",
@@ -330,7 +330,7 @@
       "id": "flauros",
       "nameEn": "Flauros",
       "nameKo": "플라로우스",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "forneus",
@@ -414,7 +414,7 @@
       "id": "hell_biker",
       "nameEn": "Hell Biker",
       "nameKo": "헬즈 엔젤",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "high_pixie",
@@ -426,7 +426,7 @@
       "id": "hope_diamond",
       "nameEn": "Hope Diamond",
       "nameKo": "호프 다이아몬드",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "horus",
@@ -468,13 +468,13 @@
       "id": "isis",
       "nameEn": "Isis",
       "nameKo": "이시스",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "jack_frost",
       "nameEn": "Jack Frost",
       "nameKo": "잭 프로스트",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "jack_o_lantern",
@@ -540,19 +540,19 @@
       "id": "koh_i_noor",
       "nameEn": "Koh-i-Noor",
       "nameKo": "코이누르",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "kohryu",
       "nameEn": "Kohryu",
       "nameKo": "황룡",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "koppa_tengu",
       "nameEn": "Koppa Tengu",
       "nameKo": "콧파텐구",
-      "reviewStatus": "user_verified"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "koropokkuru",
@@ -636,13 +636,13 @@
       "id": "loa",
       "nameEn": "Loa",
       "nameKo": "로아",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "lucifer",
       "nameEn": "Lucifer",
       "nameKo": "루시퍼",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "macabre",
@@ -696,13 +696,13 @@
       "id": "metatron",
       "nameEn": "Metatron",
       "nameKo": "메타트론",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "michael",
       "nameEn": "Michael",
       "nameKo": "미카엘",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "mishaguji",
@@ -774,7 +774,7 @@
       "id": "neko_shogun",
       "nameEn": "Neko Shogun",
       "nameKo": "네코쇼군",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "nekomata",
@@ -816,7 +816,7 @@
       "id": "odin",
       "nameEn": "Odin",
       "nameKo": "오딘",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "okuninushi",
@@ -828,7 +828,7 @@
       "id": "ongyo_ki",
       "nameEn": "Ongyo-Ki",
       "nameKo": "온교우키",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "oni",
@@ -846,13 +846,13 @@
       "id": "orichalcum",
       "nameEn": "Orichalcum",
       "nameKo": "오리할콘",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "orlov",
       "nameEn": "Orlov",
       "nameKo": "오를로프",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "orobas",
@@ -930,7 +930,7 @@
       "id": "queen_s_necklace",
       "nameEn": "Queen's Necklace",
       "nameKo": "여왕의 목걸이",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "quetzalcoatl",
@@ -954,7 +954,7 @@
       "id": "rangda",
       "nameEn": "Rangda",
       "nameKo": "랑다",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "raphael",
@@ -972,7 +972,7 @@
       "id": "regent",
       "nameEn": "Regent",
       "nameKo": "리젠트",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "saki_mitama",
@@ -1032,7 +1032,7 @@
       "id": "seth",
       "nameEn": "Seth",
       "nameKo": "세트",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "shiisaa",
@@ -1080,13 +1080,13 @@
       "id": "sraosha",
       "nameEn": "Sraosha",
       "nameKo": "스라오샤",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "stone_of_scone",
       "nameEn": "Stone of Scone",
       "nameKo": "스콘의 돌",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "succubus",
@@ -1128,7 +1128,7 @@
       "id": "tam_lin",
       "nameEn": "Tam Lin",
       "nameKo": "탐린",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "thor",
@@ -1164,7 +1164,7 @@
       "id": "trumpeter",
       "nameEn": "Trumpeter",
       "nameKo": "트럼페터",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "unicorn",
@@ -1188,7 +1188,7 @@
       "id": "vasuki",
       "nameEn": "Vasuki",
       "nameKo": "바스키",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "vishnu",
@@ -1230,7 +1230,7 @@
       "id": "yoshitsune",
       "nameEn": "Yoshitsune",
       "nameKo": "요시츠네",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "yurlungur",
@@ -1302,7 +1302,7 @@
       "id": "izanagi_no_okami",
       "nameEn": "Izanagi-no-Okami",
       "nameKo": "이자나기오오카미",
-      "reviewStatus": "candidate"
+      "reviewStatus": "screenshot_verified"
     },
     {
       "id": "izanagi_no_okami_picaro",
