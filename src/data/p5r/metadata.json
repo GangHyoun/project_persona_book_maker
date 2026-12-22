@@ -1,0 +1,28 @@
+{
+  "game": "p5r",
+  "schemaVersion": 1,
+  "dataVersion": "1.0.0",
+  "source": {
+    "repository": "https://github.com/chinhodado/persona5_calculator",
+    "license": "Apache-2.0",
+    "files": [
+      "data/PersonaDataRoyal.ts",
+      "data/SkillDataRoyal.ts",
+      "data/Data5Royal.ts",
+      "src/DataUtil.ts"
+    ],
+    "blobShas": {
+      "personas": "f9ab3d33f9feee98cd0f55aa1ce887fabaf74aac",
+      "skills": "8f5fbc552521266c987e9323c21757362ba5b815",
+      "rules": "396f3fafbeb347cd44517c3c221f8f08e91c27c2"
+    }
+  },
+  "notes": [
+    "Community data; verify against game before production.",
+    "English names only. Descriptions, images and story text omitted pending rights review.",
+    "DLC groups follow upstream grouping and are not necessarily store bundles.",
+    "Affinity codes: wk weak, - neutral, rs resist, nu null, rp repel, ab absorb.",
+    "Inheritance matrix retains upstream row and column order; confirm mapping with upstream engine.",
+    "Unlock flags are partial. Requests and Korean names are not included."
+  ]
+}

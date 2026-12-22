@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ailment_hunter",
+    "nameEn": "Ailment Hunter",
+    "uniqueToName": null
+  },
+  {
+    "id": "allure_of_wisdom",
+    "nameEn": "Allure of Wisdom",
+    "uniqueToName": null
+  },
+  {
+    "id": "atomic_bloodline",
+    "nameEn": "Atomic Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "atomic_hellscape",
+    "nameEn": "Atomic Hellscape",
+    "uniqueToName": null
+  },
+  {
+    "id": "ave_maria",
+    "nameEn": "Ave Maria",
+    "uniqueToName": null
+  },
+  {
+    "id": "bargain_bolts",
+    "nameEn": "Bargain Bolts",
+    "uniqueToName": null
+  },
+  {
+    "id": "blessed_bloodline",
+    "nameEn": "Blessed Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "bloodstained_eyes",
+    "nameEn": "Bloodstained Eyes",
+    "uniqueToName": null
+  },
+  {
+    "id": "bolstering_force",
+    "nameEn": "Bolstering Force",
+    "uniqueToName": "Tsukiyomi"
+  },
+  {
+    "id": "chi_you_s_blessing",
+    "nameEn": "Chi You's Blessing",
+    "uniqueToName": null
+  },
+  {
+    "id": "circle_of_sadness",
+    "nameEn": "Circle of Sadness",
+    "uniqueToName": "Orpheus"
+  },
+  {
+    "id": "cocytus",
+    "nameEn": "Cocytus",
+    "uniqueToName": null
+  },
+  {
+    "id": "cold_blooded",
+    "nameEn": "Cold-Blooded",
+    "uniqueToName": null
+  },
+  {
+    "id": "cool_customer",
+    "nameEn": "Cool Customer",
+    "uniqueToName": "Lucy"
+  },
+  {
+    "id": "country_maker",
+    "nameEn": "Country Maker",
+    "uniqueToName": "Izanagi-no-Okami"
+  },
+  {
+    "id": "crisis_control",
+    "nameEn": "Crisis Control",
+    "uniqueToName": null
+  },
+  {
+    "id": "cursed_bloodline",
+    "nameEn": "Cursed Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "deathly_illness",
+    "nameEn": "Deathly Illness",
+    "uniqueToName": null
+  },
+  {
+    "id": "demon_s_bite",
+    "nameEn": "Demon's Bite",
+    "uniqueToName": null
+  },
+  {
+    "id": "draining_mouth",
+    "nameEn": "Draining Mouth",
+    "uniqueToName": null
+  },
+  {
+    "id": "drunken_passion",
+    "nameEn": "Drunken Passion",
+    "uniqueToName": null
+  },
+  {
+    "id": "eccentric_temper",
+    "nameEn": "Eccentric Temper",
+    "uniqueToName": "William"
+  },
+  {
+    "id": "electric_bloodline",
+    "nameEn": "Electric Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "explosive_scheme",
+    "nameEn": "Explosive Scheme",
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "foul_odor",
+    "nameEn": "Foul Odor",
+    "uniqueToName": null
+  },
+  {
+    "id": "foul_stench",
+    "nameEn": "Foul Stench",
+    "uniqueToName": null
+  },
+  {
+    "id": "frenzied_bull",
+    "nameEn": "Frenzied Bull",
+    "uniqueToName": "Asterius"
+  },
+  {
+    "id": "frigid_bloodline",
+    "nameEn": "Frigid Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "gaia_blessing",
+    "nameEn": "Gaia Blessing",
+    "uniqueToName": "Agnes"
+  },
+  {
+    "id": "gaia_pact",
+    "nameEn": "Gaia Pact",
+    "uniqueToName": "Johanna"
+  },
+  {
+    "id": "ghost_nest",
+    "nameEn": "Ghost Nest",
+    "uniqueToName": null
+  },
+  {
+    "id": "gloomy_child",
+    "nameEn": "Gloomy Child",
+    "uniqueToName": null
+  },
+  {
+    "id": "gluttonmouth",
+    "nameEn": "Gluttonmouth",
+    "uniqueToName": null
+  },
+  {
+    "id": "god_maker",
+    "nameEn": "God Maker",
+    "uniqueToName": "Izanagi"
+  },
+  {
+    "id": "grace_of_mother",
+    "nameEn": "Grace of Mother",
+    "uniqueToName": null
+  },
+  {
+    "id": "grace_of_the_olive",
+    "nameEn": "Grace of the Olive",
+    "uniqueToName": "Athena"
+  },
+  {
+    "id": "hallowed_spirit",
+    "nameEn": "Hallowed Spirit",
+    "uniqueToName": "Messiah"
+  },
+  {
+    "id": "hazy_presence",
+    "nameEn": "Hazy Presence",
+    "uniqueToName": "Raoul"
+  },
+  {
+    "id": "heated_bloodline",
+    "nameEn": "Heated Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "hollow_jester",
+    "nameEn": "Hollow Jester",
+    "uniqueToName": "Magatsu-Izanagi"
+  },
+  {
+    "id": "icy_glare",
+    "nameEn": "Icy Glare",
+    "uniqueToName": "Milady"
+  },
+  {
+    "id": "immunity",
+    "nameEn": "Immunity",
+    "uniqueToName": null
+  },
+  {
+    "id": "infinite_scheme",
+    "nameEn": "Infinite Scheme",
+    "uniqueToName": "Al Azif"
+  },
+  {
+    "id": "ingenious_spirit",
+    "nameEn": "Ingenious Spirit",
+    "uniqueToName": "Hereward"
+  },
+  {
+    "id": "intense_focus",
+    "nameEn": "Intense Focus",
+    "uniqueToName": null
+  },
+  {
+    "id": "internal_hypnosis",
+    "nameEn": "Internal Hypnosis",
+    "uniqueToName": null
+  },
+  {
+    "id": "inviolable_beauty",
+    "nameEn": "Inviolable Beauty",
+    "uniqueToName": "Kaguya"
+  },
+  {
+    "id": "iron_heart",
+    "nameEn": "Iron Heart",
+    "uniqueToName": "Thanatos"
+  },
+  {
+    "id": "just_die",
+    "nameEn": "Just Die",
+    "uniqueToName": null
+  },
+  {
+    "id": "linked_bloodline",
+    "nameEn": "Linked Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "majestic_presence",
+    "nameEn": "Majestic Presence",
+    "uniqueToName": "Diego"
+  },
+  {
+    "id": "martyr_s_gift",
+    "nameEn": "Martyr's Gift",
+    "uniqueToName": null
+  },
+  {
+    "id": "mastery_of_magic",
+    "nameEn": "Mastery of Magic",
+    "uniqueToName": "Carmen"
+  },
+  {
+    "id": "mighty_gaze",
+    "nameEn": "Mighty Gaze",
+    "uniqueToName": null
+  },
+  {
+    "id": "mother_s_lament",
+    "nameEn": "Mother's Lament",
+    "uniqueToName": null
+  },
+  {
+    "id": "mouth_of_savoring",
+    "nameEn": "Mouth of Savoring",
+    "uniqueToName": null
+  },
+  {
+    "id": "naranari",
+    "nameEn": "Naranari",
+    "uniqueToName": null
+  },
+  {
+    "id": "omen",
+    "nameEn": "Omen",
+    "uniqueToName": null
+  },
+  {
+    "id": "pagan_allure",
+    "nameEn": "Pagan Allure",
+    "uniqueToName": null
+  },
+  {
+    "id": "pinch_anchor",
+    "nameEn": "Pinch Anchor",
+    "uniqueToName": null
+  },
+  {
+    "id": "pinnacle_of_magic",
+    "nameEn": "Pinnacle of Magic",
+    "uniqueToName": "Celestine"
+  },
+  {
+    "id": "positive_thoughts",
+    "nameEn": "Positive Thoughts",
+    "uniqueToName": null
+  },
+  {
+    "id": "potent_hypnosis",
+    "nameEn": "Potent Hypnosis",
+    "uniqueToName": null
+  },
+  {
+    "id": "proud_presence",
+    "nameEn": "Proud Presence",
+    "uniqueToName": "Zorro"
+  },
+  {
+    "id": "psychic_bloodline",
+    "nameEn": "Psychic Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "raging_temper",
+    "nameEn": "Raging Temper",
+    "uniqueToName": "Captain Kidd"
+  },
+  {
+    "id": "rare_antibody",
+    "nameEn": "Rare Antibody",
+    "uniqueToName": null
+  },
+  {
+    "id": "relentless",
+    "nameEn": "Relentless",
+    "uniqueToName": null
+  },
+  {
+    "id": "relief_bloodline",
+    "nameEn": "Relief Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "retaliating_body",
+    "nameEn": "Retaliating Body",
+    "uniqueToName": null
+  },
+  {
+    "id": "savior_bloodline",
+    "nameEn": "Savior Bloodline",
+    "uniqueToName": null
+  },
+  {
+    "id": "scoundrel_eyes",
+    "nameEn": "Scoundrel Eyes",
+    "uniqueToName": "Goemon"
+  },
+  {
+    "id": "skillful_combo",
+    "nameEn": "Skillful Combo",
+    "uniqueToName": null
+  },
+  {
+    "id": "skillful_technique",
+    "nameEn": "Skillful Technique",
+    "uniqueToName": null
+  },
+  {
+    "id": "static_electricity",
+    "nameEn": "Static Electricity",
+    "uniqueToName": null
+  },
+  {
+    "id": "striking_weight",
+    "nameEn": "Striking Weight",
+    "uniqueToName": null
+  },
+  {
+    "id": "tactical_spirit",
+    "nameEn": "Tactical Spirit",
+    "uniqueToName": "Robin Hood"
+  },
+  {
+    "id": "tag_team",
+    "nameEn": "Tag Team",
+    "uniqueToName": "Ariadne"
+  },
+  {
+    "id": "thermal_conduct",
+    "nameEn": "Thermal Conduct",
+    "uniqueToName": null
+  },
+  {
+    "id": "ultimate_vessel",
+    "nameEn": "Ultimate Vessel",
+    "uniqueToName": "Regent"
+  },
+  {
+    "id": "undying_fury",
+    "nameEn": "Undying Fury",
+    "uniqueToName": null
+  },
+  {
+    "id": "universal_law",
+    "nameEn": "Universal Law",
+    "uniqueToName": null
+  },
+  {
+    "id": "unparalleled_eyes",
+    "nameEn": "Unparalleled Eyes",
+    "uniqueToName": "Gorokichi"
+  },
+  {
+    "id": "vahana_s_wings",
+    "nameEn": "Vahana's Wings",
+    "uniqueToName": null
+  },
+  {
+    "id": "veil_of_midnight",
+    "nameEn": "Veil of Midnight",
+    "uniqueToName": "Cendrillon"
+  },
+  {
+    "id": "veil_of_sunrise",
+    "nameEn": "Veil of Sunrise",
+    "uniqueToName": "Ella"
+  },
+  {
+    "id": "vitality_of_the_tree",
+    "nameEn": "Vitality of the Tree",
+    "uniqueToName": null
+  },
+  {
+    "id": "wealth_of_lotus",
+    "nameEn": "Wealth of Lotus",
+    "uniqueToName": null
+  },
+  {
+    "id": "will_of_the_sword",
+    "nameEn": "Will of the Sword",
+    "uniqueToName": null
+  },
+  {
+    "id": "wind_bloodline",
+    "nameEn": "Wind Bloodline",
+    "uniqueToName": null
+  }
+]

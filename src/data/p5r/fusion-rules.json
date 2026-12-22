@@ -1,0 +1,2672 @@
+{
+  "arcanaPairs": [
+    {
+      "sources": [
+        "fool",
+        "fool"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "fool",
+        "magician"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "fool",
+        "priestess"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "fool",
+        "empress"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "fool",
+        "emperor"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "fool",
+        "hierophant"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "fool",
+        "lovers"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "fool",
+        "chariot"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "fool",
+        "justice"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "fool",
+        "hermit"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "fool",
+        "fortune"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "fool",
+        "strength"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "fool",
+        "hanged"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "fool",
+        "death"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "fool",
+        "temperance"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "fool",
+        "devil"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "fool",
+        "tower"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "fool",
+        "star"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "fool",
+        "moon"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "fool",
+        "sun"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "fool",
+        "judgement"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "fool",
+        "faith"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "fool",
+        "councillor"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "magician",
+        "magician"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "magician",
+        "priestess"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "magician",
+        "empress"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "magician",
+        "emperor"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "magician",
+        "hierophant"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "magician",
+        "lovers"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "magician",
+        "chariot"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "magician",
+        "justice"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "magician",
+        "hermit"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "magician",
+        "fortune"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "magician",
+        "strength"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "magician",
+        "hanged"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "magician",
+        "death"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "magician",
+        "temperance"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "magician",
+        "devil"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "magician",
+        "tower"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "magician",
+        "star"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "magician",
+        "moon"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "magician",
+        "sun"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "magician",
+        "judgement"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "magician",
+        "faith"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "magician",
+        "councillor"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "priestess",
+        "priestess"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "priestess",
+        "empress"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "priestess",
+        "emperor"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "priestess",
+        "hierophant"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "priestess",
+        "lovers"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "priestess",
+        "chariot"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "priestess",
+        "justice"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "priestess",
+        "hermit"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "priestess",
+        "fortune"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "priestess",
+        "strength"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "priestess",
+        "hanged"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "priestess",
+        "death"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "priestess",
+        "temperance"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "priestess",
+        "devil"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "priestess",
+        "tower"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "priestess",
+        "star"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "priestess",
+        "moon"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "priestess",
+        "sun"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "priestess",
+        "judgement"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "priestess",
+        "faith"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "priestess",
+        "councillor"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "empress",
+        "empress"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "empress",
+        "emperor"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "empress",
+        "hierophant"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "empress",
+        "lovers"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "empress",
+        "chariot"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "empress",
+        "justice"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "empress",
+        "hermit"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "empress",
+        "fortune"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "empress",
+        "strength"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "empress",
+        "hanged"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "empress",
+        "death"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "empress",
+        "temperance"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "empress",
+        "devil"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "empress",
+        "tower"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "empress",
+        "star"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "empress",
+        "moon"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "empress",
+        "sun"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "empress",
+        "judgement"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "empress",
+        "faith"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "empress",
+        "councillor"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "emperor",
+        "emperor"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "emperor",
+        "hierophant"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "emperor",
+        "lovers"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "emperor",
+        "chariot"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "emperor",
+        "justice"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "emperor",
+        "hermit"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "emperor",
+        "fortune"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "emperor",
+        "strength"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "emperor",
+        "hanged"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "emperor",
+        "death"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "emperor",
+        "temperance"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "emperor",
+        "devil"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "emperor",
+        "tower"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "emperor",
+        "star"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "emperor",
+        "moon"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "emperor",
+        "sun"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "emperor",
+        "judgement"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "emperor",
+        "faith"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "emperor",
+        "councillor"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "hierophant"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "lovers"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "chariot"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "justice"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "hermit"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "fortune"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "strength"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "hanged"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "death"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "temperance"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "devil"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "tower"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "star"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "moon"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "sun"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "judgement"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "faith"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "hierophant",
+        "councillor"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "lovers",
+        "lovers"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "lovers",
+        "chariot"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "lovers",
+        "justice"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "lovers",
+        "hermit"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "lovers",
+        "fortune"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "lovers",
+        "strength"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "lovers",
+        "hanged"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "lovers",
+        "death"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "lovers",
+        "temperance"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "lovers",
+        "devil"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "lovers",
+        "tower"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "lovers",
+        "star"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "lovers",
+        "moon"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "lovers",
+        "sun"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "lovers",
+        "judgement"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "lovers",
+        "faith"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "lovers",
+        "councillor"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "chariot",
+        "chariot"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "chariot",
+        "justice"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "chariot",
+        "hermit"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "chariot",
+        "fortune"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "chariot",
+        "strength"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "chariot",
+        "hanged"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "chariot",
+        "death"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "chariot",
+        "temperance"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "chariot",
+        "devil"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "chariot",
+        "tower"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "chariot",
+        "star"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "chariot",
+        "moon"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "chariot",
+        "sun"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "chariot",
+        "faith"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "chariot",
+        "councillor"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "justice",
+        "justice"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "justice",
+        "hermit"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "justice",
+        "fortune"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "justice",
+        "strength"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "justice",
+        "hanged"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "justice",
+        "death"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "justice",
+        "temperance"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "justice",
+        "devil"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "justice",
+        "tower"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "justice",
+        "star"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "justice",
+        "moon"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "justice",
+        "sun"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "justice",
+        "faith"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "justice",
+        "councillor"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "hermit",
+        "hermit"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "hermit",
+        "fortune"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "hermit",
+        "strength"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "hermit",
+        "hanged"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "hermit",
+        "death"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "hermit",
+        "temperance"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "hermit",
+        "devil"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "hermit",
+        "tower"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "hermit",
+        "star"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "hermit",
+        "moon"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "hermit",
+        "sun"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "hermit",
+        "judgement"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "hermit",
+        "faith"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "hermit",
+        "councillor"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "fortune",
+        "fortune"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "fortune",
+        "strength"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "fortune",
+        "hanged"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "fortune",
+        "death"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "fortune",
+        "temperance"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "fortune",
+        "devil"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "fortune",
+        "tower"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "fortune",
+        "star"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "fortune",
+        "moon"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "fortune",
+        "sun"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "fortune",
+        "judgement"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "fortune",
+        "faith"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "fortune",
+        "councillor"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "strength",
+        "strength"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "strength",
+        "hanged"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "strength",
+        "death"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "strength",
+        "temperance"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "strength",
+        "devil"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "strength",
+        "tower"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "strength",
+        "star"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "strength",
+        "moon"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "strength",
+        "sun"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "strength",
+        "faith"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "strength",
+        "councillor"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "hanged",
+        "hanged"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "hanged",
+        "death"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "hanged",
+        "temperance"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "hanged",
+        "devil"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "hanged",
+        "tower"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "hanged",
+        "star"
+      ],
+      "result": "justice"
+    },
+    {
+      "sources": [
+        "hanged",
+        "moon"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "hanged",
+        "sun"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "hanged",
+        "judgement"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "hanged",
+        "faith"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "hanged",
+        "councillor"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "death",
+        "death"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "death",
+        "temperance"
+      ],
+      "result": "hanged"
+    },
+    {
+      "sources": [
+        "death",
+        "devil"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "death",
+        "tower"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "death",
+        "star"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "death",
+        "moon"
+      ],
+      "result": "hierophant"
+    },
+    {
+      "sources": [
+        "death",
+        "sun"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "death",
+        "faith"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "death",
+        "councillor"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "temperance",
+        "temperance"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "temperance",
+        "devil"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "temperance",
+        "tower"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "temperance",
+        "star"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "temperance",
+        "moon"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "temperance",
+        "sun"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "temperance",
+        "judgement"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "temperance",
+        "faith"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "temperance",
+        "councillor"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "devil",
+        "devil"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "devil",
+        "tower"
+      ],
+      "result": "magician"
+    },
+    {
+      "sources": [
+        "devil",
+        "star"
+      ],
+      "result": "strength"
+    },
+    {
+      "sources": [
+        "devil",
+        "moon"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "devil",
+        "sun"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "devil",
+        "judgement"
+      ],
+      "result": "lovers"
+    },
+    {
+      "sources": [
+        "devil",
+        "faith"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "devil",
+        "councillor"
+      ],
+      "result": "chariot"
+    },
+    {
+      "sources": [
+        "tower",
+        "tower"
+      ],
+      "result": "tower"
+    },
+    {
+      "sources": [
+        "tower",
+        "star"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "tower",
+        "moon"
+      ],
+      "result": "hermit"
+    },
+    {
+      "sources": [
+        "tower",
+        "sun"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "tower",
+        "judgement"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "tower",
+        "faith"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "tower",
+        "councillor"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "star",
+        "star"
+      ],
+      "result": "star"
+    },
+    {
+      "sources": [
+        "star",
+        "moon"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "star",
+        "sun"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "star",
+        "judgement"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "star",
+        "faith"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "star",
+        "councillor"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "moon",
+        "moon"
+      ],
+      "result": "moon"
+    },
+    {
+      "sources": [
+        "moon",
+        "sun"
+      ],
+      "result": "empress"
+    },
+    {
+      "sources": [
+        "moon",
+        "judgement"
+      ],
+      "result": "fool"
+    },
+    {
+      "sources": [
+        "moon",
+        "faith"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "moon",
+        "councillor"
+      ],
+      "result": "temperance"
+    },
+    {
+      "sources": [
+        "sun",
+        "sun"
+      ],
+      "result": "sun"
+    },
+    {
+      "sources": [
+        "sun",
+        "judgement"
+      ],
+      "result": "death"
+    },
+    {
+      "sources": [
+        "sun",
+        "faith"
+      ],
+      "result": "emperor"
+    },
+    {
+      "sources": [
+        "sun",
+        "councillor"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "judgement",
+        "judgement"
+      ],
+      "result": "judgement"
+    },
+    {
+      "sources": [
+        "judgement",
+        "faith"
+      ],
+      "result": "fortune"
+    },
+    {
+      "sources": [
+        "judgement",
+        "councillor"
+      ],
+      "result": "devil"
+    },
+    {
+      "sources": [
+        "faith",
+        "faith"
+      ],
+      "result": "faith"
+    },
+    {
+      "sources": [
+        "faith",
+        "councillor"
+      ],
+      "result": "priestess"
+    },
+    {
+      "sources": [
+        "councillor",
+        "councillor"
+      ],
+      "result": "councillor"
+    },
+    {
+      "sources": [
+        "world",
+        "world"
+      ],
+      "result": "world"
+    }
+  ],
+  "specialFusions": [
+    {
+      "resultId": "alice",
+      "ingredientIds": [
+        "belial",
+        "nebiros"
+      ]
+    },
+    {
+      "resultId": "ardha",
+      "ingredientIds": [
+        "shiva",
+        "parvati"
+      ]
+    },
+    {
+      "resultId": "asura",
+      "ingredientIds": [
+        "jikokuten",
+        "zouchouten",
+        "koumokuten",
+        "bishamonten"
+      ]
+    },
+    {
+      "resultId": "black_frost",
+      "ingredientIds": [
+        "jack_o_lantern",
+        "jack_frost",
+        "king_frost"
+      ]
+    },
+    {
+      "resultId": "bugs",
+      "ingredientIds": [
+        "pixie",
+        "pisaca",
+        "hariti"
+      ]
+    },
+    {
+      "resultId": "chi_you",
+      "ingredientIds": [
+        "white_rider",
+        "hecatoncheires",
+        "thor",
+        "cu_chulainn",
+        "yoshitsune"
+      ]
+    },
+    {
+      "resultId": "flauros",
+      "ingredientIds": [
+        "berith",
+        "eligor",
+        "orobas"
+      ]
+    },
+    {
+      "resultId": "hell_biker",
+      "ingredientIds": [
+        "archangel",
+        "matador",
+        "decarabia"
+      ]
+    },
+    {
+      "resultId": "izanagi_no_okami",
+      "ingredientIds": [
+        "yamata_no_orochi",
+        "throne",
+        "inugami",
+        "raja_naga",
+        "barong",
+        "norn"
+      ]
+    },
+    {
+      "resultId": "izanagi_no_okami_picaro",
+      "ingredientIds": [
+        "okuninushi",
+        "orthrus",
+        "kali",
+        "mithras",
+        "cu_chulainn",
+        "lucifer"
+      ]
+    },
+    {
+      "resultId": "kohryu",
+      "ingredientIds": [
+        "seiryu",
+        "byakko",
+        "suzaku",
+        "genbu"
+      ]
+    },
+    {
+      "resultId": "lucifer",
+      "ingredientIds": [
+        "anubis",
+        "ananta",
+        "trumpeter",
+        "michael",
+        "metatron",
+        "satan"
+      ]
+    },
+    {
+      "resultId": "metatron",
+      "ingredientIds": [
+        "principality",
+        "power",
+        "dominion",
+        "melchizedek",
+        "sandalphon",
+        "michael"
+      ]
+    },
+    {
+      "resultId": "michael",
+      "ingredientIds": [
+        "gabriel",
+        "raphael",
+        "uriel"
+      ]
+    },
+    {
+      "resultId": "neko_shogun",
+      "ingredientIds": [
+        "kodama",
+        "sudama",
+        "anzu"
+      ]
+    },
+    {
+      "resultId": "ongyo_ki",
+      "ingredientIds": [
+        "kin_ki",
+        "sui_ki",
+        "fuu_ki"
+      ]
+    },
+    {
+      "resultId": "satanael",
+      "ingredientIds": [
+        "arse_ne",
+        "anzu",
+        "ishtar",
+        "satan",
+        "lucifer",
+        "michael"
+      ]
+    },
+    {
+      "resultId": "seth",
+      "ingredientIds": [
+        "isis",
+        "anubis",
+        "thoth",
+        "horus"
+      ]
+    },
+    {
+      "resultId": "shiva",
+      "ingredientIds": [
+        "barong",
+        "rangda"
+      ]
+    },
+    {
+      "resultId": "sraosha",
+      "ingredientIds": [
+        "mitra",
+        "mithras",
+        "melchizedek",
+        "lilith",
+        "gabriel"
+      ]
+    },
+    {
+      "resultId": "tam_lin",
+      "ingredientIds": [
+        "cait_sith",
+        "high_pixie",
+        "leanan_sidhe"
+      ]
+    },
+    {
+      "resultId": "trumpeter",
+      "ingredientIds": [
+        "white_rider",
+        "red_rider",
+        "black_rider",
+        "pale_rider"
+      ]
+    },
+    {
+      "resultId": "vasuki",
+      "ingredientIds": [
+        "naga",
+        "ananta",
+        "raja_naga"
+      ]
+    },
+    {
+      "resultId": "yoshitsune",
+      "ingredientIds": [
+        "shiki_ouji",
+        "arahabaki",
+        "okuninushi",
+        "yatagarasu",
+        "futsunushi"
+      ]
+    }
+  ],
+  "treasureDemons": {
+    "personaIds": [
+      "crystal_skull",
+      "koh_i_noor",
+      "queen_s_necklace",
+      "regent",
+      "stone_of_scone",
+      "orlov",
+      "emperor_s_amulet",
+      "hope_diamond",
+      "orichalcum"
+    ],
+    "rankModifiers": {
+      "fool": [
+        2,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "magician": [
+        1,
+        -1,
+        -1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        -2
+      ],
+      "priestess": [
+        1,
+        2,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "empress": [
+        1,
+        1,
+        2,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "emperor": [
+        -1,
+        -1,
+        -1,
+        2,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "hierophant": [
+        -1,
+        -2,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        2
+      ],
+      "lovers": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -2,
+        -1
+      ],
+      "chariot": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -2,
+        -1,
+        -1
+      ],
+      "justice": [
+        1,
+        2,
+        -1,
+        1,
+        -1,
+        -2,
+        1,
+        -1,
+        1
+      ],
+      "hermit": [
+        -2,
+        1,
+        -1,
+        2,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "fortune": [
+        -1,
+        -1,
+        -1,
+        1,
+        2,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "strength": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        2,
+        1,
+        -1,
+        -1
+      ],
+      "hanged": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        2,
+        -1,
+        1
+      ],
+      "death": [
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        2,
+        1
+      ],
+      "temperance": [
+        2,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "devil": [
+        -1,
+        1,
+        1,
+        -2,
+        -1,
+        -1,
+        2,
+        -1,
+        1
+      ],
+      "tower": [
+        -1,
+        1,
+        -2,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "star": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        2,
+        -1,
+        1,
+        1
+      ],
+      "moon": [
+        -1,
+        -1,
+        2,
+        -1,
+        -2,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "sun": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        2,
+        1
+      ],
+      "judgement": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "faith": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        2
+      ],
+      "councillor": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "world": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "dlcGroups": [
+    {
+      "id": "dlc_1",
+      "personaIds": [
+        "izanagi",
+        "izanagi_picaro"
+      ]
+    },
+    {
+      "id": "dlc_2",
+      "personaIds": [
+        "orpheus",
+        "orpheus_picaro"
+      ]
+    },
+    {
+      "id": "dlc_3",
+      "personaIds": [
+        "ariadne",
+        "ariadne_picaro"
+      ]
+    },
+    {
+      "id": "dlc_4",
+      "personaIds": [
+        "asterius",
+        "asterius_picaro"
+      ]
+    },
+    {
+      "id": "dlc_5",
+      "personaIds": [
+        "thanatos",
+        "thanatos_picaro"
+      ]
+    },
+    {
+      "id": "dlc_6",
+      "personaIds": [
+        "kaguya",
+        "kaguya_picaro"
+      ]
+    },
+    {
+      "id": "dlc_7",
+      "personaIds": [
+        "magatsu_izanagi",
+        "magatsu_izanagi_picaro"
+      ]
+    },
+    {
+      "id": "dlc_8",
+      "personaIds": [
+        "tsukiyomi",
+        "tsukiyomi_picaro"
+      ]
+    },
+    {
+      "id": "dlc_9",
+      "personaIds": [
+        "messiah",
+        "messiah_picaro"
+      ]
+    },
+    {
+      "id": "dlc_10",
+      "personaIds": [
+        "orpheus_f",
+        "orpheus_f_picaro"
+      ]
+    },
+    {
+      "id": "dlc_11",
+      "personaIds": [
+        "athena",
+        "athena_picaro"
+      ]
+    },
+    {
+      "id": "dlc_12",
+      "personaIds": [
+        "izanagi_no_okami",
+        "izanagi_no_okami_picaro"
+      ]
+    },
+    {
+      "id": "dlc_13",
+      "personaIds": [
+        "raoul"
+      ]
+    }
+  ],
+  "inheritanceMatrix": {
+    "Physical": [
+      "✓",
+      "✓",
+      "✘",
+      "✘",
+      "✘",
+      "✘",
+      "✘",
+      "✘",
+      "✘",
+      "✘",
+      "✓",
+      "✓"
+    ],
+    "Fire": [
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ],
+    "Ice": [
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ],
+    "Electric": [
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ],
+    "Wind": [
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ],
+    "Psy": [
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ],
+    "Nuclear": [
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ],
+    "Bless": [
+      "✘",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✘"
+    ],
+    "Curse": [
+      "✘",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✘",
+      "✓"
+    ],
+    "Healing": [
+      "✘",
+      "✘",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✓"
+    ],
+    "Ailment": [
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✘",
+      "✓",
+      "✘",
+      "✓"
+    ],
+    "Almighty": [
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+    ]
+  }
+}

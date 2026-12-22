@@ -1,0 +1,1404 @@
+{
+  "game": "Persona 5 Royal",
+  "sourceVideo": "2026-12-22 13-46-19.mp4",
+  "status": "draft",
+  "notes": [
+    "영상의 이름과 기존 영문 이름을 대조한 검토용 후보입니다.",
+    "영상의 스킬, 특성, 레벨, 능력치는 원본 데이터로 사용하지 않았습니다.",
+    "오르페우스 남성/여성 및 피카로 변형은 목록 표기가 같아 개별 영상 매칭을 추가 확인해야 합니다."
+  ],
+  "personas": [
+    {
+      "id": "abaddon",
+      "nameEn": "Abaddon",
+      "nameKo": "아바돈",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "agathion",
+      "nameEn": "Agathion",
+      "nameKo": "아가시온",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "alice",
+      "nameEn": "Alice",
+      "nameKo": "앨리스",
+      "reviewStatus": "user_verified"
+    },
+    {
+      "id": "alilat",
+      "nameEn": "Alilat",
+      "nameKo": "알릴라트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ame_no_uzume",
+      "nameEn": "Ame-no-Uzume",
+      "nameKo": "아메노우즈메",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ananta",
+      "nameEn": "Ananta",
+      "nameKo": "아난타",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "andras",
+      "nameEn": "Andras",
+      "nameKo": "안드라스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "angel",
+      "nameEn": "Angel",
+      "nameKo": "엔젤",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "anubis",
+      "nameEn": "Anubis",
+      "nameKo": "아누비스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "anzu",
+      "nameEn": "Anzu",
+      "nameKo": "안즈",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "apsaras",
+      "nameEn": "Apsaras",
+      "nameKo": "아프사라스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ara_mitama",
+      "nameEn": "Ara Mitama",
+      "nameKo": "아라미타마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "arahabaki",
+      "nameEn": "Arahabaki",
+      "nameKo": "아라하바키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "archangel",
+      "nameEn": "Archangel",
+      "nameKo": "아크엔젤",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ardha",
+      "nameEn": "Ardha",
+      "nameKo": "아르다",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "arse_ne",
+      "nameEn": "Arsène",
+      "nameKo": "아르센",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "asura",
+      "nameEn": "Asura",
+      "nameKo": "아수라왕",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "atavaka",
+      "nameEn": "Atavaka",
+      "nameKo": "아타바크",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "atropos",
+      "nameEn": "Atropos",
+      "nameKo": "아트로포스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "attis",
+      "nameEn": "Attis",
+      "nameKo": "아티스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "baal",
+      "nameEn": "Baal",
+      "nameKo": "바알",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "baphomet",
+      "nameEn": "Baphomet",
+      "nameKo": "바포멧",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "barong",
+      "nameEn": "Barong",
+      "nameKo": "바롱",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "beelzebub",
+      "nameEn": "Beelzebub",
+      "nameKo": "베엘제붑",
+      "reviewStatus": "user_verified"
+    },
+    {
+      "id": "belial",
+      "nameEn": "Belial",
+      "nameKo": "벨리알",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "belphegor",
+      "nameEn": "Belphegor",
+      "nameKo": "벨페고르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "berith",
+      "nameEn": "Berith",
+      "nameKo": "베리스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "bicorn",
+      "nameEn": "Bicorn",
+      "nameKo": "바이콘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "bishamonten",
+      "nameEn": "Bishamonten",
+      "nameKo": "비사문천",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "black_frost",
+      "nameEn": "Black Frost",
+      "nameKo": "사악한 프로스트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "black_ooze",
+      "nameEn": "Black Ooze",
+      "nameKo": "블랙 우즈",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "black_rider",
+      "nameEn": "Black Rider",
+      "nameKo": "블랙 라이더",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "bugs",
+      "nameEn": "Bugs",
+      "nameKo": "벅스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "byakhee",
+      "nameEn": "Byakhee",
+      "nameKo": "비야키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "byakko",
+      "nameEn": "Byakko",
+      "nameKo": "백호",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "cait_sith",
+      "nameEn": "Cait Sith",
+      "nameKo": "카트시",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "cerberus",
+      "nameEn": "Cerberus",
+      "nameKo": "케르베로스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "chernobog",
+      "nameEn": "Chernobog",
+      "nameKo": "체르노보그",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "chi_you",
+      "nameEn": "Chi You",
+      "nameKo": "치우",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "chimera",
+      "nameEn": "Chimera",
+      "nameKo": "키마이라",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "choronzon",
+      "nameEn": "Choronzon",
+      "nameKo": "코론존",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "clotho",
+      "nameEn": "Clotho",
+      "nameKo": "클로토",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "crystal_skull",
+      "nameEn": "Crystal Skull",
+      "nameKo": "수정 해골",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "cu_chulainn",
+      "nameEn": "Cu Chulainn",
+      "nameKo": "쿠 훌린",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "cybele",
+      "nameEn": "Cybele",
+      "nameKo": "키벨레",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "daisoujou",
+      "nameEn": "Daisoujou",
+      "nameKo": "대승정",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "dakini",
+      "nameEn": "Dakini",
+      "nameKo": "다키니",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "decarabia",
+      "nameEn": "Decarabia",
+      "nameKo": "데카라비아",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "dionysus",
+      "nameEn": "Dionysus",
+      "nameKo": "디오니소스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "dominion",
+      "nameEn": "Dominion",
+      "nameKo": "도미니온",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "eligor",
+      "nameEn": "Eligor",
+      "nameKo": "엘리고르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "emperor_s_amulet",
+      "nameEn": "Emperor's Amulet",
+      "nameKo": "대제의 호부",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "fafnir",
+      "nameEn": "Fafnir",
+      "nameKo": "파프니르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "flauros",
+      "nameEn": "Flauros",
+      "nameKo": "플라로우스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "forneus",
+      "nameEn": "Forneus",
+      "nameKo": "포르네우스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "fortuna",
+      "nameEn": "Fortuna",
+      "nameKo": "포르투나",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "futsunushi",
+      "nameEn": "Futsunushi",
+      "nameKo": "후츠누시",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "fuu_ki",
+      "nameEn": "Fuu-Ki",
+      "nameKo": "후우키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "gabriel",
+      "nameEn": "Gabriel",
+      "nameKo": "가브리엘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ganesha",
+      "nameEn": "Ganesha",
+      "nameKo": "가네샤",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "garuda",
+      "nameEn": "Garuda",
+      "nameKo": "가루다",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "genbu",
+      "nameEn": "Genbu",
+      "nameKo": "현무",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "girimehkala",
+      "nameEn": "Girimehkala",
+      "nameKo": "기리메칼라",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hanuman",
+      "nameEn": "Hanuman",
+      "nameKo": "하누만",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hariti",
+      "nameEn": "Hariti",
+      "nameKo": "하리티",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hastur",
+      "nameEn": "Hastur",
+      "nameKo": "하스터",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hecatoncheires",
+      "nameEn": "Hecatoncheires",
+      "nameKo": "헤카톤케일",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hell_biker",
+      "nameEn": "Hell Biker",
+      "nameKo": "헬즈 엔젤",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "high_pixie",
+      "nameEn": "High Pixie",
+      "nameKo": "하이픽시",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hope_diamond",
+      "nameEn": "Hope Diamond",
+      "nameKo": "호프 다이아몬드",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "horus",
+      "nameEn": "Horus",
+      "nameKo": "호루스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "hua_po",
+      "nameEn": "Hua Po",
+      "nameKo": "화백",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "incubus",
+      "nameEn": "Incubus",
+      "nameKo": "인큐버스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "inugami",
+      "nameEn": "Inugami",
+      "nameKo": "이누가미",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ippon_datara",
+      "nameEn": "Ippon-Datara",
+      "nameKo": "잇폰다타라",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ishtar",
+      "nameEn": "Ishtar",
+      "nameKo": "이슈타르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "isis",
+      "nameEn": "Isis",
+      "nameKo": "이시스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "jack_frost",
+      "nameEn": "Jack Frost",
+      "nameKo": "잭 프로스트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "jack_o_lantern",
+      "nameEn": "Jack-o'-Lantern",
+      "nameKo": "잭 오 랜턴",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "jatayu",
+      "nameEn": "Jatayu",
+      "nameKo": "자타유",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "jikokuten",
+      "nameEn": "Jikokuten",
+      "nameKo": "지국천",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kaiwan",
+      "nameEn": "Kaiwan",
+      "nameKo": "케완",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kali",
+      "nameEn": "Kali",
+      "nameKo": "칼리",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kelpie",
+      "nameEn": "Kelpie",
+      "nameKo": "켈피",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kikuri_hime",
+      "nameEn": "Kikuri-Hime",
+      "nameKo": "키쿠리히메",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kin_ki",
+      "nameEn": "Kin-Ki",
+      "nameKo": "킨키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "king_frost",
+      "nameEn": "King Frost",
+      "nameKo": "킹 프로스트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kodama",
+      "nameEn": "Kodama",
+      "nameKo": "코다마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "koh_i_noor",
+      "nameEn": "Koh-i-Noor",
+      "nameKo": "코이누르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kohryu",
+      "nameEn": "Kohryu",
+      "nameKo": "황룡",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "koppa_tengu",
+      "nameEn": "Koppa Tengu",
+      "nameKo": "콧파텐구",
+      "reviewStatus": "user_verified"
+    },
+    {
+      "id": "koropokkuru",
+      "nameEn": "Koropokkuru",
+      "nameKo": "코로포클",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "koumokuten",
+      "nameEn": "Koumokuten",
+      "nameKo": "광목천",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kumbhanda",
+      "nameEn": "Kumbhanda",
+      "nameKo": "쿠반다",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kurama_tengu",
+      "nameEn": "Kurama Tengu",
+      "nameKo": "쿠라마텐구",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kushinada",
+      "nameEn": "Kushinada",
+      "nameKo": "쿠시나다히메",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kushi_mitama",
+      "nameEn": "Kushi Mitama",
+      "nameKo": "쿠시미타마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "lachesis",
+      "nameEn": "Lachesis",
+      "nameKo": "라케시스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "lakshmi",
+      "nameEn": "Lakshmi",
+      "nameKo": "락슈미",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "lamia",
+      "nameEn": "Lamia",
+      "nameKo": "라미아",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "leanan_sidhe",
+      "nameEn": "Leanan Sidhe",
+      "nameKo": "랴난시",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "legion",
+      "nameEn": "Legion",
+      "nameKo": "레기온",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "lilim",
+      "nameEn": "Lilim",
+      "nameKo": "릴림",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "lilith",
+      "nameEn": "Lilith",
+      "nameKo": "릴리스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "loa",
+      "nameEn": "Loa",
+      "nameKo": "로아",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "lucifer",
+      "nameEn": "Lucifer",
+      "nameKo": "루시퍼",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "macabre",
+      "nameEn": "Macabre",
+      "nameKo": "마카브르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mada",
+      "nameEn": "Mada",
+      "nameKo": "마다",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "makami",
+      "nameEn": "Makami",
+      "nameKo": "마카미",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mandrake",
+      "nameEn": "Mandrake",
+      "nameKo": "맨드레이크",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mara",
+      "nameEn": "Mara",
+      "nameKo": "마라",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "maria",
+      "nameEn": "Maria",
+      "nameKo": "마리아",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "matador",
+      "nameEn": "Matador",
+      "nameKo": "마타도르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "melchizedek",
+      "nameEn": "Melchizedek",
+      "nameKo": "멜키세덱",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "metatron",
+      "nameEn": "Metatron",
+      "nameKo": "메타트론",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "michael",
+      "nameEn": "Michael",
+      "nameKo": "미카엘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mishaguji",
+      "nameEn": "Mishaguji",
+      "nameKo": "미샤쿠지사마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mitra",
+      "nameEn": "Mitra",
+      "nameKo": "미트라",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mithras",
+      "nameEn": "Mithras",
+      "nameKo": "미트라스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mokoi",
+      "nameEn": "Mokoi",
+      "nameKo": "모코이",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "moloch",
+      "nameEn": "Moloch",
+      "nameKo": "몰록",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mot",
+      "nameEn": "Mot",
+      "nameKo": "모트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mother_harlot",
+      "nameEn": "Mother Harlot",
+      "nameKo": "마더 할롯",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "mothman",
+      "nameEn": "Mothman",
+      "nameKo": "모스맨",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "naga",
+      "nameEn": "Naga",
+      "nameKo": "나가",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "narcissus",
+      "nameEn": "Narcissus",
+      "nameKo": "나르키소스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "nebiros",
+      "nameEn": "Nebiros",
+      "nameKo": "네비로스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "neko_shogun",
+      "nameEn": "Neko Shogun",
+      "nameKo": "네코쇼군",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "nekomata",
+      "nameEn": "Nekomata",
+      "nameKo": "네코마타",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "nigi_mitama",
+      "nameEn": "Nigi Mitama",
+      "nameKo": "니기미타마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "norn",
+      "nameEn": "Norn",
+      "nameKo": "노른",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "nue",
+      "nameEn": "Nue",
+      "nameKo": "누에",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "obariyon",
+      "nameEn": "Obariyon",
+      "nameKo": "오바리욘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "oberon",
+      "nameEn": "Oberon",
+      "nameKo": "오베론",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "odin",
+      "nameEn": "Odin",
+      "nameKo": "오딘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "okuninushi",
+      "nameEn": "Okuninushi",
+      "nameKo": "오오쿠니누시",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ongyo_ki",
+      "nameEn": "Ongyo-Ki",
+      "nameKo": "온교우키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "oni",
+      "nameEn": "Oni",
+      "nameKo": "오니",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "onmoraki",
+      "nameEn": "Onmoraki",
+      "nameKo": "온모라키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "orichalcum",
+      "nameEn": "Orichalcum",
+      "nameKo": "오리할콘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "orlov",
+      "nameEn": "Orlov",
+      "nameKo": "오를로프",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "orobas",
+      "nameEn": "Orobas",
+      "nameKo": "오로바스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "orthrus",
+      "nameEn": "Orthrus",
+      "nameKo": "오르트로스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ose",
+      "nameEn": "Ose",
+      "nameKo": "오세",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "pale_rider",
+      "nameEn": "Pale Rider",
+      "nameKo": "페일 라이더",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "parvati",
+      "nameEn": "Parvati",
+      "nameKo": "파르바티",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "pazuzu",
+      "nameEn": "Pazuzu",
+      "nameKo": "파즈스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "phoenix",
+      "nameEn": "Phoenix",
+      "nameKo": "봉황",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "pisaca",
+      "nameEn": "Pisaca",
+      "nameKo": "피샤차",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "pixie",
+      "nameEn": "Pixie",
+      "nameKo": "픽시",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "power",
+      "nameEn": "Power",
+      "nameKo": "파워",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "principality",
+      "nameEn": "Principality",
+      "nameKo": "프린시펄리티",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "queen_mab",
+      "nameEn": "Queen Mab",
+      "nameKo": "퀸 메이브",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "queen_s_necklace",
+      "nameEn": "Queen's Necklace",
+      "nameKo": "여왕의 목걸이",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "quetzalcoatl",
+      "nameEn": "Quetzalcoatl",
+      "nameKo": "케찰코아틀",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "raja_naga",
+      "nameEn": "Raja Naga",
+      "nameKo": "나가라자",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "rakshasa",
+      "nameEn": "Rakshasa",
+      "nameKo": "락샤사",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "rangda",
+      "nameEn": "Rangda",
+      "nameKo": "랑다",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "raphael",
+      "nameEn": "Raphael",
+      "nameKo": "라파엘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "red_rider",
+      "nameEn": "Red Rider",
+      "nameKo": "레드 라이더",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "regent",
+      "nameEn": "Regent",
+      "nameKo": "리젠트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "saki_mitama",
+      "nameEn": "Saki Mitama",
+      "nameKo": "사키미타마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "sandalphon",
+      "nameEn": "Sandalphon",
+      "nameKo": "산달폰",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "sandman",
+      "nameEn": "Sandman",
+      "nameKo": "샌드맨",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "sarasvati",
+      "nameEn": "Sarasvati",
+      "nameKo": "사라스바티",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "satan",
+      "nameEn": "Satan",
+      "nameKo": "사탄",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "satanael",
+      "nameEn": "Satanael",
+      "nameKo": "사타나엘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "scathach",
+      "nameEn": "Scathach",
+      "nameKo": "스카아하",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "seiryu",
+      "nameEn": "Seiryu",
+      "nameKo": "청룡",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "setanta",
+      "nameEn": "Setanta",
+      "nameKo": "세탄타",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "seth",
+      "nameEn": "Seth",
+      "nameKo": "세트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "shiisaa",
+      "nameEn": "Shiisaa",
+      "nameKo": "시사",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "shiki_ouji",
+      "nameEn": "Shiki-Ouji",
+      "nameKo": "시키오우지",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "shiva",
+      "nameEn": "Shiva",
+      "nameKo": "시바",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "siegfried",
+      "nameEn": "Siegfried",
+      "nameKo": "지크프리트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "silky",
+      "nameEn": "Silky",
+      "nameKo": "실키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "skadi",
+      "nameEn": "Skadi",
+      "nameKo": "스카디",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "slime",
+      "nameEn": "Slime",
+      "nameKo": "슬라임",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "sraosha",
+      "nameEn": "Sraosha",
+      "nameKo": "스라오샤",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "stone_of_scone",
+      "nameEn": "Stone of Scone",
+      "nameKo": "스콘의 돌",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "succubus",
+      "nameEn": "Succubus",
+      "nameKo": "서큐버스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "sudama",
+      "nameEn": "Sudama",
+      "nameKo": "스다마",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "sui_ki",
+      "nameEn": "Sui-Ki",
+      "nameKo": "스이키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "surt",
+      "nameEn": "Surt",
+      "nameKo": "수르트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "suzaku",
+      "nameEn": "Suzaku",
+      "nameKo": "주작",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "take_minakata",
+      "nameEn": "Take-Minakata",
+      "nameKo": "타케미나카타",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "tam_lin",
+      "nameEn": "Tam Lin",
+      "nameKo": "탐린",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "thor",
+      "nameEn": "Thor",
+      "nameKo": "토르",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "thoth",
+      "nameEn": "Thoth",
+      "nameKo": "토트",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "throne",
+      "nameEn": "Throne",
+      "nameKo": "트론",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "thunderbird",
+      "nameEn": "Thunderbird",
+      "nameKo": "선더버드",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "titania",
+      "nameEn": "Titania",
+      "nameKo": "티타니아",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "trumpeter",
+      "nameEn": "Trumpeter",
+      "nameKo": "트럼페터",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "unicorn",
+      "nameEn": "Unicorn",
+      "nameKo": "유니콘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "uriel",
+      "nameEn": "Uriel",
+      "nameKo": "우리엘",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "valkyrie",
+      "nameEn": "Valkyrie",
+      "nameKo": "발키리",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "vasuki",
+      "nameEn": "Vasuki",
+      "nameKo": "바스키",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "vishnu",
+      "nameEn": "Vishnu",
+      "nameKo": "비슈누",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "vohu_manah",
+      "nameEn": "Vohu Manah",
+      "nameKo": "보후 마나흐",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "white_rider",
+      "nameEn": "White Rider",
+      "nameKo": "화이트 라이더",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "yaksini",
+      "nameEn": "Yaksini",
+      "nameKo": "야크시니",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "yamata_no_orochi",
+      "nameEn": "Yamata-no-Orochi",
+      "nameKo": "야마타노오로치",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "yatagarasu",
+      "nameEn": "Yatagarasu",
+      "nameKo": "야타가라스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "yoshitsune",
+      "nameEn": "Yoshitsune",
+      "nameKo": "요시츠네",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "yurlungur",
+      "nameEn": "Yurlungur",
+      "nameKo": "유룽",
+      "reviewStatus": "user_verified"
+    },
+    {
+      "id": "zaou_gongen",
+      "nameEn": "Zaou-Gongen",
+      "nameKo": "자오우곤겐",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "zouchouten",
+      "nameEn": "Zouchouten",
+      "nameKo": "증장천",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ariadne",
+      "nameEn": "Ariadne",
+      "nameKo": "아리아드네",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "ariadne_picaro",
+      "nameEn": "Ariadne Picaro",
+      "nameKo": "아리아드네 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "asterius",
+      "nameEn": "Asterius",
+      "nameKo": "아스테리오스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "asterius_picaro",
+      "nameEn": "Asterius Picaro",
+      "nameKo": "아스테리오스 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "athena",
+      "nameEn": "Athena",
+      "nameKo": "아테나",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "athena_picaro",
+      "nameEn": "Athena Picaro",
+      "nameKo": "아테나 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "izanagi",
+      "nameEn": "Izanagi",
+      "nameKo": "이자나기",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "izanagi_picaro",
+      "nameEn": "Izanagi Picaro",
+      "nameKo": "이자나기 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "izanagi_no_okami",
+      "nameEn": "Izanagi-no-Okami",
+      "nameKo": "이자나기오오카미",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "izanagi_no_okami_picaro",
+      "nameEn": "Izanagi-no-Okami Picaro",
+      "nameKo": "이자나기오오카미 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kaguya",
+      "nameEn": "Kaguya",
+      "nameKo": "카구야",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "kaguya_picaro",
+      "nameEn": "Kaguya Picaro",
+      "nameKo": "카구야 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "magatsu_izanagi",
+      "nameEn": "Magatsu-Izanagi",
+      "nameKo": "마가츠 이자나기",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "magatsu_izanagi_picaro",
+      "nameEn": "Magatsu-Izanagi Picaro",
+      "nameKo": "마가츠 이자나기 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "messiah",
+      "nameEn": "Messiah",
+      "nameKo": "메사이어",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "messiah_picaro",
+      "nameEn": "Messiah Picaro",
+      "nameKo": "메사이어 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "orpheus",
+      "nameEn": "Orpheus",
+      "nameKo": "오르페우스",
+      "reviewStatus": "variant_review"
+    },
+    {
+      "id": "orpheus_f",
+      "nameEn": "Orpheus F",
+      "nameKo": "오르페우스",
+      "reviewStatus": "variant_review"
+    },
+    {
+      "id": "orpheus_f_picaro",
+      "nameEn": "Orpheus F Picaro",
+      "nameKo": "오르페우스 피카로",
+      "reviewStatus": "variant_review"
+    },
+    {
+      "id": "orpheus_picaro",
+      "nameEn": "Orpheus Picaro",
+      "nameKo": "오르페우스 피카로",
+      "reviewStatus": "variant_review"
+    },
+    {
+      "id": "raoul",
+      "nameEn": "Raoul",
+      "nameKo": "라울",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "thanatos",
+      "nameEn": "Thanatos",
+      "nameKo": "타나토스",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "thanatos_picaro",
+      "nameEn": "Thanatos Picaro",
+      "nameKo": "타나토스 피카로",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "tsukiyomi",
+      "nameEn": "Tsukiyomi",
+      "nameKo": "츠키요미",
+      "reviewStatus": "candidate"
+    },
+    {
+      "id": "tsukiyomi_picaro",
+      "nameEn": "Tsukiyomi Picaro",
+      "nameKo": "츠키요미 피카로",
+      "reviewStatus": "candidate"
+    }
+  ]
+}

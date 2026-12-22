@@ -1,0 +1,3826 @@
+[
+  {
+    "id": "absorb_bless",
+    "nameEn": "Absorb Bless",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "absorb_curse",
+    "nameEn": "Absorb Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "absorb_elec",
+    "nameEn": "Absorb Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Foggy Day ???"
+  },
+  {
+    "id": "absorb_fire",
+    "nameEn": "Absorb Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Full Moon ???"
+  },
+  {
+    "id": "absorb_ice",
+    "nameEn": "Absorb Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "absorb_nuke",
+    "nameEn": "Absorb Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "absorb_phys",
+    "nameEn": "Absorb Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "absorb_psy",
+    "nameEn": "Absorb Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "absorb_wind",
+    "nameEn": "Absorb Wind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "abysmal_surge",
+    "nameEn": "Abysmal Surge",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "abyssal_eye",
+    "nameEn": "Abyssal Eye",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 50
+    },
+    "uniqueToName": "Hastur"
+  },
+  {
+    "id": "abyssal_wings",
+    "nameEn": "Abyssal Wings",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 30
+    },
+    "uniqueToName": "Tsukiyomi"
+  },
+  {
+    "id": "active_support",
+    "nameEn": "Active Support",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "adverse_resolve",
+    "nameEn": "Adverse Resolve",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "agi",
+    "nameEn": "Agi",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "agidyne",
+    "nameEn": "Agidyne",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "agilao",
+    "nameEn": "Agilao",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "agneyastra",
+    "nameEn": "Agneyastra",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 24
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "ailment_boost",
+    "nameEn": "Ailment Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "akashic_arts",
+    "nameEn": "Akashic Arts",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 20
+    },
+    "uniqueToName": "Athena"
+  },
+  {
+    "id": "ali_dance",
+    "nameEn": "Ali Dance",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 1/15 Foggy Day 50"
+  },
+  {
+    "id": "all_out_attack_boost",
+    "nameEn": "All-out Attack Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "almighty_amp",
+    "nameEn": "Almighty Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion"
+  },
+  {
+    "id": "almighty_boost",
+    "nameEn": "Almighty Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion"
+  },
+  {
+    "id": "ambient_aid",
+    "nameEn": "Ambient Aid",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "amrita_drop",
+    "nameEn": "Amrita Drop",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "amrita_shower",
+    "nameEn": "Amrita Shower",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "analysis",
+    "nameEn": "Analysis",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "angelic_grace",
+    "nameEn": "Angelic Grace",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "apt_pupil",
+    "nameEn": "Apt Pupil",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "CJ Gym Trickster 50"
+  },
+  {
+    "id": "arms_master",
+    "nameEn": "Arms Master",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 1/22"
+  },
+  {
+    "id": "assault_dive",
+    "nameEn": "Assault Dive",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 13
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "atomic_flare",
+    "nameEn": "Atomic Flare",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "attack_master",
+    "nameEn": "Attack Master",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "attract",
+    "nameEn": "Attract",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Fusion Mutation"
+  },
+  {
+    "id": "auto_maraku",
+    "nameEn": "Auto-Maraku",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "auto_masuku",
+    "nameEn": "Auto-Masuku",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "auto_mataru",
+    "nameEn": "Auto-Mataru",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "ayamur",
+    "nameEn": "Ayamur",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 25
+    },
+    "uniqueToName": "Baal"
+  },
+  {
+    "id": "bad_beat",
+    "nameEn": "Bad Beat",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 21
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "baisudi",
+    "nameEn": "Baisudi",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "beast_weaver",
+    "nameEn": "Beast Weaver",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 20
+    },
+    "uniqueToName": "Ariadne"
+  },
+  {
+    "id": "black_viper",
+    "nameEn": "Black Viper",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": "Satan"
+  },
+  {
+    "id": "blazing_hell",
+    "nameEn": "Blazing Hell",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 54
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "bleeding_dry_brush",
+    "nameEn": "Bleeding Dry Brush",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": "Ring of Vanity",
+    "cardSourceName": "Ring of Vanity"
+  },
+  {
+    "id": "bless_amp",
+    "nameEn": "Bless Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "bless_boost",
+    "nameEn": "Bless Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "bloodbath",
+    "nameEn": "Bloodbath",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "brain_buster",
+    "nameEn": "Brain Buster",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "brain_jack",
+    "nameEn": "Brain Jack",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "brain_shake",
+    "nameEn": "Brain Shake",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "brainwash_boost",
+    "nameEn": "Brainwash Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "brave_blade",
+    "nameEn": "Brave Blade",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 24
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "brave_step",
+    "nameEn": "Brave Step",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": "Cendrillon"
+  },
+  {
+    "id": "bufu",
+    "nameEn": "Bufu",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "bufudyne",
+    "nameEn": "Bufudyne",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "bufula",
+    "nameEn": "Bufula",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "burn_boost",
+    "nameEn": "Burn Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "cadenza",
+    "nameEn": "Cadenza",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": "Orpheus"
+  },
+  {
+    "id": "champion_s_cup",
+    "nameEn": "Champion's Cup",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": "Ring of Lust",
+    "cardSourceName": "Ring of Lust"
+  },
+  {
+    "id": "charge",
+    "nameEn": "Charge",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 15
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 9/4"
+  },
+  {
+    "id": "checkmate",
+    "nameEn": "Checkmate",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 90
+    },
+    "uniqueToName": "Agnes"
+  },
+  {
+    "id": "cleave",
+    "nameEn": "Cleave",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "climate_decorum",
+    "nameEn": "Climate Decorum",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "conceal",
+    "nameEn": "Conceal",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Fusion Mutation"
+  },
+  {
+    "id": "concentrate",
+    "nameEn": "Concentrate",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 15
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 9/25"
+  },
+  {
+    "id": "confuse_boost",
+    "nameEn": "Confuse Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "cornered_fang",
+    "nameEn": "Cornered Fang",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "cosmic_flare",
+    "nameEn": "Cosmic Flare",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 54
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "counter",
+    "nameEn": "Counter",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "counterstrike",
+    "nameEn": "Counterstrike",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "cross_slash",
+    "nameEn": "Cross Slash",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 20
+    },
+    "uniqueToName": "Izanagi"
+  },
+  {
+    "id": "curse_amp",
+    "nameEn": "Curse Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "curse_boost",
+    "nameEn": "Curse Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dazzler",
+    "nameEn": "Dazzler",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "deadly_fury",
+    "nameEn": "Deadly Fury",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "death_scythe",
+    "nameEn": "Death Scythe",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 20
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "deathbound",
+    "nameEn": "Deathbound",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "debilitate",
+    "nameEn": "Debilitate",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 30
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 12/11"
+  },
+  {
+    "id": "defense_master",
+    "nameEn": "Defense Master",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dekaja",
+    "nameEn": "Dekaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Maid Cafe"
+  },
+  {
+    "id": "dekunda",
+    "nameEn": "Dekunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Maid Cafe"
+  },
+  {
+    "id": "demonic_decree",
+    "nameEn": "Demonic Decree",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 38
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "despair_boost",
+    "nameEn": "Despair Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dia",
+    "nameEn": "Dia",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "diamond_dust",
+    "nameEn": "Diamond Dust",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "diarahan",
+    "nameEn": "Diarahan",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "diarama",
+    "nameEn": "Diarama",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Chain 20"
+  },
+  {
+    "id": "die_for_me",
+    "nameEn": "Die For Me!",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 40
+    },
+    "uniqueToName": "Alice"
+  },
+  {
+    "id": "divine_grace",
+    "nameEn": "Divine Grace",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "divine_judgement",
+    "nameEn": "Divine Judgement",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 38
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "dizzy_boost",
+    "nameEn": "Dizzy Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_bless",
+    "nameEn": "Dodge Bless",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_curse",
+    "nameEn": "Dodge Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_elec",
+    "nameEn": "Dodge Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_fire",
+    "nameEn": "Dodge Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_ice",
+    "nameEn": "Dodge Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Trial 20"
+  },
+  {
+    "id": "dodge_nuke",
+    "nameEn": "Dodge Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_phys",
+    "nameEn": "Dodge Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_psy",
+    "nameEn": "Dodge Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "dodge_wind",
+    "nameEn": "Dodge Wind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "door_of_hades",
+    "nameEn": "Door of Hades",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 32
+    },
+    "uniqueToName": "Thanatos"
+  },
+  {
+    "id": "dormin_rush",
+    "nameEn": "Dormin Rush",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "dormina",
+    "nameEn": "Dormina",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "double_fangs",
+    "nameEn": "Double Fangs",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "double_shot",
+    "nameEn": "Double Shot",
+    "element": "gun",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "dream_needle",
+    "nameEn": "Dream Needle",
+    "element": "gun",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "exp_boost",
+    "nameEn": "EXP Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "eiga",
+    "nameEn": "Eiga",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "eigaon",
+    "nameEn": "Eigaon",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "eiha",
+    "nameEn": "Eiha",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "elec_amp",
+    "nameEn": "Elec Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "elec_boost",
+    "nameEn": "Elec Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "elec_break",
+    "nameEn": "Elec Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "elec_wall",
+    "nameEn": "Elec Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "emergency_shift",
+    "nameEn": "Emergency Shift",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "endure",
+    "nameEn": "Endure",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Full Moon 50"
+  },
+  {
+    "id": "enduring_soul",
+    "nameEn": "Enduring Soul",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "L Leblanc"
+  },
+  {
+    "id": "energy_drop",
+    "nameEn": "Energy Drop",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "energy_shower",
+    "nameEn": "Energy Shower",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_bless",
+    "nameEn": "Evade Bless",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_curse",
+    "nameEn": "Evade Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_elec",
+    "nameEn": "Evade Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_fire",
+    "nameEn": "Evade Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_ice",
+    "nameEn": "Evade Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_nuke",
+    "nameEn": "Evade Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_phys",
+    "nameEn": "Evade Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_psy",
+    "nameEn": "Evade Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evade_wind",
+    "nameEn": "Evade Wind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "evil_smile",
+    "nameEn": "Evil Smile",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "evil_touch",
+    "nameEn": "Evil Touch",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "famine_s_scream",
+    "nameEn": "Famine's Scream",
+    "element": "ailment",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "fast_heal",
+    "nameEn": "Fast Heal",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "fear_boost",
+    "nameEn": "Fear Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "fighting_spirit",
+    "nameEn": "Fighting Spirit",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 80
+    },
+    "uniqueToName": "William"
+  },
+  {
+    "id": "final_guard",
+    "nameEn": "Final Guard",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "fire_amp",
+    "nameEn": "Fire Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "fire_boost",
+    "nameEn": "Fire Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "fire_break",
+    "nameEn": "Fire Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "fire_wall",
+    "nameEn": "Fire Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "firm_stance",
+    "nameEn": "Firm Stance",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "flash_bomb",
+    "nameEn": "Flash Bomb",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 19
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "forget_boost",
+    "nameEn": "Forget Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "fortified_moxy",
+    "nameEn": "Fortified Moxy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "fortify_spirit",
+    "nameEn": "Fortify Spirit",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "foul_breath",
+    "nameEn": "Foul Breath",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "freeze_boost",
+    "nameEn": "Freeze Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "frei",
+    "nameEn": "Frei",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Theater"
+  },
+  {
+    "id": "freidyne",
+    "nameEn": "Freidyne",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "freila",
+    "nameEn": "Freila",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "gambler_s_foresight",
+    "nameEn": "Gambler's Foresight",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 20
+    },
+    "uniqueToName": "Ring of Envy",
+    "cardSourceName": "Ring of Envy"
+  },
+  {
+    "id": "garu",
+    "nameEn": "Garu",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "garudyne",
+    "nameEn": "Garudyne",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "garula",
+    "nameEn": "Garula",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "gatling_blows",
+    "nameEn": "Gatling Blows",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "ghastly_wail",
+    "nameEn": "Ghastly Wail",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 28
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "giant_slice",
+    "nameEn": "Giant Slice",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "gigantomachia",
+    "nameEn": "Gigantomachia",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 25
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "god_s_hand",
+    "nameEn": "God's Hand",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 25
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "great_aim",
+    "nameEn": "Great Aim",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "growth_1",
+    "nameEn": "Growth 1",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "growth_2",
+    "nameEn": "Growth 2",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "CJ Beach"
+  },
+  {
+    "id": "growth_3",
+    "nameEn": "Growth 3",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "guiding_tendril",
+    "nameEn": "Guiding Tendril",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 20
+    },
+    "uniqueToName": "Ring of Sorrow",
+    "cardSourceName": "Ring of Sorrow"
+  },
+  {
+    "id": "gun_amp",
+    "nameEn": "Gun Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "gun_boost",
+    "nameEn": "Gun Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "hama",
+    "nameEn": "Hama",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "hama_boost",
+    "nameEn": "Hama Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "hamaon",
+    "nameEn": "Hamaon",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "hassou_tobi",
+    "nameEn": "Hassou Tobi",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 25
+    },
+    "uniqueToName": "Yoshitsune"
+  },
+  {
+    "id": "headbutt",
+    "nameEn": "Headbutt",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "heat_riser",
+    "nameEn": "Heat Riser",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 30
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 12/4 CJ Underground Mall"
+  },
+  {
+    "id": "heat_up",
+    "nameEn": "Heat Up",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Trial 50"
+  },
+  {
+    "id": "heat_wave",
+    "nameEn": "Heat Wave",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 20
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "high_counter",
+    "nameEn": "High Counter",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "CJ Leblanc"
+  },
+  {
+    "id": "high_energy",
+    "nameEn": "High Energy",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 80
+    },
+    "uniqueToName": "Celestine"
+  },
+  {
+    "id": "holy_benevolence",
+    "nameEn": "Holy Benevolence",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 26
+    },
+    "uniqueToName": "Maria"
+  },
+  {
+    "id": "holy_embrace",
+    "nameEn": "Holy Embrace",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Maria"
+  },
+  {
+    "id": "holy_whisper",
+    "nameEn": "Holy Whisper",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Maria"
+  },
+  {
+    "id": "hyakka_ryouran",
+    "nameEn": "Hyakka Ryouran",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 90
+    },
+    "uniqueToName": "Gorokichi"
+  },
+  {
+    "id": "hysterical_slap",
+    "nameEn": "Hysterical Slap",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "ice_age",
+    "nameEn": "Ice Age",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 54
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "ice_amp",
+    "nameEn": "Ice Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "ice_boost",
+    "nameEn": "Ice Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "ice_break",
+    "nameEn": "Ice Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "ice_wall",
+    "nameEn": "Ice Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "inferno",
+    "nameEn": "Inferno",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "insta_heal",
+    "nameEn": "Insta-Heal",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "invigorate_1",
+    "nameEn": "Invigorate 1",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Technician 30"
+  },
+  {
+    "id": "invigorate_2",
+    "nameEn": "Invigorate 2",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "invigorate_3",
+    "nameEn": "Invigorate 3",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "kill_rush",
+    "nameEn": "Kill Rush",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 14
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "kouga",
+    "nameEn": "Kouga",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "kougaon",
+    "nameEn": "Kougaon",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "kouha",
+    "nameEn": "Kouha",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "kuzunoha_s_order",
+    "nameEn": "Kuzunoha's Order",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "laevateinn",
+    "nameEn": "Laevateinn",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 25
+    },
+    "uniqueToName": "Loki"
+  },
+  {
+    "id": "last_stand",
+    "nameEn": "Last Stand",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "life_aid",
+    "nameEn": "Life Aid",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Trial 80"
+  },
+  {
+    "id": "life_boost",
+    "nameEn": "Life Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "life_drain",
+    "nameEn": "Life Drain",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "life_leech",
+    "nameEn": "Life Leech",
+    "element": "almighty",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "life_wall",
+    "nameEn": "Life Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 95
+    },
+    "uniqueToName": "Lucy"
+  },
+  {
+    "id": "lucky_punch",
+    "nameEn": "Lucky Punch",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "lullaby",
+    "nameEn": "Lullaby",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "lunge",
+    "nameEn": "Lunge",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 5
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mabaisudi",
+    "nameEn": "Mabaisudi",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mabufu",
+    "nameEn": "Mabufu",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ BBB"
+  },
+  {
+    "id": "mabufudyne",
+    "nameEn": "Mabufudyne",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mabufula",
+    "nameEn": "Mabufula",
+    "element": "ice",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "maeiga",
+    "nameEn": "Maeiga",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "maeigaon",
+    "nameEn": "Maeigaon",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "maeiha",
+    "nameEn": "Maeiha",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mafrei",
+    "nameEn": "Mafrei",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mafreidyne",
+    "nameEn": "Mafreidyne",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mafreila",
+    "nameEn": "Mafreila",
+    "element": "nuclear",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "magaru",
+    "nameEn": "Magaru",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "magarudyne",
+    "nameEn": "Magarudyne",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 20
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "magarula",
+    "nameEn": "Magarula",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 14
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "magatsu_mandala",
+    "nameEn": "Magatsu Mandala",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 30
+    },
+    "uniqueToName": "Magatsu-Izanagi"
+  },
+  {
+    "id": "magic_ability",
+    "nameEn": "Magic Ability",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion"
+  },
+  {
+    "id": "mahama",
+    "nameEn": "Mahama",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 14
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mahamaon",
+    "nameEn": "Mahamaon",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 26
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "makajam",
+    "nameEn": "Makajam",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "makajamaon",
+    "nameEn": "Makajamaon",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "makara_break",
+    "nameEn": "Makara Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "makarakarn",
+    "nameEn": "Makarakarn",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 10/30"
+  },
+  {
+    "id": "makouga",
+    "nameEn": "Makouga",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "makougaon",
+    "nameEn": "Makougaon",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "makouha",
+    "nameEn": "Makouha",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mamudo",
+    "nameEn": "Mamudo",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 14
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mamudoon",
+    "nameEn": "Mamudoon",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 26
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mapsi",
+    "nameEn": "Mapsi",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mapsio",
+    "nameEn": "Mapsio",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mapsiodyne",
+    "nameEn": "Mapsiodyne",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "maragi",
+    "nameEn": "Maragi",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ BBB"
+  },
+  {
+    "id": "maragidyne",
+    "nameEn": "Maragidyne",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "maragion",
+    "nameEn": "Maragion",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "marakukaja",
+    "nameEn": "Marakukaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 7/17 10/16"
+  },
+  {
+    "id": "marakunda",
+    "nameEn": "Marakunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 8/14 11/13"
+  },
+  {
+    "id": "marin_karin",
+    "nameEn": "Marin Karin",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "masquerade",
+    "nameEn": "Masquerade",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 25
+    },
+    "uniqueToName": "Ella"
+  },
+  {
+    "id": "masukukaja",
+    "nameEn": "Masukukaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 7/31 10/23 CJ Aquarium"
+  },
+  {
+    "id": "masukunda",
+    "nameEn": "Masukunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 8/28 11/27 CJ Aquarium"
+  },
+  {
+    "id": "matarukaja",
+    "nameEn": "Matarukaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 7/10 10/9"
+  },
+  {
+    "id": "matarunda",
+    "nameEn": "Matarunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 8/7 11/6"
+  },
+  {
+    "id": "mazio",
+    "nameEn": "Mazio",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "maziodyne",
+    "nameEn": "Maziodyne",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mazionga",
+    "nameEn": "Mazionga",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 16
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Trial 30"
+  },
+  {
+    "id": "me_patra",
+    "nameEn": "Me Patra",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "media",
+    "nameEn": "Media",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 7
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mediarahan",
+    "nameEn": "Mediarahan",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 30
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mediarama",
+    "nameEn": "Mediarama",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "megaton_raid",
+    "nameEn": "Megaton Raid",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "megido",
+    "nameEn": "Megido",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 15
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "megidola",
+    "nameEn": "Megidola",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "megidolaon",
+    "nameEn": "Megidolaon",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 38
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mementos_scan",
+    "nameEn": "Mementos Scan",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "memory_blow",
+    "nameEn": "Memory Blow",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 15
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mind_slice",
+    "nameEn": "Mind Slice",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 19
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "miracle_punch",
+    "nameEn": "Miracle Punch",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "miracle_rush",
+    "nameEn": "Miracle Rush",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 16
+    },
+    "uniqueToName": "Diego"
+  },
+  {
+    "id": "money_boost",
+    "nameEn": "Money Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "moral_support",
+    "nameEn": "Moral Support",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "morning_star",
+    "nameEn": "Morning Star",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 54
+    },
+    "uniqueToName": "Lucifer"
+  },
+  {
+    "id": "mudo",
+    "nameEn": "Mudo",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "mudo_boost",
+    "nameEn": "Mudo Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "mudoon",
+    "nameEn": "Mudoon",
+    "element": "curse",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "myriad_slashes",
+    "nameEn": "Myriad Slashes",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 20
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "myriad_truths",
+    "nameEn": "Myriad Truths",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 40
+    },
+    "uniqueToName": "Izanagi-no-Okami"
+  },
+  {
+    "id": "negative_pile",
+    "nameEn": "Negative Pile",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "neo_cadenza",
+    "nameEn": "Neo Cadenza",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": "Orpheus F"
+  },
+  {
+    "id": "nocturnal_flash",
+    "nameEn": "Nocturnal Flash",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "nuke_amp",
+    "nameEn": "Nuke Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "nuke_boost",
+    "nameEn": "Nuke Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "nuke_break",
+    "nameEn": "Nuke Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "nuke_wall",
+    "nameEn": "Nuke Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "null_bless",
+    "nameEn": "Null Bless",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_brainwash",
+    "nameEn": "Null Brainwash",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_burn",
+    "nameEn": "Null Burn",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_confuse",
+    "nameEn": "Null Confuse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_curse",
+    "nameEn": "Null Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_despair",
+    "nameEn": "Null Despair",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_dizzy",
+    "nameEn": "Null Dizzy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_elec",
+    "nameEn": "Null Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_fear",
+    "nameEn": "Null Fear",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_fire",
+    "nameEn": "Null Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_forget",
+    "nameEn": "Null Forget",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_freeze",
+    "nameEn": "Null Freeze",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_hunger",
+    "nameEn": "Null Hunger",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_ice",
+    "nameEn": "Null Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_mortal",
+    "nameEn": "Null Mortal",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_nuke",
+    "nameEn": "Null Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_phys",
+    "nameEn": "Null Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_psy",
+    "nameEn": "Null Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_rage",
+    "nameEn": "Null Rage",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_shock",
+    "nameEn": "Null Shock",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_sleep",
+    "nameEn": "Null Sleep",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_wind",
+    "nameEn": "Null Wind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "ominous_words",
+    "nameEn": "Ominous Words",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "one_shot_kill",
+    "nameEn": "One-shot Kill",
+    "element": "gun",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 17
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "oni_kagura",
+    "nameEn": "Oni Kagura",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "oratorio",
+    "nameEn": "Oratorio",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 38
+    },
+    "uniqueToName": "Messiah"
+  },
+  {
+    "id": "panta_rhei",
+    "nameEn": "Panta Rhei",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 42
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "patra",
+    "nameEn": "Patra",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "phantom_show",
+    "nameEn": "Phantom Show",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": "Raoul"
+  },
+  {
+    "id": "position_hack",
+    "nameEn": "Position Hack",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "power_slash",
+    "nameEn": "Power Slash",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "president_s_insight",
+    "nameEn": "President's Insight",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 15
+    },
+    "uniqueToName": "Ring of Greed",
+    "cardSourceName": "Ring of Greed"
+  },
+  {
+    "id": "psi",
+    "nameEn": "Psi",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Theater"
+  },
+  {
+    "id": "psio",
+    "nameEn": "Psio",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "psiodyne",
+    "nameEn": "Psiodyne",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "psy_amp",
+    "nameEn": "Psy Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "psy_boost",
+    "nameEn": "Psy Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "psy_break",
+    "nameEn": "Psy Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "psy_wall",
+    "nameEn": "Psy Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "psycho_blast",
+    "nameEn": "Psycho Blast",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 54
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "psycho_force",
+    "nameEn": "Psycho Force",
+    "element": "psy",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "pulinpa",
+    "nameEn": "Pulinpa",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "rage_boost",
+    "nameEn": "Rage Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "rakukaja",
+    "nameEn": "Rakukaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Sky Tree"
+  },
+  {
+    "id": "rakunda",
+    "nameEn": "Rakunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "rampage",
+    "nameEn": "Rampage",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 13
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "rebellion",
+    "nameEn": "Rebellion",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 5
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "rebellion_blade",
+    "nameEn": "Rebellion Blade",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 99
+    },
+    "uniqueToName": "Hereward"
+  },
+  {
+    "id": "recarm",
+    "nameEn": "Recarm",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "regenerate_1",
+    "nameEn": "Regenerate 1",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "regenerate_2",
+    "nameEn": "Regenerate 2",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "regenerate_3",
+    "nameEn": "Regenerate 3",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "CJ Art Museum"
+  },
+  {
+    "id": "repel_bless",
+    "nameEn": "Repel Bless",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_curse",
+    "nameEn": "Repel Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_elec",
+    "nameEn": "Repel Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_fire",
+    "nameEn": "Repel Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_ice",
+    "nameEn": "Repel Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_nuke",
+    "nameEn": "Repel Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_phys",
+    "nameEn": "Repel Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_psy",
+    "nameEn": "Repel Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "repel_wind",
+    "nameEn": "Repel Wind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_bless",
+    "nameEn": "Resist Bless",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_brainwash",
+    "nameEn": "Resist Brainwash",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_burn",
+    "nameEn": "Resist Burn",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_confuse",
+    "nameEn": "Resist Confuse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_curse",
+    "nameEn": "Resist Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_despair",
+    "nameEn": "Resist Despair",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_dizzy",
+    "nameEn": "Resist Dizzy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_elec",
+    "nameEn": "Resist Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_fear",
+    "nameEn": "Resist Fear",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_fire",
+    "nameEn": "Resist Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_forget",
+    "nameEn": "Resist Forget",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_freeze",
+    "nameEn": "Resist Freeze",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_hunger",
+    "nameEn": "Resist Hunger",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_ice",
+    "nameEn": "Resist Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_nuke",
+    "nameEn": "Resist Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_phys",
+    "nameEn": "Resist Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_psy",
+    "nameEn": "Resist Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_rage",
+    "nameEn": "Resist Rage",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_shock",
+    "nameEn": "Resist Shock",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_sleep",
+    "nameEn": "Resist Sleep",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_wind",
+    "nameEn": "Resist Wind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "reverse_rub",
+    "nameEn": "Reverse Rub",
+    "element": "ailment",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "revolution",
+    "nameEn": "Revolution",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 5
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "riot_gun",
+    "nameEn": "Riot Gun",
+    "element": "gun",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 24
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "rising_slash",
+    "nameEn": "Rising Slash",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 14
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "salvation",
+    "nameEn": "Salvation",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "samarecarm",
+    "nameEn": "Samarecarm",
+    "element": "healing",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Church"
+  },
+  {
+    "id": "samsara",
+    "nameEn": "Samsara",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 40
+    },
+    "uniqueToName": "Daisoujou"
+  },
+  {
+    "id": "samurai_s_ruling",
+    "nameEn": "Samurai's Ruling",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "self_destruct",
+    "nameEn": "Self-Destruct",
+    "element": "almighty",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "sharp_student",
+    "nameEn": "Sharp Student",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "CJ Gym"
+  },
+  {
+    "id": "shining_arrows",
+    "nameEn": "Shining Arrows",
+    "element": "bless",
+    "cost": {
+      "unit": "sp",
+      "value": 22
+    },
+    "uniqueToName": "Kaguya"
+  },
+  {
+    "id": "shock_boost",
+    "nameEn": "Shock Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "skull_cracker",
+    "nameEn": "Skull Cracker",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "sledgehammer",
+    "nameEn": "Sledgehammer",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 10
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "sleep_boost",
+    "nameEn": "Sleep Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "snap",
+    "nameEn": "Snap",
+    "element": "gun",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "soul_chain",
+    "nameEn": "Soul Chain",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion"
+  },
+  {
+    "id": "soul_touch",
+    "nameEn": "Soul Touch",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "speed_master",
+    "nameEn": "Speed Master",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "spell_master",
+    "nameEn": "Spell Master",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 1/29"
+  },
+  {
+    "id": "spirit_drain",
+    "nameEn": "Spirit Drain",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "spirit_leech",
+    "nameEn": "Spirit Leech",
+    "element": "almighty",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "stagnant_air",
+    "nameEn": "Stagnant Air",
+    "element": "almighty",
+    "cost": {
+      "unit": "sp",
+      "value": 5
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "stealth",
+    "nameEn": "Stealth",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "stomach_blow",
+    "nameEn": "Stomach Blow",
+    "element": "phys",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "subrecover_hp",
+    "nameEn": "Subrecover HP",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "subrecover_hp_ex",
+    "nameEn": "Subrecover HP EX",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "subrecover_sp",
+    "nameEn": "Subrecover SP",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "subrecover_sp_ex",
+    "nameEn": "Subrecover SP EX",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "sukukaja",
+    "nameEn": "Sukukaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Sky Tree"
+  },
+  {
+    "id": "sukunda",
+    "nameEn": "Sukunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "summon",
+    "nameEn": "Summon",
+    "element": "almighty",
+    "cost": null,
+    "uniqueToName": "Enemies"
+  },
+  {
+    "id": "support_plus_1",
+    "nameEn": "Support Plus 1",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon",
+    "cardSourceName": "Jazz 1"
+  },
+  {
+    "id": "support_plus_2",
+    "nameEn": "Support Plus 2",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon",
+    "cardSourceName": "Jazz 2"
+  },
+  {
+    "id": "support_plus_3",
+    "nameEn": "Support Plus 3",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon",
+    "cardSourceName": "Jazz 3"
+  },
+  {
+    "id": "support_rate_up",
+    "nameEn": "Support Rate Up",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon",
+    "cardSourceName": "Jazz 4"
+  },
+  {
+    "id": "survival_trick",
+    "nameEn": "Survival Trick",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "swift_strike",
+    "nameEn": "Swift Strike",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 17
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "sword_dance",
+    "nameEn": "Sword Dance",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 21
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "tarukaja",
+    "nameEn": "Tarukaja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Sky Tree"
+  },
+  {
+    "id": "tarunda",
+    "nameEn": "Tarunda",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "taunt",
+    "nameEn": "Taunt",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 3
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "tempest_slash",
+    "nameEn": "Tempest Slash",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 17
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "tentarafoo",
+    "nameEn": "Tentarafoo",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "terror_claw",
+    "nameEn": "Terror Claw",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "tetra_break",
+    "nameEn": "Tetra Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 9
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "tetraja",
+    "nameEn": "Tetraja",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "CJ Maid Cafe"
+  },
+  {
+    "id": "tetrakarn",
+    "nameEn": "Tetrakarn",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 24
+    },
+    "uniqueToName": null,
+    "cardSourceName": "Jazz 10/2 CJ Destiny Land"
+  },
+  {
+    "id": "thermopylae",
+    "nameEn": "Thermopylae",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 30
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "thunder_reign",
+    "nameEn": "Thunder Reign",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "titanomachia",
+    "nameEn": "Titanomachia",
+    "element": "fire",
+    "cost": {
+      "unit": "sp",
+      "value": 34
+    },
+    "uniqueToName": "Asterius"
+  },
+  {
+    "id": "touch_n_go",
+    "nameEn": "Touch n' Go",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "treasure_reboot",
+    "nameEn": "Treasure Reboot",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "treasure_skimmer",
+    "nameEn": "Treasure Skimmer",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Necronomicon"
+  },
+  {
+    "id": "trigger_happy",
+    "nameEn": "Trigger Happy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "triple_down",
+    "nameEn": "Triple Down",
+    "element": "gun",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 16
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "tyrant_s_mind",
+    "nameEn": "Tyrant's Mind",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Satanel"
+  },
+  {
+    "id": "tyrant_s_will",
+    "nameEn": "Tyrant's Will",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 15
+    },
+    "uniqueToName": "Ring of Pride",
+    "cardSourceName": "Ring of Pride"
+  },
+  {
+    "id": "ultimate_support",
+    "nameEn": "Ultimate Support",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Al Azif"
+  },
+  {
+    "id": "unshaken_will",
+    "nameEn": "Unshaken Will",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": "Asura"
+  },
+  {
+    "id": "vacuum_wave",
+    "nameEn": "Vacuum Wave",
+    "element": "wind",
+    "cost": {
+      "unit": "sp",
+      "value": 48
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "vajra_blast",
+    "nameEn": "Vajra Blast",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 13
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "vault_guardian",
+    "nameEn": "Vault Guardian",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 20
+    },
+    "uniqueToName": "Ring of Gluttony",
+    "cardSourceName": "Ring of Gluttony"
+  },
+  {
+    "id": "vicious_strike",
+    "nameEn": "Vicious Strike",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "victory_cry",
+    "nameEn": "Victory Cry",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "vorpal_blade",
+    "nameEn": "Vorpal Blade",
+    "element": "phys",
+    "cost": {
+      "unit": "hpPercent",
+      "value": 23
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "wage_war",
+    "nameEn": "Wage War",
+    "element": "ailment",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "wild_thunder",
+    "nameEn": "Wild Thunder",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 54
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "wind_amp",
+    "nameEn": "Wind Amp",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "wind_boost",
+    "nameEn": "Wind Boost",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "wind_break",
+    "nameEn": "Wind Break",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 6
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "wind_wall",
+    "nameEn": "Wind Wall",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 18
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "wings_of_wisdom",
+    "nameEn": "Wings of Wisdom",
+    "element": "support",
+    "cost": {
+      "unit": "sp",
+      "value": 10
+    },
+    "uniqueToName": "Ring of Wrath",
+    "cardSourceName": "Ring of Wrath"
+  },
+  {
+    "id": "zio",
+    "nameEn": "Zio",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 4
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "ziodyne",
+    "nameEn": "Ziodyne",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 12
+    },
+    "uniqueToName": null
+  },
+  {
+    "id": "zionga",
+    "nameEn": "Zionga",
+    "element": "electric",
+    "cost": {
+      "unit": "sp",
+      "value": 8
+    },
+    "uniqueToName": null
+  }
+]
