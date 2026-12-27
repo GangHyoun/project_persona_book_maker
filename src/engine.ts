@@ -1,6 +1,7 @@
 import personaData from './data/p5r/personas.json'
 import nameData from './data/p5r/names.ko.candidates.json'
 import skillData from './data/p5r/skills.json'
+import externalSkills from './data/p5r/external-skills.json'
 import traitData from './data/p5r/traits.json'
 import ruleData from './data/p5r/fusion-rules.json'
 import koreanLabels from './data/p5r/labels.ko.json'
@@ -15,11 +16,14 @@ export type Persona = {
 export const personas = personaData as Persona[]
 export const byId = new Map(personas.map(p => [p.id, p]))
 export const korean = new Map(nameData.personas.map(p => [p.id, p.nameKo]))
-export const skills = new Map(skillData.map(p => [p.id, p.nameEn]))
+export const skillInfo = new Map([...skillData, ...externalSkills].map(p => [p.id, p as { id: string; nameEn: string; element: string; uniqueToName?: string | null; cardSourceName?: string }]))
+export const skills = new Map([...skillInfo.values()].map(p => [p.id, p.nameEn]))
+export const externalSkillSources = new Map(externalSkills.map(p => [p.id, p.cardSourceName]))
+const externalLabels = new Map(externalSkills.flatMap(p => 'labelKo' in p && p.labelKo ? [[p.id,p.labelKo] as const] : []))
 export const traits = new Map(traitData.map(p => [p.id, p.nameEn]))
 const skillLabels: Record<string,string> = koreanLabels.skills
 const traitLabels: Record<string,string> = koreanLabels.traits
-export const skillName = (id: string) => skillLabels[id] || skills.get(id) || id
+export const skillName = (id: string) => skillLabels[id] || externalLabels.get(id) || skills.get(id) || id
 export const traitName = (id: string) => traitLabels[id] || traits.get(id) || id
 export const nameOf = (p: Persona) => korean.get(p.id) || p.nameEn
 export const arcanaNames: Record<string, string> = {

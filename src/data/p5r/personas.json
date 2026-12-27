@@ -6229,12 +6229,12 @@
         "initial": true
       },
       {
-        "skillId": "dodge_psy",
+        "skillId": "sledgehammer",
         "learnLevel": 27,
         "initial": false
       },
       {
-        "skillId": "sledgehammer",
+        "skillId": "dodge_psy",
         "learnLevel": 28,
         "initial": false
       },

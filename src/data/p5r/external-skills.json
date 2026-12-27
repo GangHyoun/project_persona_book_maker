@@ -1,0 +1,24 @@
+[
+  {
+    "id": "almighty_amp",
+    "nameEn": "Almighty Amp",
+    "element": "passive",
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion",
+    "labelKo": "만능 하이부스터"
+  },
+  {
+    "id": "magic_ability",
+    "nameEn": "Magic Ability",
+    "element": "passive",
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion"
+  },
+  {
+    "id": "soul_chain",
+    "nameEn": "Soul Chain",
+    "element": "passive",
+    "uniqueToName": null,
+    "cardSourceName": "Network Fusion"
+  }
+]

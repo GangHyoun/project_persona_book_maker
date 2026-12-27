@@ -65,11 +65,6 @@
     "uniqueToName": null
   },
   {
-    "id": "cool_customer",
-    "nameEn": "Cool Customer",
-    "uniqueToName": "Lucy"
-  },
-  {
     "id": "country_maker",
     "nameEn": "Country Maker",
     "uniqueToName": "Izanagi-no-Okami"
@@ -105,19 +100,9 @@
     "uniqueToName": null
   },
   {
-    "id": "eccentric_temper",
-    "nameEn": "Eccentric Temper",
-    "uniqueToName": "William"
-  },
-  {
     "id": "electric_bloodline",
     "nameEn": "Electric Bloodline",
     "uniqueToName": null
-  },
-  {
-    "id": "explosive_scheme",
-    "nameEn": "Explosive Scheme",
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "foul_odor",
@@ -138,16 +123,6 @@
     "id": "frigid_bloodline",
     "nameEn": "Frigid Bloodline",
     "uniqueToName": null
-  },
-  {
-    "id": "gaia_blessing",
-    "nameEn": "Gaia Blessing",
-    "uniqueToName": "Agnes"
-  },
-  {
-    "id": "gaia_pact",
-    "nameEn": "Gaia Pact",
-    "uniqueToName": "Johanna"
   },
   {
     "id": "ghost_nest",
@@ -200,24 +175,9 @@
     "uniqueToName": "Magatsu-Izanagi"
   },
   {
-    "id": "icy_glare",
-    "nameEn": "Icy Glare",
-    "uniqueToName": "Milady"
-  },
-  {
     "id": "immunity",
     "nameEn": "Immunity",
     "uniqueToName": null
-  },
-  {
-    "id": "infinite_scheme",
-    "nameEn": "Infinite Scheme",
-    "uniqueToName": "Al Azif"
-  },
-  {
-    "id": "ingenious_spirit",
-    "nameEn": "Ingenious Spirit",
-    "uniqueToName": "Hereward"
   },
   {
     "id": "intense_focus",
@@ -250,19 +210,9 @@
     "uniqueToName": null
   },
   {
-    "id": "majestic_presence",
-    "nameEn": "Majestic Presence",
-    "uniqueToName": "Diego"
-  },
-  {
     "id": "martyr_s_gift",
     "nameEn": "Martyr's Gift",
     "uniqueToName": null
-  },
-  {
-    "id": "mastery_of_magic",
-    "nameEn": "Mastery of Magic",
-    "uniqueToName": "Carmen"
   },
   {
     "id": "mighty_gaze",
@@ -300,11 +250,6 @@
     "uniqueToName": null
   },
   {
-    "id": "pinnacle_of_magic",
-    "nameEn": "Pinnacle of Magic",
-    "uniqueToName": "Celestine"
-  },
-  {
     "id": "positive_thoughts",
     "nameEn": "Positive Thoughts",
     "uniqueToName": null
@@ -315,19 +260,9 @@
     "uniqueToName": null
   },
   {
-    "id": "proud_presence",
-    "nameEn": "Proud Presence",
-    "uniqueToName": "Zorro"
-  },
-  {
     "id": "psychic_bloodline",
     "nameEn": "Psychic Bloodline",
     "uniqueToName": null
-  },
-  {
-    "id": "raging_temper",
-    "nameEn": "Raging Temper",
-    "uniqueToName": "Captain Kidd"
   },
   {
     "id": "rare_antibody",
@@ -355,11 +290,6 @@
     "uniqueToName": null
   },
   {
-    "id": "scoundrel_eyes",
-    "nameEn": "Scoundrel Eyes",
-    "uniqueToName": "Goemon"
-  },
-  {
     "id": "skillful_combo",
     "nameEn": "Skillful Combo",
     "uniqueToName": null
@@ -378,11 +308,6 @@
     "id": "striking_weight",
     "nameEn": "Striking Weight",
     "uniqueToName": null
-  },
-  {
-    "id": "tactical_spirit",
-    "nameEn": "Tactical Spirit",
-    "uniqueToName": "Robin Hood"
   },
   {
     "id": "tag_team",
@@ -410,24 +335,9 @@
     "uniqueToName": null
   },
   {
-    "id": "unparalleled_eyes",
-    "nameEn": "Unparalleled Eyes",
-    "uniqueToName": "Gorokichi"
-  },
-  {
     "id": "vahana_s_wings",
     "nameEn": "Vahana's Wings",
     "uniqueToName": null
-  },
-  {
-    "id": "veil_of_midnight",
-    "nameEn": "Veil of Midnight",
-    "uniqueToName": "Cendrillon"
-  },
-  {
-    "id": "veil_of_sunrise",
-    "nameEn": "Veil of Sunrise",
-    "uniqueToName": "Ella"
   },
   {
     "id": "vitality_of_the_tree",
