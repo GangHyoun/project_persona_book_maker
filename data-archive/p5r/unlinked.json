@@ -1,0 +1,1033 @@
+{
+  "game": "p5r",
+  "reason": "No reference from current personas' skills, traitId or inheritanceTraitIds.",
+  "skills": [
+    {
+      "originalIndex": 2,
+      "record": {
+        "id": "absorb_elec",
+        "nameEn": "Absorb Elec",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null,
+        "cardSourceName": "Foggy Day ???"
+      },
+      "labelKo": "전격 흡수"
+    },
+    {
+      "originalIndex": 12,
+      "record": {
+        "id": "active_support",
+        "nameEn": "Active Support",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 21,
+      "record": {
+        "id": "all_out_attack_boost",
+        "nameEn": "All-out Attack Boost",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 22,
+      "record": {
+        "id": "almighty_amp",
+        "nameEn": "Almighty Amp",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null,
+        "cardSourceName": "Network Fusion"
+      },
+      "labelKo": "만능 하이부스터"
+    },
+    {
+      "originalIndex": 27,
+      "record": {
+        "id": "analysis",
+        "nameEn": "Analysis",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 34,
+      "record": {
+        "id": "attract",
+        "nameEn": "Attract",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 4
+        },
+        "uniqueToName": null,
+        "cardSourceName": "Fusion Mutation"
+      }
+    },
+    {
+      "originalIndex": 44,
+      "record": {
+        "id": "bleeding_dry_brush",
+        "nameEn": "Bleeding Dry Brush",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 22
+        },
+        "uniqueToName": "Ring of Vanity",
+        "cardSourceName": "Ring of Vanity"
+      }
+    },
+    {
+      "originalIndex": 53,
+      "record": {
+        "id": "brave_step",
+        "nameEn": "Brave Step",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 16
+        },
+        "uniqueToName": "Cendrillon"
+      }
+    },
+    {
+      "originalIndex": 59,
+      "record": {
+        "id": "champion_s_cup",
+        "nameEn": "Champion's Cup",
+        "element": "healing",
+        "cost": {
+          "unit": "sp",
+          "value": 10
+        },
+        "uniqueToName": "Ring of Lust",
+        "cardSourceName": "Ring of Lust"
+      }
+    },
+    {
+      "originalIndex": 61,
+      "record": {
+        "id": "checkmate",
+        "nameEn": "Checkmate",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 90
+        },
+        "uniqueToName": "Agnes"
+      }
+    },
+    {
+      "originalIndex": 64,
+      "record": {
+        "id": "conceal",
+        "nameEn": "Conceal",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 4
+        },
+        "uniqueToName": null,
+        "cardSourceName": "Fusion Mutation"
+      }
+    },
+    {
+      "originalIndex": 107,
+      "record": {
+        "id": "exp_boost",
+        "nameEn": "EXP Boost",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 115,
+      "record": {
+        "id": "emergency_shift",
+        "nameEn": "Emergency Shift",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 131,
+      "record": {
+        "id": "famine_s_scream",
+        "nameEn": "Famine's Scream",
+        "element": "ailment",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 134,
+      "record": {
+        "id": "fighting_spirit",
+        "nameEn": "Fighting Spirit",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 80
+        },
+        "uniqueToName": "William"
+      }
+    },
+    {
+      "originalIndex": 135,
+      "record": {
+        "id": "final_guard",
+        "nameEn": "Final Guard",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 150,
+      "record": {
+        "id": "gambler_s_foresight",
+        "nameEn": "Gambler's Foresight",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 20
+        },
+        "uniqueToName": "Ring of Envy",
+        "cardSourceName": "Ring of Envy"
+      }
+    },
+    {
+      "originalIndex": 159,
+      "record": {
+        "id": "great_aim",
+        "nameEn": "Great Aim",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 163,
+      "record": {
+        "id": "guiding_tendril",
+        "nameEn": "Guiding Tendril",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 20
+        },
+        "uniqueToName": "Ring of Sorrow",
+        "cardSourceName": "Ring of Sorrow"
+      }
+    },
+    {
+      "originalIndex": 175,
+      "record": {
+        "id": "high_energy",
+        "nameEn": "High Energy",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 80
+        },
+        "uniqueToName": "Celestine"
+      }
+    },
+    {
+      "originalIndex": 179,
+      "record": {
+        "id": "hyakka_ryouran",
+        "nameEn": "Hyakka Ryouran",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 90
+        },
+        "uniqueToName": "Gorokichi"
+      }
+    },
+    {
+      "originalIndex": 195,
+      "record": {
+        "id": "kuzunoha_s_order",
+        "nameEn": "Kuzunoha's Order",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 196,
+      "record": {
+        "id": "laevateinn",
+        "nameEn": "Laevateinn",
+        "element": "phys",
+        "cost": {
+          "unit": "hpPercent",
+          "value": 25
+        },
+        "uniqueToName": "Loki"
+      }
+    },
+    {
+      "originalIndex": 199,
+      "record": {
+        "id": "life_boost",
+        "nameEn": "Life Boost",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 201,
+      "record": {
+        "id": "life_leech",
+        "nameEn": "Life Leech",
+        "element": "almighty",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 202,
+      "record": {
+        "id": "life_wall",
+        "nameEn": "Life Wall",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 95
+        },
+        "uniqueToName": "Lucy"
+      }
+    },
+    {
+      "originalIndex": 220,
+      "record": {
+        "id": "magic_ability",
+        "nameEn": "Magic Ability",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null,
+        "cardSourceName": "Network Fusion"
+      }
+    },
+    {
+      "originalIndex": 241,
+      "record": {
+        "id": "masquerade",
+        "nameEn": "Masquerade",
+        "element": "phys",
+        "cost": {
+          "unit": "hpPercent",
+          "value": 25
+        },
+        "uniqueToName": "Ella"
+      }
+    },
+    {
+      "originalIndex": 257,
+      "record": {
+        "id": "mementos_scan",
+        "nameEn": "Mementos Scan",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 261,
+      "record": {
+        "id": "miracle_rush",
+        "nameEn": "Miracle Rush",
+        "element": "phys",
+        "cost": {
+          "unit": "hpPercent",
+          "value": 16
+        },
+        "uniqueToName": "Diego"
+      }
+    },
+    {
+      "originalIndex": 262,
+      "record": {
+        "id": "money_boost",
+        "nameEn": "Money Boost",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 263,
+      "record": {
+        "id": "moral_support",
+        "nameEn": "Moral Support",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 276,
+      "record": {
+        "id": "nuke_wall",
+        "nameEn": "Nuke Wall",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 18
+        },
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 279,
+      "record": {
+        "id": "null_burn",
+        "nameEn": "Null Burn",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 282,
+      "record": {
+        "id": "null_despair",
+        "nameEn": "Null Despair",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 285,
+      "record": {
+        "id": "null_fear",
+        "nameEn": "Null Fear",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 288,
+      "record": {
+        "id": "null_freeze",
+        "nameEn": "Null Freeze",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 289,
+      "record": {
+        "id": "null_hunger",
+        "nameEn": "Null Hunger",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 291,
+      "record": {
+        "id": "null_mortal",
+        "nameEn": "Null Mortal",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 292,
+      "record": {
+        "id": "null_nuke",
+        "nameEn": "Null Nuke",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "핵열 무효"
+    },
+    {
+      "originalIndex": 294,
+      "record": {
+        "id": "null_psy",
+        "nameEn": "Null Psy",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "염동 무효"
+    },
+    {
+      "originalIndex": 296,
+      "record": {
+        "id": "null_shock",
+        "nameEn": "Null Shock",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 306,
+      "record": {
+        "id": "position_hack",
+        "nameEn": "Position Hack",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 308,
+      "record": {
+        "id": "president_s_insight",
+        "nameEn": "President's Insight",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 15
+        },
+        "uniqueToName": "Ring of Greed",
+        "cardSourceName": "Ring of Greed"
+      }
+    },
+    {
+      "originalIndex": 324,
+      "record": {
+        "id": "rebellion_blade",
+        "nameEn": "Rebellion Blade",
+        "element": "almighty",
+        "cost": {
+          "unit": "sp",
+          "value": 99
+        },
+        "uniqueToName": "Hereward"
+      }
+    },
+    {
+      "originalIndex": 340,
+      "record": {
+        "id": "resist_burn",
+        "nameEn": "Resist Burn",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 342,
+      "record": {
+        "id": "resist_curse",
+        "nameEn": "Resist Curse",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "주원 내성"
+    },
+    {
+      "originalIndex": 345,
+      "record": {
+        "id": "resist_elec",
+        "nameEn": "Resist Elec",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "전격 내성"
+    },
+    {
+      "originalIndex": 347,
+      "record": {
+        "id": "resist_fire",
+        "nameEn": "Resist Fire",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "화염 내성"
+    },
+    {
+      "originalIndex": 349,
+      "record": {
+        "id": "resist_freeze",
+        "nameEn": "Resist Freeze",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 350,
+      "record": {
+        "id": "resist_hunger",
+        "nameEn": "Resist Hunger",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 351,
+      "record": {
+        "id": "resist_ice",
+        "nameEn": "Resist Ice",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "빙결 내성"
+    },
+    {
+      "originalIndex": 352,
+      "record": {
+        "id": "resist_nuke",
+        "nameEn": "Resist Nuke",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "핵열 내성"
+    },
+    {
+      "originalIndex": 353,
+      "record": {
+        "id": "resist_phys",
+        "nameEn": "Resist Phys",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      },
+      "labelKo": "물리 내성"
+    },
+    {
+      "originalIndex": 355,
+      "record": {
+        "id": "resist_rage",
+        "nameEn": "Resist Rage",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 356,
+      "record": {
+        "id": "resist_shock",
+        "nameEn": "Resist Shock",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 359,
+      "record": {
+        "id": "reverse_rub",
+        "nameEn": "Reverse Rub",
+        "element": "ailment",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 366,
+      "record": {
+        "id": "samurai_s_ruling",
+        "nameEn": "Samurai's Ruling",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 367,
+      "record": {
+        "id": "self_destruct",
+        "nameEn": "Self-Destruct",
+        "element": "almighty",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 375,
+      "record": {
+        "id": "soul_chain",
+        "nameEn": "Soul Chain",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null,
+        "cardSourceName": "Network Fusion"
+      }
+    },
+    {
+      "originalIndex": 376,
+      "record": {
+        "id": "soul_touch",
+        "nameEn": "Soul Touch",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 380,
+      "record": {
+        "id": "spirit_leech",
+        "nameEn": "Spirit Leech",
+        "element": "almighty",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 382,
+      "record": {
+        "id": "stealth",
+        "nameEn": "Stealth",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": null
+      }
+    },
+    {
+      "originalIndex": 383,
+      "record": {
+        "id": "stomach_blow",
+        "nameEn": "Stomach Blow",
+        "element": "phys",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 384,
+      "record": {
+        "id": "subrecover_hp",
+        "nameEn": "Subrecover HP",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 385,
+      "record": {
+        "id": "subrecover_hp_ex",
+        "nameEn": "Subrecover HP EX",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 386,
+      "record": {
+        "id": "subrecover_sp",
+        "nameEn": "Subrecover SP",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 387,
+      "record": {
+        "id": "subrecover_sp_ex",
+        "nameEn": "Subrecover SP EX",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 390,
+      "record": {
+        "id": "summon",
+        "nameEn": "Summon",
+        "element": "almighty",
+        "cost": null,
+        "uniqueToName": "Enemies"
+      }
+    },
+    {
+      "originalIndex": 391,
+      "record": {
+        "id": "support_plus_1",
+        "nameEn": "Support Plus 1",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon",
+        "cardSourceName": "Jazz 1"
+      }
+    },
+    {
+      "originalIndex": 392,
+      "record": {
+        "id": "support_plus_2",
+        "nameEn": "Support Plus 2",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon",
+        "cardSourceName": "Jazz 2"
+      }
+    },
+    {
+      "originalIndex": 393,
+      "record": {
+        "id": "support_plus_3",
+        "nameEn": "Support Plus 3",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon",
+        "cardSourceName": "Jazz 3"
+      }
+    },
+    {
+      "originalIndex": 394,
+      "record": {
+        "id": "support_rate_up",
+        "nameEn": "Support Rate Up",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon",
+        "cardSourceName": "Jazz 4"
+      }
+    },
+    {
+      "originalIndex": 411,
+      "record": {
+        "id": "treasure_reboot",
+        "nameEn": "Treasure Reboot",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 412,
+      "record": {
+        "id": "treasure_skimmer",
+        "nameEn": "Treasure Skimmer",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 416,
+      "record": {
+        "id": "tyrant_s_will",
+        "nameEn": "Tyrant's Will",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 15
+        },
+        "uniqueToName": "Ring of Pride",
+        "cardSourceName": "Ring of Pride"
+      }
+    },
+    {
+      "originalIndex": 417,
+      "record": {
+        "id": "ultimate_support",
+        "nameEn": "Ultimate Support",
+        "element": "passive",
+        "cost": null,
+        "uniqueToName": "Al Azif"
+      }
+    },
+    {
+      "originalIndex": 421,
+      "record": {
+        "id": "vault_guardian",
+        "nameEn": "Vault Guardian",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 20
+        },
+        "uniqueToName": "Ring of Gluttony",
+        "cardSourceName": "Ring of Gluttony"
+      }
+    },
+    {
+      "originalIndex": 431,
+      "record": {
+        "id": "wings_of_wisdom",
+        "nameEn": "Wings of Wisdom",
+        "element": "support",
+        "cost": {
+          "unit": "sp",
+          "value": 10
+        },
+        "uniqueToName": "Ring of Wrath",
+        "cardSourceName": "Ring of Wrath"
+      }
+    }
+  ],
+  "traits": [
+    {
+      "originalIndex": 13,
+      "record": {
+        "id": "cool_customer",
+        "nameEn": "Cool Customer",
+        "uniqueToName": "Lucy"
+      }
+    },
+    {
+      "originalIndex": 21,
+      "record": {
+        "id": "eccentric_temper",
+        "nameEn": "Eccentric Temper",
+        "uniqueToName": "William"
+      }
+    },
+    {
+      "originalIndex": 23,
+      "record": {
+        "id": "explosive_scheme",
+        "nameEn": "Explosive Scheme",
+        "uniqueToName": "Necronomicon"
+      }
+    },
+    {
+      "originalIndex": 28,
+      "record": {
+        "id": "gaia_blessing",
+        "nameEn": "Gaia Blessing",
+        "uniqueToName": "Agnes"
+      }
+    },
+    {
+      "originalIndex": 29,
+      "record": {
+        "id": "gaia_pact",
+        "nameEn": "Gaia Pact",
+        "uniqueToName": "Johanna"
+      }
+    },
+    {
+      "originalIndex": 40,
+      "record": {
+        "id": "icy_glare",
+        "nameEn": "Icy Glare",
+        "uniqueToName": "Milady"
+      }
+    },
+    {
+      "originalIndex": 42,
+      "record": {
+        "id": "infinite_scheme",
+        "nameEn": "Infinite Scheme",
+        "uniqueToName": "Al Azif"
+      }
+    },
+    {
+      "originalIndex": 43,
+      "record": {
+        "id": "ingenious_spirit",
+        "nameEn": "Ingenious Spirit",
+        "uniqueToName": "Hereward"
+      }
+    },
+    {
+      "originalIndex": 50,
+      "record": {
+        "id": "majestic_presence",
+        "nameEn": "Majestic Presence",
+        "uniqueToName": "Diego"
+      }
+    },
+    {
+      "originalIndex": 52,
+      "record": {
+        "id": "mastery_of_magic",
+        "nameEn": "Mastery of Magic",
+        "uniqueToName": "Carmen"
+      }
+    },
+    {
+      "originalIndex": 60,
+      "record": {
+        "id": "pinnacle_of_magic",
+        "nameEn": "Pinnacle of Magic",
+        "uniqueToName": "Celestine"
+      }
+    },
+    {
+      "originalIndex": 63,
+      "record": {
+        "id": "proud_presence",
+        "nameEn": "Proud Presence",
+        "uniqueToName": "Zorro"
+      }
+    },
+    {
+      "originalIndex": 65,
+      "record": {
+        "id": "raging_temper",
+        "nameEn": "Raging Temper",
+        "uniqueToName": "Captain Kidd"
+      }
+    },
+    {
+      "originalIndex": 71,
+      "record": {
+        "id": "scoundrel_eyes",
+        "nameEn": "Scoundrel Eyes",
+        "uniqueToName": "Goemon"
+      }
+    },
+    {
+      "originalIndex": 76,
+      "record": {
+        "id": "tactical_spirit",
+        "nameEn": "Tactical Spirit",
+        "uniqueToName": "Robin Hood"
+      }
+    },
+    {
+      "originalIndex": 82,
+      "record": {
+        "id": "unparalleled_eyes",
+        "nameEn": "Unparalleled Eyes",
+        "uniqueToName": "Gorokichi"
+      }
+    },
+    {
+      "originalIndex": 84,
+      "record": {
+        "id": "veil_of_midnight",
+        "nameEn": "Veil of Midnight",
+        "uniqueToName": "Cendrillon"
+      }
+    },
+    {
+      "originalIndex": 85,
+      "record": {
+        "id": "veil_of_sunrise",
+        "nameEn": "Veil of Sunrise",
+        "uniqueToName": "Ella"
+      }
+    }
+  ]
+}

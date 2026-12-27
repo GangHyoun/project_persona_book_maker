@@ -14,14 +14,6 @@
     "uniqueToName": null
   },
   {
-    "id": "absorb_elec",
-    "nameEn": "Absorb Elec",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null,
-    "cardSourceName": "Foggy Day ???"
-  },
-  {
     "id": "absorb_fire",
     "nameEn": "Absorb Fire",
     "element": "passive",
@@ -93,13 +85,6 @@
       "value": 30
     },
     "uniqueToName": "Tsukiyomi"
-  },
-  {
-    "id": "active_support",
-    "nameEn": "Active Support",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "adverse_resolve",
@@ -174,21 +159,6 @@
     "cardSourceName": "Jazz 1/15 Foggy Day 50"
   },
   {
-    "id": "all_out_attack_boost",
-    "nameEn": "All-out Attack Boost",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "almighty_amp",
-    "nameEn": "Almighty Amp",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null,
-    "cardSourceName": "Network Fusion"
-  },
-  {
     "id": "almighty_boost",
     "nameEn": "Almighty Boost",
     "element": "passive",
@@ -222,13 +192,6 @@
       "value": 12
     },
     "uniqueToName": null
-  },
-  {
-    "id": "analysis",
-    "nameEn": "Analysis",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "angelic_grace",
@@ -279,17 +242,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": null
-  },
-  {
-    "id": "attract",
-    "nameEn": "Attract",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 4
-    },
-    "uniqueToName": null,
-    "cardSourceName": "Fusion Mutation"
   },
   {
     "id": "auto_maraku",
@@ -373,17 +325,6 @@
     "uniqueToName": null
   },
   {
-    "id": "bleeding_dry_brush",
-    "nameEn": "Bleeding Dry Brush",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 22
-    },
-    "uniqueToName": "Ring of Vanity",
-    "cardSourceName": "Ring of Vanity"
-  },
-  {
     "id": "bless_amp",
     "nameEn": "Bless Amp",
     "element": "passive",
@@ -455,16 +396,6 @@
     "uniqueToName": null
   },
   {
-    "id": "brave_step",
-    "nameEn": "Brave Step",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 16
-    },
-    "uniqueToName": "Cendrillon"
-  },
-  {
     "id": "bufu",
     "nameEn": "Bufu",
     "element": "ice",
@@ -512,17 +443,6 @@
     "uniqueToName": "Orpheus"
   },
   {
-    "id": "champion_s_cup",
-    "nameEn": "Champion's Cup",
-    "element": "healing",
-    "cost": {
-      "unit": "sp",
-      "value": 10
-    },
-    "uniqueToName": "Ring of Lust",
-    "cardSourceName": "Ring of Lust"
-  },
-  {
     "id": "charge",
     "nameEn": "Charge",
     "element": "support",
@@ -532,16 +452,6 @@
     },
     "uniqueToName": null,
     "cardSourceName": "Jazz 9/4"
-  },
-  {
-    "id": "checkmate",
-    "nameEn": "Checkmate",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 90
-    },
-    "uniqueToName": "Agnes"
   },
   {
     "id": "cleave",
@@ -559,17 +469,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": null
-  },
-  {
-    "id": "conceal",
-    "nameEn": "Conceal",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 4
-    },
-    "uniqueToName": null,
-    "cardSourceName": "Fusion Mutation"
   },
   {
     "id": "concentrate",
@@ -944,13 +843,6 @@
     "uniqueToName": null
   },
   {
-    "id": "exp_boost",
-    "nameEn": "EXP Boost",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "eiga",
     "nameEn": "Eiga",
     "element": "curse",
@@ -1013,13 +905,6 @@
       "value": 18
     },
     "uniqueToName": null
-  },
-  {
-    "id": "emergency_shift",
-    "nameEn": "Emergency Shift",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "endure",
@@ -1141,13 +1026,6 @@
     "uniqueToName": null
   },
   {
-    "id": "famine_s_scream",
-    "nameEn": "Famine's Scream",
-    "element": "ailment",
-    "cost": null,
-    "uniqueToName": "Enemies"
-  },
-  {
     "id": "fast_heal",
     "nameEn": "Fast Heal",
     "element": "passive",
@@ -1160,23 +1038,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": null
-  },
-  {
-    "id": "fighting_spirit",
-    "nameEn": "Fighting Spirit",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 80
-    },
-    "uniqueToName": "William"
-  },
-  {
-    "id": "final_guard",
-    "nameEn": "Final Guard",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "fire_amp",
@@ -1299,17 +1160,6 @@
     "uniqueToName": null
   },
   {
-    "id": "gambler_s_foresight",
-    "nameEn": "Gambler's Foresight",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 20
-    },
-    "uniqueToName": "Ring of Envy",
-    "cardSourceName": "Ring of Envy"
-  },
-  {
     "id": "garu",
     "nameEn": "Garu",
     "element": "wind",
@@ -1390,13 +1240,6 @@
     "uniqueToName": null
   },
   {
-    "id": "great_aim",
-    "nameEn": "Great Aim",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "growth_1",
     "nameEn": "Growth 1",
     "element": "passive",
@@ -1417,17 +1260,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": null
-  },
-  {
-    "id": "guiding_tendril",
-    "nameEn": "Guiding Tendril",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 20
-    },
-    "uniqueToName": "Ring of Sorrow",
-    "cardSourceName": "Ring of Sorrow"
   },
   {
     "id": "gun_amp",
@@ -1528,16 +1360,6 @@
     "cardSourceName": "CJ Leblanc"
   },
   {
-    "id": "high_energy",
-    "nameEn": "High Energy",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 80
-    },
-    "uniqueToName": "Celestine"
-  },
-  {
     "id": "holy_benevolence",
     "nameEn": "Holy Benevolence",
     "element": "healing",
@@ -1560,16 +1382,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": "Maria"
-  },
-  {
-    "id": "hyakka_ryouran",
-    "nameEn": "Hyakka Ryouran",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 90
-    },
-    "uniqueToName": "Gorokichi"
   },
   {
     "id": "hysterical_slap",
@@ -1705,23 +1517,6 @@
     "uniqueToName": null
   },
   {
-    "id": "kuzunoha_s_order",
-    "nameEn": "Kuzunoha's Order",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "laevateinn",
-    "nameEn": "Laevateinn",
-    "element": "phys",
-    "cost": {
-      "unit": "hpPercent",
-      "value": 25
-    },
-    "uniqueToName": "Loki"
-  },
-  {
     "id": "last_stand",
     "nameEn": "Last Stand",
     "element": "passive",
@@ -1737,13 +1532,6 @@
     "cardSourceName": "Trial 80"
   },
   {
-    "id": "life_boost",
-    "nameEn": "Life Boost",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "life_drain",
     "nameEn": "Life Drain",
     "element": "almighty",
@@ -1752,23 +1540,6 @@
       "value": 3
     },
     "uniqueToName": null
-  },
-  {
-    "id": "life_leech",
-    "nameEn": "Life Leech",
-    "element": "almighty",
-    "cost": null,
-    "uniqueToName": "Enemies"
-  },
-  {
-    "id": "life_wall",
-    "nameEn": "Life Wall",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 95
-    },
-    "uniqueToName": "Lucy"
   },
   {
     "id": "lucky_punch",
@@ -1940,14 +1711,6 @@
       "value": 30
     },
     "uniqueToName": "Magatsu-Izanagi"
-  },
-  {
-    "id": "magic_ability",
-    "nameEn": "Magic Ability",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null,
-    "cardSourceName": "Network Fusion"
   },
   {
     "id": "mahama",
@@ -2154,16 +1917,6 @@
     "uniqueToName": null
   },
   {
-    "id": "masquerade",
-    "nameEn": "Masquerade",
-    "element": "phys",
-    "cost": {
-      "unit": "hpPercent",
-      "value": 25
-    },
-    "uniqueToName": "Ella"
-  },
-  {
     "id": "masukukaja",
     "nameEn": "Masukukaja",
     "element": "support",
@@ -2319,13 +2072,6 @@
     "uniqueToName": null
   },
   {
-    "id": "mementos_scan",
-    "nameEn": "Mementos Scan",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
     "id": "memory_blow",
     "nameEn": "Memory Blow",
     "element": "phys",
@@ -2354,30 +2100,6 @@
       "value": 8
     },
     "uniqueToName": null
-  },
-  {
-    "id": "miracle_rush",
-    "nameEn": "Miracle Rush",
-    "element": "phys",
-    "cost": {
-      "unit": "hpPercent",
-      "value": 16
-    },
-    "uniqueToName": "Diego"
-  },
-  {
-    "id": "money_boost",
-    "nameEn": "Money Boost",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "moral_support",
-    "nameEn": "Moral Support",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "morning_star",
@@ -2491,16 +2213,6 @@
     "uniqueToName": null
   },
   {
-    "id": "nuke_wall",
-    "nameEn": "Nuke Wall",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 18
-    },
-    "uniqueToName": null
-  },
-  {
     "id": "null_bless",
     "nameEn": "Null Bless",
     "element": "passive",
@@ -2510,13 +2222,6 @@
   {
     "id": "null_brainwash",
     "nameEn": "Null Brainwash",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "null_burn",
-    "nameEn": "Null Burn",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -2536,13 +2241,6 @@
     "uniqueToName": null
   },
   {
-    "id": "null_despair",
-    "nameEn": "Null Despair",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "null_dizzy",
     "nameEn": "Null Dizzy",
     "element": "passive",
@@ -2552,13 +2250,6 @@
   {
     "id": "null_elec",
     "nameEn": "Null Elec",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "null_fear",
-    "nameEn": "Null Fear",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -2578,36 +2269,8 @@
     "uniqueToName": null
   },
   {
-    "id": "null_freeze",
-    "nameEn": "Null Freeze",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "null_hunger",
-    "nameEn": "Null Hunger",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "null_ice",
     "nameEn": "Null Ice",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "null_mortal",
-    "nameEn": "Null Mortal",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "null_nuke",
-    "nameEn": "Null Nuke",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -2620,22 +2283,8 @@
     "uniqueToName": null
   },
   {
-    "id": "null_psy",
-    "nameEn": "Null Psy",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "null_rage",
     "nameEn": "Null Rage",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "null_shock",
-    "nameEn": "Null Shock",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -2725,13 +2374,6 @@
     "uniqueToName": "Raoul"
   },
   {
-    "id": "position_hack",
-    "nameEn": "Position Hack",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
     "id": "power_slash",
     "nameEn": "Power Slash",
     "element": "phys",
@@ -2740,17 +2382,6 @@
       "value": 10
     },
     "uniqueToName": null
-  },
-  {
-    "id": "president_s_insight",
-    "nameEn": "President's Insight",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 15
-    },
-    "uniqueToName": "Ring of Greed",
-    "cardSourceName": "Ring of Greed"
   },
   {
     "id": "psi",
@@ -2896,16 +2527,6 @@
     "uniqueToName": null
   },
   {
-    "id": "rebellion_blade",
-    "nameEn": "Rebellion Blade",
-    "element": "almighty",
-    "cost": {
-      "unit": "sp",
-      "value": 99
-    },
-    "uniqueToName": "Hereward"
-  },
-  {
     "id": "recarm",
     "nameEn": "Recarm",
     "element": "healing",
@@ -3015,22 +2636,8 @@
     "uniqueToName": null
   },
   {
-    "id": "resist_burn",
-    "nameEn": "Resist Burn",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "resist_confuse",
     "nameEn": "Resist Confuse",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_curse",
-    "nameEn": "Resist Curse",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -3050,22 +2657,8 @@
     "uniqueToName": null
   },
   {
-    "id": "resist_elec",
-    "nameEn": "Resist Elec",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "resist_fear",
     "nameEn": "Resist Fear",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_fire",
-    "nameEn": "Resist Fire",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -3078,57 +2671,8 @@
     "uniqueToName": null
   },
   {
-    "id": "resist_freeze",
-    "nameEn": "Resist Freeze",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_hunger",
-    "nameEn": "Resist Hunger",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_ice",
-    "nameEn": "Resist Ice",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_nuke",
-    "nameEn": "Resist Nuke",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_phys",
-    "nameEn": "Resist Phys",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "resist_psy",
     "nameEn": "Resist Psy",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_rage",
-    "nameEn": "Resist Rage",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "resist_shock",
-    "nameEn": "Resist Shock",
     "element": "passive",
     "cost": null,
     "uniqueToName": null
@@ -3146,13 +2690,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": null
-  },
-  {
-    "id": "reverse_rub",
-    "nameEn": "Reverse Rub",
-    "element": "ailment",
-    "cost": null,
-    "uniqueToName": "Enemies"
   },
   {
     "id": "revolution",
@@ -3214,20 +2751,6 @@
       "value": 40
     },
     "uniqueToName": "Daisoujou"
-  },
-  {
-    "id": "samurai_s_ruling",
-    "nameEn": "Samurai's Ruling",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "self_destruct",
-    "nameEn": "Self-Destruct",
-    "element": "almighty",
-    "cost": null,
-    "uniqueToName": "Enemies"
   },
   {
     "id": "sharp_student",
@@ -3292,21 +2815,6 @@
     "uniqueToName": null
   },
   {
-    "id": "soul_chain",
-    "nameEn": "Soul Chain",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null,
-    "cardSourceName": "Network Fusion"
-  },
-  {
-    "id": "soul_touch",
-    "nameEn": "Soul Touch",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
     "id": "speed_master",
     "nameEn": "Speed Master",
     "element": "passive",
@@ -3332,13 +2840,6 @@
     "uniqueToName": null
   },
   {
-    "id": "spirit_leech",
-    "nameEn": "Spirit Leech",
-    "element": "almighty",
-    "cost": null,
-    "uniqueToName": "Enemies"
-  },
-  {
     "id": "stagnant_air",
     "nameEn": "Stagnant Air",
     "element": "almighty",
@@ -3347,48 +2848,6 @@
       "value": 5
     },
     "uniqueToName": null
-  },
-  {
-    "id": "stealth",
-    "nameEn": "Stealth",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": null
-  },
-  {
-    "id": "stomach_blow",
-    "nameEn": "Stomach Blow",
-    "element": "phys",
-    "cost": null,
-    "uniqueToName": "Enemies"
-  },
-  {
-    "id": "subrecover_hp",
-    "nameEn": "Subrecover HP",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
-    "id": "subrecover_hp_ex",
-    "nameEn": "Subrecover HP EX",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
-    "id": "subrecover_sp",
-    "nameEn": "Subrecover SP",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
-    "id": "subrecover_sp_ex",
-    "nameEn": "Subrecover SP EX",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
   },
   {
     "id": "sukukaja",
@@ -3410,45 +2869,6 @@
       "value": 8
     },
     "uniqueToName": null
-  },
-  {
-    "id": "summon",
-    "nameEn": "Summon",
-    "element": "almighty",
-    "cost": null,
-    "uniqueToName": "Enemies"
-  },
-  {
-    "id": "support_plus_1",
-    "nameEn": "Support Plus 1",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon",
-    "cardSourceName": "Jazz 1"
-  },
-  {
-    "id": "support_plus_2",
-    "nameEn": "Support Plus 2",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon",
-    "cardSourceName": "Jazz 2"
-  },
-  {
-    "id": "support_plus_3",
-    "nameEn": "Support Plus 3",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon",
-    "cardSourceName": "Jazz 3"
-  },
-  {
-    "id": "support_rate_up",
-    "nameEn": "Support Rate Up",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon",
-    "cardSourceName": "Jazz 4"
   },
   {
     "id": "survival_trick",
@@ -3608,20 +3028,6 @@
     "uniqueToName": null
   },
   {
-    "id": "treasure_reboot",
-    "nameEn": "Treasure Reboot",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
-    "id": "treasure_skimmer",
-    "nameEn": "Treasure Skimmer",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Necronomicon"
-  },
-  {
     "id": "trigger_happy",
     "nameEn": "Trigger Happy",
     "element": "passive",
@@ -3644,24 +3050,6 @@
     "element": "passive",
     "cost": null,
     "uniqueToName": "Satanel"
-  },
-  {
-    "id": "tyrant_s_will",
-    "nameEn": "Tyrant's Will",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 15
-    },
-    "uniqueToName": "Ring of Pride",
-    "cardSourceName": "Ring of Pride"
-  },
-  {
-    "id": "ultimate_support",
-    "nameEn": "Ultimate Support",
-    "element": "passive",
-    "cost": null,
-    "uniqueToName": "Al Azif"
   },
   {
     "id": "unshaken_will",
@@ -3689,17 +3077,6 @@
       "value": 13
     },
     "uniqueToName": null
-  },
-  {
-    "id": "vault_guardian",
-    "nameEn": "Vault Guardian",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 20
-    },
-    "uniqueToName": "Ring of Gluttony",
-    "cardSourceName": "Ring of Gluttony"
   },
   {
     "id": "vicious_strike",
@@ -3781,17 +3158,6 @@
       "value": 18
     },
     "uniqueToName": null
-  },
-  {
-    "id": "wings_of_wisdom",
-    "nameEn": "Wings of Wisdom",
-    "element": "support",
-    "cost": {
-      "unit": "sp",
-      "value": 10
-    },
-    "uniqueToName": "Ring of Wrath",
-    "cardSourceName": "Ring of Wrath"
   },
   {
     "id": "zio",
