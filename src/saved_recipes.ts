@@ -1,8 +1,11 @@
 import { byId, skillInfo, traits, nameOf, skillName, traitName, available, fuse, recipesFor } from './engine'
 import { normalizePlan, scoreRecipe } from './goal_recommend'
 import type { GoalBuild, Recommendation, TreasureLevel } from './goal_recommend'
+import type { Persona } from './engine'
+import { intermediatePersona } from './multistep'
+import type { FusionStep } from './multistep'
 
-export type SavedRecipe = { id: string; targetId: string; ingredientIds: string[]; build: GoalBuild; treasureLevel?: TreasureLevel; savedAt: number }
+export type SavedRecipe = { id: string; targetId: string; ingredientIds: string[]; build: GoalBuild; treasureLevel?: TreasureLevel; savedAt: number; preparedIds?: string[]; primary?: boolean; step?: FusionStep }
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 export function normalizeSavedRecipes(value: unknown): SavedRecipe[] {
   if(!Array.isArray(value)) return []
@@ -19,7 +22,18 @@ export function normalizeSavedRecipes(value: unknown): SavedRecipe[] {
     const t=r.treasureLevel
     if(t && r.ingredientIds.includes(t.personaId) && [t.min,t.max,t.chosen].every(Number.isFinite) &&
       t.min>=1 && t.max<=99 && t.chosen>=t.min && t.chosen<=t.max) treasureLevel={...t}
-    result.push({id:r.id,targetId:r.targetId,ingredientIds:[...new Set(r.ingredientIds)],build,treasureLevel,
+    let step:FusionStep|undefined
+    const s=r.step
+    if(s && r.ingredientIds.includes(s.targetId) && byId.has(s.targetId) && Array.isArray(s.ingredientIds) &&
+      s.ingredientIds.length>=2 && s.ingredientIds.every(id=>byId.has(id)) && s.build && Array.isArray(s.build.skills) &&
+      Number.isFinite(s.level) && s.level>=byId.get(s.targetId)!.baseLevel && s.level<=99) {
+      step={targetId:s.targetId,ingredientIds:[...new Set(s.ingredientIds)],level:s.level,
+        build:{skills:[...new Set(s.build.skills.filter(id=>skillInfo.has(id)))].slice(0,8),
+          trait:traits.has(s.build.trait)?s.build.trait:'',plan:normalizePlan(s.build.plan)}}
+    }
+    if(s && !step) continue
+    result.push({id:r.id,targetId:r.targetId,ingredientIds:[...new Set(r.ingredientIds)],build,treasureLevel,step,
+      preparedIds:Array.isArray(r.preparedIds)?[...new Set(r.preparedIds.filter(id=>r.ingredientIds!.includes(id)||step?.ingredientIds.includes(id)))]:[],primary:r.primary===true,
       savedAt:typeof r.savedAt==='number' && Number.isFinite(r.savedAt)?r.savedAt:0})
   }
   return result
@@ -27,17 +41,19 @@ export function normalizeSavedRecipes(value: unknown): SavedRecipe[] {
 function signature(r: SavedRecipe) {
   const plan=normalizePlan(r.build.plan)
   return JSON.stringify([r.targetId,[...r.ingredientIds].sort(),r.ingredientIds.slice().sort().map(id=>[id,plan.materialLevels[id]??byId.get(id)?.baseLevel]),
-    [...r.build.skills].sort(),r.build.trait])
+    r.ingredientIds.slice().sort().map(id=>[id,[...(plan.cardSkills[id]||[])].sort()]),
+    [...r.build.skills].sort(),r.build.trait,r.step?[r.step.targetId,[...r.step.ingredientIds].sort(),r.step.level,[...r.step.build.skills].sort(),r.step.build.trait]:null])
 }
-export function makeSavedRecipe(targetId: string, rec: Recommendation, build: GoalBuild): SavedRecipe {
+export function makeSavedRecipe(targetId: string, rec: Recommendation, build: GoalBuild, step?: FusionStep): SavedRecipe {
   const plan=normalizePlan(build.plan)
   const levels:Record<string,number>={}
-  for(const p of rec.recipe.ingredients) levels[p.id]=rec.treasureLevel?.personaId===p.id?rec.treasureLevel.chosen:(plan.materialLevels[p.id]??p.baseLevel)
+  for(const p of rec.recipe.ingredients) levels[p.id]=step?.targetId===p.id?step.level:rec.treasureLevel?.personaId===p.id?rec.treasureLevel.chosen:(plan.materialLevels[p.id]??p.baseLevel)
   plan.materialLevels=levels
+  plan.cardSkills=Object.fromEntries(Object.entries(plan.cardSkills).filter(([id])=>rec.recipe.ingredients.some(p=>p.id===id)))
   plan.lockedIds=plan.lockedIds.filter(id=>id===targetId || rec.recipe.ingredients.some(p=>p.id===id))
   return {id:globalThis.crypto?.randomUUID?.() || Date.now().toString(36)+'-'+Math.random().toString(36).slice(2),
     targetId,ingredientIds:rec.recipe.ingredients.map(p=>p.id),build:{skills:[...build.skills],trait:build.trait,plan},
-    treasureLevel:rec.treasureLevel?{...rec.treasureLevel}:undefined,savedAt:Date.now()}
+    treasureLevel:rec.treasureLevel?{...rec.treasureLevel}:undefined,step,savedAt:Date.now()}
 }
 export function isDuplicateRecipe(list: SavedRecipe[], candidate: SavedRecipe) {
   const key=signature(candidate)
@@ -45,17 +61,51 @@ export function isDuplicateRecipe(list: SavedRecipe[], candidate: SavedRecipe) {
 }
 export function evaluateSaved(r: SavedRecipe, enabled: Set<string>) {
   const target=byId.get(r.targetId)!
-  const ingredients=r.ingredientIds.map(id=>byId.get(id)!).filter(Boolean)
+  const ingredients=r.ingredientIds.map(id=>{
+    const p=byId.get(id)!
+    return r.step?.targetId===id?intermediatePersona(p,r.step):p
+  }).filter(Boolean)
   const plan=normalizePlan(r.build.plan)
   const recommendation=scoreRecipe(target,r.build,{result:target,ingredients},r.treasureLevel)
   let valid=available(target,enabled) && ingredients.every(p=>available(p,enabled))
   if(valid && ingredients.length===2) valid=fuse(ingredients[0],ingredients[1],enabled,plan.materialLevels)?.id===target.id
   else if(valid) valid=recipesFor(target,enabled).some(x=>x.ingredients.map(p=>p.id).sort().join('|')===r.ingredientIds.slice().sort().join('|'))
+  if(r.step) {
+    const mid=byId.get(r.step.targetId)!
+    const parts=r.step.ingredientIds.map(id=>byId.get(id)!)
+    valid=valid && available(mid,enabled) && parts.every(p=>available(p,enabled)) &&
+      (parts.length===2?fuse(parts[0],parts[1],enabled,r.step.build.plan?.materialLevels)?.id===mid.id:
+        recipesFor(mid,enabled).some(x=>x.ingredients.map(p=>p.id).sort().join('|')===[...r.step!.ingredientIds].sort().join('|')))
+    const up=scoreRecipe(mid,r.step.build,{result:mid,ingredients:parts})
+    valid=valid && up.matched===r.step.build.skills.length+(r.step.build.trait?1:0) && !up.blocked.length
+  }
   return {target,ingredients,recommendation,valid,plan}
 }
 function skillLabel(s: Recommendation['skills'][number]) {
   return s.status==='native'?(s.learnLevel?'직접 습득 Lv. '+s.learnLevel:'초기 습득'):
     s.status==='inherit'?'계승 · '+s.sources.map(nameOf).join(', '):s.status==='capacity'?'슬롯 부족':s.reason||'충족 불가'
+}
+export function primaryRecipe(list: SavedRecipe[], targetId: string) {
+  return list.filter(r=>r.targetId===targetId).sort((a,b)=>Number(!!b.primary)-Number(!!a.primary) || b.savedAt-a.savedAt)[0]
+}
+export function goalProgressHtml(target: Persona, build: GoalBuild | undefined, list: SavedRecipe[], enabled: Set<string>) {
+  if(!build) return '<div class="goal-progress"><p class="hint">목표 스킬·특성을 설정해 주세요.</p></div>'
+  const total=build.skills.length+(build.trait?1:0)
+  const saved=primaryRecipe(list,target.id)
+  if(!saved) return '<div class="goal-progress"><p class="hint">목표 '+total+'개 · 저장 레시피 없음</p></div>'
+  const {ingredients,valid,plan}=evaluateSaved(saved,enabled)
+  const currentPlan=normalizePlan(build.plan)
+  currentPlan.materialLevels=plan.materialLevels
+  currentPlan.cardSkills=plan.cardSkills
+  const result=scoreRecipe(target,{...build,plan:currentPlan},{result:target,ingredients},saved.treasureLevel)
+  const missing=result.skills.filter(s=>s.status==='missing'||s.status==='capacity').map(s=>skillName(s.id)+' · '+skillLabel(s))
+  if(result.trait==='missing') missing.push(traitName(build.trait)+' · 특성')
+  const ready=ingredients.filter(p=>saved.preparedIds?.includes(p.id)).length
+  return '<div class="goal-progress"><div class="goal-progress-head"><strong>예상 목표 충족 '+result.matched+' / '+total+'</strong>'+
+    '<span>재료 준비 '+ready+' / '+ingredients.length+'</span></div>'+
+    (!valid||result.blocked.length?'<p class="goal-blocked">합체 조건 확인 필요'+(result.blocked.length?' · '+esc(result.blocked.join(' · ')):'')+'</p>':'')+
+    (missing.length?'<p class="goal-blocked">부족한 항목 · '+esc(missing.join(', '))+'</p>':total?'<p class="hint">설정한 목표 항목을 충족할 수 있습니다.</p>':'<p class="hint">설정한 목표 항목이 없습니다.</p>')+
+    '<button class="text-link" data-goal-recipes="'+esc(target.id)+'">저장 레시피·재료 준비 보기</button></div>'
 }
 export function savedRecipesPage(list: SavedRecipe[], enabled: Set<string>, selected: Set<string>, targetFilter: string) {
   const filtered=list.filter(r=>!targetFilter || r.targetId===targetFilter).sort((a,b)=>b.savedAt-a.savedAt)
@@ -67,11 +117,20 @@ export function savedRecipesPage(list: SavedRecipe[], enabled: Set<string>, sele
       '<label class="saved-compare"><input type="checkbox" data-compare="'+esc(r.id)+'" '+(selected.has(r.id)?'checked':'')+' '+(!selected.has(r.id)&&selected.size>=3?'disabled':'')+'> 비교</label></div>'+
       (!valid?'<p class="goal-blocked">현재 DLC 설정 또는 합체 조건에서 사용할 수 없습니다.</p>':'')+
       (x.blocked.length?'<p class="goal-blocked">'+esc(x.blocked.join(' · '))+'</p>':'')+
+      (r.step?'<div class="saved-step"><strong>1단계 · '+esc(nameOf(byId.get(r.step.targetId)!))+' 제작</strong><p class="hint">'+
+        r.step.ingredientIds.map(id=>esc(nameOf(byId.get(id)!))+' · Lv. '+(r.step!.build.plan?.materialLevels[id]??byId.get(id)!.baseLevel)).join(' + ')+
+        '</p><p class="hint">Lv. '+r.step.level+'까지 육성 · 전달 스킬 '+esc(r.step.build.skills.map(skillName).join(', ')||'없음')+
+        (r.step.build.trait?' · 특성 '+esc(traitName(r.step.build.trait)):'')+'</p><p class="hint">2단계 · 아래 재료로 결과 합체</p></div>':'')+
       '<div class="goal-recipe-materials">'+ingredients.map(p=>'<button data-detail="'+esc(p.id)+'">'+esc(nameOf(p))+' · Lv. '+(plan.materialLevels[p.id]??p.baseLevel)+'</button>').join(' + ')+'</div>'+
+      Object.entries(plan.cardSkills).flatMap(([id,skills])=>skills.map(skill=>'<p class="hint">카드 부여 · '+esc(nameOf(byId.get(id)!))+' → '+esc(skillName(skill))+'</p>')).join('')+
+      '<div class="material-checklist"><strong>재료 준비 '+ingredients.filter(p=>r.preparedIds?.includes(p.id)).length+' / '+ingredients.length+'</strong>'+
+      ingredients.map(p=>'<label><input type="checkbox" data-ready-recipe="'+esc(r.id)+'" data-ready-material="'+esc(p.id)+'" '+(r.preparedIds?.includes(p.id)?'checked':'')+'> '+esc(nameOf(p))+' · Lv. '+(plan.materialLevels[p.id]??p.baseLevel)+'</label>').join('')+'</div>'+
+      (r.step?'<div class="material-checklist"><strong>1단계 재료 준비</strong>'+r.step.ingredientIds.map(id=>
+        '<label><input type="checkbox" data-ready-recipe="'+esc(r.id)+'" data-ready-material="'+esc(id)+'" '+(r.preparedIds?.includes(id)?'checked':'')+'> '+esc(nameOf(byId.get(id)!))+'</label>').join('')+'</div>':'')+
       '<p class="hint">목표 '+x.matched+' / '+(r.build.skills.length+(r.build.trait?1:0))+' 충족 · 계승 '+x.slots+'칸</p>'+
       '<details><summary>계승 정보</summary><div class="goal-match-list">'+x.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+esc(skillLabel(s))+'</span>').join('')+
       (r.build.trait?'<span>'+esc(traitName(r.build.trait))+' · '+esc(x.trait==='native'?'기본 특성':x.trait==='inherit'?'계승 후보':'충족 불가')+'</span>':'')+'</div></details>'+
-      '<div class="saved-actions"><button class="more" data-detail="'+esc(target.id)+'">결과 상세</button><button class="more" data-delete-recipe="'+esc(r.id)+'">저장 삭제</button></div></article>'
+      '<div class="saved-actions"><button class="more" data-primary-recipe="'+esc(r.id)+'" '+(primaryRecipe(list,r.targetId)?.id===r.id?'disabled':'')+'>'+(primaryRecipe(list,r.targetId)?.id===r.id?'대표 레시피':'대표로 지정')+'</button><button class="more" data-detail="'+esc(target.id)+'">결과 상세</button><button class="more" data-delete-recipe="'+esc(r.id)+'">저장 삭제</button></div></article>'
   }).join('')
   const compareHtml=comparison.length>=2?'<section class="saved-comparison"><h2>레시피 비교</h2><div class="compare-grid">'+comparison.map(r=>{
     const {target,ingredients,recommendation:x,valid,plan}=evaluateSaved(r,enabled)

@@ -2276,6 +2276,14 @@
     "uniqueToName": null
   },
   {
+    "id": "null_nuke",
+    "nameEn": "Null Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null,
+    "cardSourceName": "Lilith"
+  },
+  {
     "id": "null_phys",
     "nameEn": "Null Phys",
     "element": "passive",

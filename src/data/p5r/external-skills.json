@@ -10,6 +10,7 @@
   {
     "id": "magic_ability",
     "nameEn": "Magic Ability",
+    "labelKo": "마도의 재능",
     "element": "passive",
     "uniqueToName": null,
     "cardSourceName": "Network Fusion"

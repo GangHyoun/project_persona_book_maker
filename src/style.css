@@ -299,3 +299,14 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .saved-comparison { margin: 18px 0; }
 .compare-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(200px,100%),1fr)); gap: 10px; margin-top: 10px; }
 .compare-grid .recipe p { margin: 8px 0; }
+
+.goal-progress { width: 100%; border-top: 1px solid var(--line); padding-top: 9px; font-size: 13px; }
+.goal-progress-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px 12px; }
+.goal-progress-head strong { color: #9fd6af; }
+.goal-progress-head span { color: var(--muted); }
+.goal-progress p { margin: 6px 0; overflow-wrap: anywhere; }
+.goal-progress .text-link { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
+.material-checklist { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0; font-size: 13px; }
+.material-checklist strong { width: 100%; }
+.material-checklist label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+.material-checklist input { accent-color: var(--red); }
