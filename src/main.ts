@@ -1,10 +1,14 @@
 import './style.css'
+import { skillCardBadge, showSkillCard } from './skill_cards'
 import { personas, byId, nameOf, arcanaName, arcanaNames, groups, available, fuse, recipesFor, skills, traits, skillName, traitName, skillInfo, externalSkillSources } from './engine'
 import type { Persona, Recipe } from './engine'
 import { openGoalEditor } from './goal_editor'
 import type { GoalBuild } from './goal_recommend'
 import { normalizePlan } from './goal_recommend'
-import { normalizeSavedRecipes, makeSavedRecipe, isDuplicateRecipe, savedRecipesPage, goalProgressHtml, primaryRecipe } from './saved_recipes'
+import { normalizeSavedRecipes, makeSavedRecipe, isDuplicateRecipe, savedRecipesPage, goalProgressHtml, primaryRecipe, inventoryFromRecipe } from './saved_recipes'
+import { normalizeInventory } from './inventory'
+import type { InventoryEntry } from './inventory'
+import { inventoryPage, inventoryCards, openInventoryEditor, exportInventory, importInventory } from './inventory_ui'
 
 const icons: Record<string, string> = {
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
@@ -38,13 +42,23 @@ if(storedBuilds && typeof storedBuilds==='object' && !Array.isArray(storedBuilds
   }
 }
 let savedRecipes=normalizeSavedRecipes(readStore('arcana-lab-saved-recipes-v1'))
+let inventory=normalizeInventory(readStore('arcana-lab-inventory-v1'))
+function persistInventory() { writeStore('arcana-lab-inventory-v1',inventory) }
+function saveInventory(entry: InventoryEntry) {
+  const index=inventory.findIndex(e=>e.id===entry.id)
+  if(index<0) inventory.push(entry); else inventory[index]=entry
+  persistInventory(); render(); toast('보유 기록을 저장했습니다.')
+}
+function editInventory(id?:string, personaId?:string) {
+  openInventoryEditor(inventory.find(e=>e.id===id),personaId,saveInventory)
+}
 let goalsView: 'personas'|'recipes'='personas'
 let savedTargetFilter=''
 const comparedRecipes=new Set<string>()
 function persistRecipes() { writeStore('arcana-lab-saved-recipes-v1',savedRecipes) }
 const storedGroups = readStore('arcana-lab-dlc-v1')
 let enabled = new Set<string>(Array.isArray(storedGroups) ? storedGroups.filter((x): x is string => typeof x === 'string' && allGroups.includes(x)) : allGroups)
-type Page = 'fusion' | 'compendium' | 'goals'
+type Page = 'fusion' | 'compendium' | 'goals' | 'inventory'
 let page: Page = 'fusion'
 let mode: 'target' | 'pair' = 'target'
 let selections: Record<string,string> = {target:'arse_ne', first:'jack_frost', second:'jack_o_lantern'}
@@ -79,7 +93,7 @@ function hero() {
   <h1>페르소나 합체 검색</h1><p>원하는 페르소나의 합체 조합을 한눈에 찾아보세요.</p></div>${art}<span class="hero-index">P5R / 01</span></section>`
 }
 function header() {
-  const nav: [Page,string,string][] = [['fusion','fusion','합체 검색'],['compendium','cards','전서 탐색'],['goals','bookmark','목표 목록']]
+  const nav: [Page,string,string][] = [['fusion','fusion','합체 검색'],['compendium','cards','전서 탐색'],['inventory','cards','보유 페르소나'],['goals','bookmark','목표 목록']]
   return `<header class="top"><div class="top-inner"><button class="brand" data-page="fusion" aria-label="아르카나 랩 홈"><span class="brand-mark">${icon('spark',25)}</span><span>ARCANA<span class="brand-light"> LAB</span><small>PERSONA TOOLKIT</small></span></button>
   <nav aria-label="주 메뉴">${nav.map(([id,i,label]) => `<button data-page="${id}" class="nav-item ${page===id?'active':''}" ${page===id?'aria-current="page"':''}>${icon(i,18)}<span>${label}</span>${id==='goals'&&goals.size?`<b class="nav-count">${goals.size}</b>`:''}</button>`).join('')}</nav>
   <div class="edition"><span class="live-dot"></span> ROYAL <span class="edition-sep">/</span> P5R</div></div></header>`
@@ -277,16 +291,16 @@ function libraryContent() {
   const unlinked = (filterField==='skill' || filterField==='name') && q && page==='compendium' ? Array.from(skillInfo.values()).filter(s=>
     !linkedSkills.has(s.id) && [s.nameEn,skillName(s.id)].some(n=>filterField==='name'?normalizeSearch(n)===q:normalizeSearch(n).includes(q))) : []
   const unlinkedHtml = unlinked.length ? `<div class="library-count">전서에 연결되지 않은 스킬</div>
-    <div class="skill-list">${unlinked.map(s=>`<span>${esc(skillName(s.id))} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small></span>`).join('')}</div>` : ''
+    <div class="skill-list">${unlinked.map(s=>`<span>${esc(skillName(s.id))} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small>${skillCardBadge(s.id)}</span>`).join('')}</div>` : ''
   el.innerHTML=`<div class="library-count">페르소나 <b>${list.length}</b></div><div class="library-grid">${list.map(p=>`<article class="library-card">
     <button class="library-main" data-detail="${p.id}">${token(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)}</small><em>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}${p.dlcGroupId?' · DLC':''}</em></span></button>
     <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`${goalProgressHtml(p,goalBuilds[p.id],savedRecipes,enabled)}<button class="goal-config" data-config-goal="${p.id}">목표 스킬·특성 설정 및 추천</button>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
 }
 function render() {
   closePicker()
-  document.querySelector('#app')!.innerHTML = `${header()}<main class="container">${page==='fusion'?fusionPage():libraryPage()}</main>
+  document.querySelector('#app')!.innerHTML = `${header()}<main class="container">${page==='fusion'?fusionPage():page==='inventory'?inventoryPage(inventory):libraryPage()}</main>
   <footer class="footer"><span>ARCANA LAB <b>/</b> P5R</span><span>팬 제작 도구 · 한국어 이름 및 합체 데이터 검토 중</span></footer><dialog id="detail-dialog"></dialog><div id="toast" role="status"></div>`
-  if(page!=='fusion') libraryContent()
+  if(page==='compendium' || page==='goals') libraryContent()
 }
 function calculate() {
   searched={...selections}; limit=10; treasureLimit=10; recipeQuery=''; recipeTab='normal'
@@ -379,8 +393,9 @@ function detail(id: string) {
   <h3>기본 능력치</h3><div class="stat-grid">${Object.entries(p.stats).map(([k,v])=>`<span>${statNames[k]||k} <b>${v}</b></span>`).join('')}</div>
   <h3>속성 내성</h3><div class="affinity-grid">${Object.entries(p.affinities).map(([k,v])=>`<span class="aff-${esc(v)}">${affinityNames[k]||k} <b>${affinityValues[v]||esc(v)}</b></span>`).join('')}</div>
   <h3>기본 특성</h3><p>${esc(traitName(p.traitId||'')||'정보 없음')}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>esc(traitName(id))).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
-  <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${esc(skillName(s.skillId))} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small></span>`).join('')}</div>
+  <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${esc(skillName(s.skillId))} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
   <button class="primary" data-goal="${p.id}">${icon(goals.has(p.id)?'check':'bookmark',18)} ${goals.has(p.id)?'목표 목록에서 제거':'목표 목록에 저장'}</button>
+  <button class="more" data-register-inventory="${p.id}">보유 페르소나로 등록</button>
   <button class="more" data-config-goal="${p.id}">목표 스킬·특성 설정</button>
   <button class="more" data-find="${p.id}">이 페르소나 합체 검색 ${icon('arrow',17)}</button></div>`
   dialog.showModal()
@@ -391,8 +406,29 @@ function navigate(p: Page) { page=p; filterText=''; filterArcana=''; filterField
 document.addEventListener('click',e=>{
   const el=(e.target as HTMLElement).closest<HTMLElement>('button, summary, .picker')
   if(!el) { closePicker(); return }
+  if(el.dataset.skillCard) { showSkillCard(el.dataset.skillCard); return }
   if(el.dataset.pick) { choose(el.dataset.pick); return }
   if(el.dataset.page) { navigate(el.dataset.page as Page); return }
+  if(el.hasAttribute('data-add-inventory')) { editInventory(); return }
+  if(el.dataset.recipeInventory) {
+    const recipe=savedRecipes.find(r=>r.id===el.dataset.recipeInventory)
+    const result=recipe && inventoryFromRecipe(recipe,enabled)
+    if(result) openInventoryEditor(result.entry,undefined,saveInventory,{omitted:result.omitted})
+    else toast('현재 합체 조건을 확인해 주세요.')
+    return
+  }
+  if(el.dataset.registerInventory) {
+    document.querySelector<HTMLDialogElement>('#detail-dialog')?.close()
+    editInventory(undefined,el.dataset.registerInventory); return
+  }
+  if(el.dataset.editInventory) { editInventory(el.dataset.editInventory); return }
+  if(el.dataset.deleteInventory) {
+    if(confirm('이 보유 기록을 삭제할까요?')) {
+      inventory=inventory.filter(e=>e.id!==el.dataset.deleteInventory); persistInventory(); render()
+    }
+    return
+  }
+  if(el.hasAttribute('data-export-inventory')) { exportInventory(inventory); return }
   if(el.dataset.goalsView) {
     goalsView=el.dataset.goalsView==='recipes'?'recipes':'personas'
     savedTargetFilter=''; comparedRecipes.clear()
@@ -441,7 +477,7 @@ document.addEventListener('click',e=>{
         }
         render()
         return true
-      })
+      },inventory)
     }
     return
   }
@@ -498,6 +534,10 @@ document.addEventListener('input',e=>{
   const el=e.target as HTMLInputElement
   if(el.id.startsWith('pick-')) showOptions(el.id.slice(5),el.value)
   if(el.id==='library-search') { filterText=el.value; libraryContent() }
+  if(el.id==='inventory-search') {
+    const cards=document.querySelector('#inventory-cards')
+    if(cards) cards.innerHTML=inventoryCards(inventory,el.value)
+  }
   if(el.id==='pair-search') { pairQuery=el.value; pairVisible=10; refreshPairList(true) }
   if(el.id==='recipe-search') {
     recipeQuery=el.value; limit=10; treasureLimit=10; refreshRecipeList(true)
@@ -536,6 +576,17 @@ document.addEventListener('keydown',e=>{
 })
 document.addEventListener('change',e=>{
   const input=e.target as HTMLInputElement | HTMLSelectElement
+  if(input.id==='inventory-import') {
+    const file=(input as HTMLInputElement).files?.[0]
+    if(file) void importInventory(file).then(entries=>{
+      if(!entries) { toast('올바른 보유 목록 백업 파일이 아닙니다.'); return }
+      if(!confirm('백업 기록을 합칠까요? 같은 기록 ID는 백업 내용으로 갱신됩니다.')) return
+      const merged=new Map(inventory.map(x=>[x.id,x]))
+      entries.forEach(x=>merged.set(x.id,x)); inventory=[...merged.values()]
+      persistInventory(); render(); toast('백업을 가져왔습니다.')
+    })
+    return
+  }
   if(input.dataset.readyRecipe && input.dataset.readyMaterial) {
     const recipe=savedRecipes.find(r=>r.id===input.dataset.readyRecipe)
     const id=input.dataset.readyMaterial

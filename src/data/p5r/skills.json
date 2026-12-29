@@ -1,5 +1,61 @@
 [
   {
+    "id": "absorb_elec",
+    "nameEn": "Absorb Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "null_psy",
+    "nameEn": "Null Psy",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_elec",
+    "nameEn": "Resist Elec",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_fire",
+    "nameEn": "Resist Fire",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_ice",
+    "nameEn": "Resist Ice",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_nuke",
+    "nameEn": "Resist Nuke",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_phys",
+    "nameEn": "Resist Phys",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
+    "id": "resist_curse",
+    "nameEn": "Resist Curse",
+    "element": "passive",
+    "cost": null,
+    "uniqueToName": null
+  },
+  {
     "id": "absorb_bless",
     "nameEn": "Absorb Bless",
     "element": "passive",

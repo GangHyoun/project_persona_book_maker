@@ -1,0 +1,3752 @@
+[
+  {
+    "skillId": "abysmal_surge",
+    "nameEn": "Abysmal Surge",
+    "labelKo": "나락의 파동",
+    "negotiation": [
+      "arahabaki"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "loa"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "adverse_resolve",
+    "nameEn": "Adverse Resolve",
+    "labelKo": "역경의 각오",
+    "negotiation": [
+      "rakshasa"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "agi",
+    "nameEn": "Agi",
+    "labelKo": "아기",
+    "negotiation": [
+      "jack_o_lantern"
+    ],
+    "itemization": [
+      "cait_sith"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "agidyne",
+    "nameEn": "Agidyne",
+    "labelKo": "아기다인",
+    "negotiation": [],
+    "itemization": [
+      "orpheus_picaro"
+    ],
+    "alarmItemization": [
+      "decarabia"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "agilao",
+    "nameEn": "Agilao",
+    "labelKo": "아기라오",
+    "negotiation": [
+      "hua_po"
+    ],
+    "itemization": [
+      "orthrus"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "agneyastra",
+    "nameEn": "Agneyastra",
+    "labelKo": "야그네야스토라",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "asterius_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "ailment_boost",
+    "nameEn": "Ailment Boost",
+    "labelKo": "상태 이상 성공률 UP",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 36-55 white-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "ali_dance",
+    "nameEn": "Ali Dance",
+    "labelKo": "얼리 댄스",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Challenge Battle - Foggy Day: Lv. 50 (800,000 pts)"
+    ]
+  },
+  {
+    "skillId": "amrita_shower",
+    "nameEn": "Amrita Shower",
+    "labelKo": "암리타 샤워",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 56-99 white-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "angelic_grace",
+    "nameEn": "Angelic Grace",
+    "labelKo": "대천사의 가호",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 56-99 white-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "apt_pupil",
+    "nameEn": "Apt Pupil",
+    "labelKo": "어드바이스",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Protein Lovers Gym",
+      "Challenge Battle - Trickster: Lv. 50 (300,000 pts)"
+    ]
+  },
+  {
+    "skillId": "arms_master",
+    "nameEn": "Arms Master",
+    "labelKo": "무도의 마음가짐",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "tsukiyomi_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "assault_dive",
+    "nameEn": "Assault Dive",
+    "labelKo": "어설트 다이브",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "bicorn"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "atomic_flare",
+    "nameEn": "Atomic Flare",
+    "labelKo": "아토믹 플레어",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "bishamonten"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "auto_maraku",
+    "nameEn": "Auto-Maraku",
+    "labelKo": "마하라쿠카 오토",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "ariadne_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "auto_masuku",
+    "nameEn": "Auto-Masuku",
+    "labelKo": "마하스쿠카 오토",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "jatayu"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "auto_mataru",
+    "nameEn": "Auto-Mataru",
+    "labelKo": "마하타루카 오토",
+    "negotiation": [],
+    "itemization": [
+      "ariadne_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "bless_amp",
+    "nameEn": "Bless Amp",
+    "labelKo": "축복 하이부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "power"
+    ],
+    "accident": [
+      "Yellow-named Persona not weak to Bless"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "bless_boost",
+    "nameEn": "Bless Boost",
+    "labelKo": "축복 부스터",
+    "negotiation": [],
+    "itemization": [
+      "power"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Bless"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "bloodbath",
+    "nameEn": "Bloodbath",
+    "labelKo": "피의 축제",
+    "negotiation": [
+      "chernobog"
+    ],
+    "itemization": [
+      "macabre"
+    ],
+    "alarmItemization": [
+      "kumbhanda"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "brain_buster",
+    "nameEn": "Brain Buster",
+    "labelKo": "브레인 버스터",
+    "negotiation": [
+      "kurama_tengu"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "brain_jack",
+    "nameEn": "Brain Jack",
+    "labelKo": "브레인 잭",
+    "negotiation": [
+      "forneus"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "nebiros"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "brain_shake",
+    "nameEn": "Brain Shake",
+    "labelKo": "브레인 셰이크",
+    "negotiation": [
+      "inugami"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "brave_blade",
+    "nameEn": "Brave Blade",
+    "labelKo": "브레이브 재퍼",
+    "negotiation": [
+      "atavaka"
+    ],
+    "itemization": [
+      "atavaka"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "bufu",
+    "nameEn": "Bufu",
+    "labelKo": "부흐",
+    "negotiation": [
+      "jack_frost"
+    ],
+    "itemization": [
+      "koropokkuru"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "bufudyne",
+    "nameEn": "Bufudyne",
+    "labelKo": "부흐다인",
+    "negotiation": [
+      "king_frost"
+    ],
+    "itemization": [
+      "baphomet"
+    ],
+    "alarmItemization": [
+      "belphegor"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "bufula",
+    "nameEn": "Bufula",
+    "labelKo": "부흐라",
+    "negotiation": [
+      "belphegor"
+    ],
+    "itemization": [
+      "sui_ki"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "charge",
+    "nameEn": "Charge",
+    "labelKo": "차지",
+    "negotiation": [
+      "dakini"
+    ],
+    "itemization": [
+      "athena_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"Who's Been Assaulting People?\""
+    ]
+  },
+  {
+    "skillId": "cleave",
+    "nameEn": "Cleave",
+    "labelKo": "슬래시",
+    "negotiation": [
+      "cait_sith"
+    ],
+    "itemization": [
+      "berith"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "concentrate",
+    "nameEn": "Concentrate",
+    "labelKo": "컨센트레이트",
+    "negotiation": [
+      "alilat"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "athena_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "cornered_fang",
+    "nameEn": "Cornered Fang",
+    "labelKo": "궁서아",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "shiisaa"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "counter",
+    "nameEn": "Counter",
+    "labelKo": "카운터",
+    "negotiation": [],
+    "itemization": [
+      "naga"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Protein Lovers Gym"
+    ]
+  },
+  {
+    "skillId": "counterstrike",
+    "nameEn": "Counterstrike",
+    "labelKo": "헤비 카운터",
+    "negotiation": [
+      "valkyrie"
+    ],
+    "itemization": [
+      "ose"
+    ],
+    "alarmItemization": [
+      "naga"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "curse_amp",
+    "nameEn": "Curse Amp",
+    "labelKo": "주원 하이부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Curse"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "curse_boost",
+    "nameEn": "Curse Boost",
+    "labelKo": "주원 부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Curse"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dazzler",
+    "nameEn": "Dazzler",
+    "labelKo": "현기증",
+    "negotiation": [],
+    "itemization": [
+      "narcissus"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "deadly_fury",
+    "nameEn": "Deadly Fury",
+    "labelKo": "사망유희",
+    "negotiation": [
+      "skadi"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "valkyrie"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "death_scythe",
+    "nameEn": "Death Scythe",
+    "labelKo": "데스 사이드 컷",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "macabre"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "deathbound",
+    "nameEn": "Deathbound",
+    "labelKo": "데스바운드",
+    "negotiation": [
+      "girimehkala"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "girimehkala"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "debilitate",
+    "nameEn": "Debilitate",
+    "labelKo": "랜더마이저",
+    "negotiation": [
+      "dionysus"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "magatsu_izanagi_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "dekaja",
+    "nameEn": "Dekaja",
+    "labelKo": "데카자",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "mokoi"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Maid Café (Akihabara)"
+    ]
+  },
+  {
+    "skillId": "dekunda",
+    "nameEn": "Dekunda",
+    "labelKo": "데쿤다",
+    "negotiation": [],
+    "itemization": [
+      "mokoi"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Maid Café (Akihabara)"
+    ]
+  },
+  {
+    "skillId": "demonic_decree",
+    "nameEn": "Demonic Decree",
+    "labelKo": "악마의 심판",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "belial",
+      "thanatos_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "dia",
+    "nameEn": "Dia",
+    "labelKo": "디아",
+    "negotiation": [
+      "pixie"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "diamond_dust",
+    "nameEn": "Diamond Dust",
+    "labelKo": "다이아몬드 더스트",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "alilat"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "diarahan",
+    "nameEn": "Diarahan",
+    "labelKo": "디아라한",
+    "negotiation": [
+      "norn"
+    ],
+    "itemization": [
+      "kaguya_picaro"
+    ],
+    "alarmItemization": [
+      "sarasvati"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "diarama",
+    "nameEn": "Diarama",
+    "labelKo": "디아라마",
+    "negotiation": [
+      "high_pixie"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "apsaras"
+    ],
+    "accident": [],
+    "other": [
+      "Challenge Battle - Chain: Lv. 20 (230,000 pts)"
+    ]
+  },
+  {
+    "skillId": "divine_grace",
+    "nameEn": "Divine Grace",
+    "labelKo": "신들의 가호",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 1-35 white-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "divine_judgement",
+    "nameEn": "Divine Judgment",
+    "labelKo": "신의 심판",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "dominion"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "dodge_bless",
+    "nameEn": "Dodge Bless",
+    "labelKo": "축복 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Bless"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_curse",
+    "nameEn": "Dodge Curse",
+    "labelKo": "주원 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Curse"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_elec",
+    "nameEn": "Dodge Elec",
+    "labelKo": "전격 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Elec"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_fire",
+    "nameEn": "Dodge Fire",
+    "labelKo": "화염 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Fire"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_ice",
+    "nameEn": "Dodge Ice",
+    "labelKo": "빙결 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Ice"
+    ],
+    "other": [
+      "Challenge Battle - Trial: Lv. 20 (28,000 pts)"
+    ]
+  },
+  {
+    "skillId": "dodge_nuke",
+    "nameEn": "Dodge Nuke",
+    "labelKo": "핵열 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Nuke"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_phys",
+    "nameEn": "Dodge Phys",
+    "labelKo": "물리 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Any yellow-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_psy",
+    "nameEn": "Dodge Psy",
+    "labelKo": "염동 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Psy"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dodge_wind",
+    "nameEn": "Dodge Wind",
+    "labelKo": "질풍 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Wind"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dormin_rush",
+    "nameEn": "Dormin Rush",
+    "labelKo": "도르민 러시",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "incubus"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "dormina",
+    "nameEn": "Dormina",
+    "labelKo": "도르미나",
+    "negotiation": [
+      "sandman"
+    ],
+    "itemization": [
+      "sandman"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "double_fangs",
+    "nameEn": "Double Fangs",
+    "labelKo": "이연아",
+    "negotiation": [
+      "orthrus"
+    ],
+    "itemization": [
+      "shiisaa"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "double_shot",
+    "nameEn": "Double Shot",
+    "labelKo": "더블 숏",
+    "negotiation": [
+      "shiki_ouji"
+    ],
+    "itemization": [
+      "shiki_ouji"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "absorb_bless",
+    "nameEn": "Drain Bless",
+    "labelKo": "축복 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "absorb_curse",
+    "nameEn": "Drain Curse",
+    "labelKo": "주원 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "attis"
+    ],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "absorb_elec",
+    "nameEn": "Drain Elec",
+    "labelKo": "전격 흡수",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": [
+      "Challenge Battle - Foggy Day: Lv. ??? (1,700,000 pts)"
+    ]
+  },
+  {
+    "skillId": "absorb_fire",
+    "nameEn": "Drain Fire",
+    "labelKo": "화염 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "chimera"
+    ],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": [
+      "Challenge Battle - Full Moon: Lv. ??? (250,000 pts)"
+    ]
+  },
+  {
+    "skillId": "absorb_ice",
+    "nameEn": "Drain Ice",
+    "labelKo": "빙결 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "absorb_nuke",
+    "nameEn": "Drain Nuke",
+    "labelKo": "핵열 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "absorb_phys",
+    "nameEn": "Drain Phys",
+    "labelKo": "물리 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "chi_you"
+    ],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "absorb_psy",
+    "nameEn": "Drain Psy",
+    "labelKo": "염동 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "absorb_wind",
+    "nameEn": "Drain Wind",
+    "labelKo": "질풍 흡수",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that drains at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "dream_needle",
+    "nameEn": "Dream Needle",
+    "labelKo": "몽견침",
+    "negotiation": [],
+    "itemization": [
+      "incubus"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "eiga",
+    "nameEn": "Eiga",
+    "labelKo": "에이가",
+    "negotiation": [
+      "choronzon"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "nue"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "eigaon",
+    "nameEn": "Eigaon",
+    "labelKo": "에이가온",
+    "negotiation": [
+      "nebiros"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "rangda"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "eiha",
+    "nameEn": "Eiha",
+    "labelKo": "에이하",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "elec_amp",
+    "nameEn": "Elec Amp",
+    "labelKo": "전격 하이부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "thunderbird"
+    ],
+    "accident": [
+      "Yellow-named Persona not weak to Elec"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "elec_boost",
+    "nameEn": "Elec Boost",
+    "labelKo": "전격 부스터",
+    "negotiation": [],
+    "itemization": [
+      "thunderbird"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Elec"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "elec_wall",
+    "nameEn": "Elec Wall",
+    "labelKo": "방전의 벽",
+    "negotiation": [
+      "apsaras"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "endure",
+    "nameEn": "Endure",
+    "labelKo": "이 악물기",
+    "negotiation": [],
+    "itemization": [
+      "orpheus_f_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Challenge Battle - Full Moon: Lv. 50 (50,000 pts)"
+    ]
+  },
+  {
+    "skillId": "enduring_soul",
+    "nameEn": "Enduring Soul",
+    "labelKo": "불굴의 투지",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "orpheus_f_picaro"
+    ],
+    "accident": [],
+    "other": [
+      "Lavenza Hangout - Leblanc Attic"
+    ]
+  },
+  {
+    "skillId": "energy_drop",
+    "nameEn": "Energy Drop",
+    "labelKo": "에너지 드롭",
+    "negotiation": [],
+    "itemization": [
+      "kikuri_hime"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "energy_shower",
+    "nameEn": "Energy Shower",
+    "labelKo": "에너지 샤워",
+    "negotiation": [
+      "parvati"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "kikuri_hime"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "evade_bless",
+    "nameEn": "Evade Bless",
+    "labelKo": "극 축복 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Bless"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_curse",
+    "nameEn": "Evade Curse",
+    "labelKo": "극 주원 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Curse"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_elec",
+    "nameEn": "Evade Elec",
+    "labelKo": "극 전격 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Elec"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_fire",
+    "nameEn": "Evade Fire",
+    "labelKo": "극 화염 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Fire"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_ice",
+    "nameEn": "Evade Ice",
+    "labelKo": "극 빙결 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Ice"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_nuke",
+    "nameEn": "Evade Nuke",
+    "labelKo": "극 핵열 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Nuke"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_phys",
+    "nameEn": "Evade Phys",
+    "labelKo": "극 물리 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Any yellow-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_psy",
+    "nameEn": "Evade Psy",
+    "labelKo": "극 염동 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Psy"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evade_wind",
+    "nameEn": "Evade Wind",
+    "labelKo": "극 질풍 회피",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona w/ weakness to Wind"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "evil_smile",
+    "nameEn": "Evil Smile",
+    "labelKo": "데빌 스마일",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "andras"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "evil_touch",
+    "nameEn": "Evil Touch",
+    "labelKo": "데빌 터치",
+    "negotiation": [
+      "andras"
+    ],
+    "itemization": [
+      "andras"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "fire_amp",
+    "nameEn": "Fire Amp",
+    "labelKo": "화염 하이부스터",
+    "negotiation": [
+      "chimera"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Fire"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "fire_boost",
+    "nameEn": "Fire Boost",
+    "labelKo": "화염 부스터",
+    "negotiation": [
+      "queen_mab"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Fire"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "fire_break",
+    "nameEn": "Fire Break",
+    "labelKo": "화염 가드킬",
+    "negotiation": [
+      "orobas"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "fire_wall",
+    "nameEn": "Fire Wall",
+    "labelKo": "방염의 벽",
+    "negotiation": [
+      "koropokkuru"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "firm_stance",
+    "nameEn": "Firm Stance",
+    "labelKo": "인왕 자세",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "messiah_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "flash_bomb",
+    "nameEn": "Flash Bomb",
+    "labelKo": "플래시 봄",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "ippon_datara"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "fortify_spirit",
+    "nameEn": "Fortify Spirit",
+    "labelKo": "정신 내성",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 56-99 white-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "foul_breath",
+    "nameEn": "Foul Breath",
+    "labelKo": "무거운 한숨",
+    "negotiation": [
+      "black_ooze"
+    ],
+    "itemization": [
+      "legion"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "freeze_boost",
+    "nameEn": "Freeze Boost",
+    "labelKo": "동결률 UP",
+    "negotiation": [
+      "baphomet"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "frei",
+    "nameEn": "Frei",
+    "labelKo": "프레이",
+    "negotiation": [
+      "shiisaa"
+    ],
+    "itemization": [
+      "makami"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Movie Theater (Shibuya)",
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "freidyne",
+    "nameEn": "Freidyne",
+    "labelKo": "프레이다인",
+    "negotiation": [
+      "titania"
+    ],
+    "itemization": [
+      "titania"
+    ],
+    "alarmItemization": [
+      "thoth"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "garu",
+    "nameEn": "Garu",
+    "labelKo": "갈",
+    "negotiation": [
+      "kelpie"
+    ],
+    "itemization": [
+      "kelpie"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "garudyne",
+    "nameEn": "Garudyne",
+    "labelKo": "갈다인",
+    "negotiation": [
+      "jatayu"
+    ],
+    "itemization": [
+      "garuda"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "garula",
+    "nameEn": "Garula",
+    "labelKo": "갈라",
+    "negotiation": [],
+    "itemization": [
+      "anzu"
+    ],
+    "alarmItemization": [
+      "high_pixie"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "ghastly_wail",
+    "nameEn": "Ghastly Wail",
+    "labelKo": "망자의 탄식",
+    "negotiation": [
+      "macabre"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "giant_slice",
+    "nameEn": "Giant Slice",
+    "labelKo": "대절단",
+    "negotiation": [],
+    "itemization": [
+      "inugami"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "gigantomachia",
+    "nameEn": "Gigantomachia",
+    "labelKo": "기간토마키아",
+    "negotiation": [
+      "fafnir"
+    ],
+    "itemization": [
+      "asterius_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "god_s_hand",
+    "nameEn": "God's Hand",
+    "labelKo": "갓 핸드",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "cerberus"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "growth_2",
+    "nameEn": "Growth 2",
+    "labelKo": "미들 그로우",
+    "negotiation": [],
+    "itemization": [
+      "izanagi_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Miura Beach"
+    ]
+  },
+  {
+    "skillId": "growth_3",
+    "nameEn": "Growth 3",
+    "labelKo": "하이 그로우",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "izanagi_picaro"
+    ],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"Daughter's Just a Meal Ticket\""
+    ]
+  },
+  {
+    "skillId": "gun_amp",
+    "nameEn": "Gun Amp",
+    "labelKo": "총격 하이부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "white_rider"
+    ],
+    "accident": [
+      "Yellow-named Persona not weak to Gun"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "gun_boost",
+    "nameEn": "Gun Boost",
+    "labelKo": "총격 부스터",
+    "negotiation": [],
+    "itemization": [
+      "white_rider"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Gun"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "hama",
+    "nameEn": "Hama",
+    "labelKo": "하마",
+    "negotiation": [],
+    "itemization": [
+      "archangel"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "hamaon",
+    "nameEn": "Hamaon",
+    "labelKo": "하마온",
+    "negotiation": [
+      "anubis"
+    ],
+    "itemization": [
+      "melchizedek"
+    ],
+    "alarmItemization": [
+      "unicorn"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "headbutt",
+    "nameEn": "Headbutt",
+    "labelKo": "박치기",
+    "negotiation": [],
+    "itemization": [
+      "black_ooze"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "heat_riser",
+    "nameEn": "Heat Riser",
+    "labelKo": "히트라이저",
+    "negotiation": [
+      "byakhee"
+    ],
+    "itemization": [
+      "magatsu_izanagi_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Underground Mall (Shibuya)"
+    ]
+  },
+  {
+    "skillId": "heat_up",
+    "nameEn": "Heat Up",
+    "labelKo": "히트 업",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 36-55 white-named Persona"
+    ],
+    "other": [
+      "Challenge Battle - Trial: Lv. 50 (38,000 pts)"
+    ]
+  },
+  {
+    "skillId": "heat_wave",
+    "nameEn": "Heat Wave",
+    "labelKo": "히트 웨이브",
+    "negotiation": [],
+    "itemization": [
+      "oberon"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "high_counter",
+    "nameEn": "High Counter",
+    "labelKo": "하이퍼 카운터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "ose"
+    ],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"The Killer Who Cleans Up Trash\"",
+      "Twins Hangout - Café Leblanc"
+    ]
+  },
+  {
+    "skillId": "hysterical_slap",
+    "nameEn": "Hysterical Slap",
+    "labelKo": "히스테리 싸대기",
+    "negotiation": [
+      "kumbhanda"
+    ],
+    "itemization": [
+      "yaksini"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "ice_amp",
+    "nameEn": "Ice Amp",
+    "labelKo": "빙결 하이부스터",
+    "negotiation": [
+      "yamata_no_orochi"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "lilim"
+    ],
+    "accident": [
+      "Yellow-named Persona not weak to Ice"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "ice_boost",
+    "nameEn": "Ice Boost",
+    "labelKo": "빙결 부스터",
+    "negotiation": [],
+    "itemization": [
+      "lilim"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Ice"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "inferno",
+    "nameEn": "Inferno",
+    "labelKo": "인페르노",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "surt"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "insta_heal",
+    "nameEn": "Insta-Heal",
+    "labelKo": "순간 회복",
+    "negotiation": [],
+    "itemization": [
+      "messiah_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "invigorate_1",
+    "nameEn": "Invigorate 1",
+    "labelKo": "기공 소",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Challenge Battle - Technical: Lv. 30 (35,000 pts)"
+    ]
+  },
+  {
+    "skillId": "invigorate_3",
+    "nameEn": "Invigorate 3",
+    "labelKo": "기공 대",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"Fighting for Truth in Journalism\""
+    ]
+  },
+  {
+    "skillId": "kill_rush",
+    "nameEn": "Kill Rush",
+    "labelKo": "킬 러시",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "oni"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "kouga",
+    "nameEn": "Kouga",
+    "labelKo": "코우가",
+    "negotiation": [
+      "unicorn"
+    ],
+    "itemization": [
+      "isis"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "kougaon",
+    "nameEn": "Kougaon",
+    "labelKo": "코우가온",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "anubis"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "kouha",
+    "nameEn": "Kouha",
+    "labelKo": "코우하",
+    "negotiation": [
+      "archangel"
+    ],
+    "itemization": [
+      "angel"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "life_aid",
+    "nameEn": "Life Aid",
+    "labelKo": "승리의 숨결",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 56-99 white-named Persona"
+    ],
+    "other": [
+      "Challenge Battle - Trial: Lv. 80 (30,000 pts)"
+    ]
+  },
+  {
+    "skillId": "life_drain",
+    "nameEn": "Life Drain",
+    "labelKo": "흡혈",
+    "negotiation": [
+      "incubus"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "lucky_punch",
+    "nameEn": "Lucky Punch",
+    "labelKo": "럭키 펀치",
+    "negotiation": [],
+    "itemization": [
+      "obariyon"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "lullaby",
+    "nameEn": "Lullaby",
+    "labelKo": "슬립 송",
+    "negotiation": [
+      "lilim"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "sandman"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "lunge",
+    "nameEn": "Lunge",
+    "labelKo": "돌격",
+    "negotiation": [
+      "bicorn"
+    ],
+    "itemization": [
+      "bicorn"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mabufu",
+    "nameEn": "Mabufu",
+    "labelKo": "마하부흐",
+    "negotiation": [
+      "sui_ki"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "koropokkuru"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Big Bang Burger (Shibuya)"
+    ]
+  },
+  {
+    "skillId": "mabufudyne",
+    "nameEn": "Mabufudyne",
+    "labelKo": "마하부흐다인",
+    "negotiation": [
+      "scathach"
+    ],
+    "itemization": [
+      "alilat"
+    ],
+    "alarmItemization": [
+      "baphomet"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mabufula",
+    "nameEn": "Mabufula",
+    "labelKo": "마하부흐라",
+    "negotiation": [],
+    "itemization": [
+      "belphegor"
+    ],
+    "alarmItemization": [
+      "sui_ki"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "maeiga",
+    "nameEn": "Maeiga",
+    "labelKo": "마하에이가",
+    "negotiation": [],
+    "itemization": [
+      "rangda"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "maeigaon",
+    "nameEn": "Maeigaon",
+    "labelKo": "마하에이가온",
+    "negotiation": [],
+    "itemization": [
+      "thanatos_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "maeiha",
+    "nameEn": "Maeiha",
+    "labelKo": "마하에이하",
+    "negotiation": [],
+    "itemization": [
+      "nue"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mafrei",
+    "nameEn": "Mafrei",
+    "labelKo": "마하프레이",
+    "negotiation": [
+      "makami"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "makami"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mafreidyne",
+    "nameEn": "Mafreidyne",
+    "labelKo": "마하프레이다인",
+    "negotiation": [],
+    "itemization": [
+      "bishamonten"
+    ],
+    "alarmItemization": [
+      "titania"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mafreila",
+    "nameEn": "Mafreila",
+    "labelKo": "마하프레이라",
+    "negotiation": [
+      "mithras"
+    ],
+    "itemization": [
+      "thoth"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "magaru",
+    "nameEn": "Magaru",
+    "labelKo": "마하갈",
+    "negotiation": [
+      "ame_no_uzume"
+    ],
+    "itemization": [
+      "high_pixie"
+    ],
+    "alarmItemization": [
+      "kelpie"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "magarudyne",
+    "nameEn": "Magarudyne",
+    "labelKo": "마하갈다인",
+    "negotiation": [
+      "garuda"
+    ],
+    "itemization": [
+      "quetzalcoatl"
+    ],
+    "alarmItemization": [
+      "garuda"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "magarula",
+    "nameEn": "Magarula",
+    "labelKo": "마하갈라",
+    "negotiation": [
+      "fuu_ki"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "anzu"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mahama",
+    "nameEn": "Mahama",
+    "labelKo": "마한마",
+    "negotiation": [
+      "isis"
+    ],
+    "itemization": [
+      "unicorn"
+    ],
+    "alarmItemization": [
+      "archangel"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mahamaon",
+    "nameEn": "Mahamaon",
+    "labelKo": "마한마온",
+    "negotiation": [
+      "throne"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "melchizedek"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "makajam",
+    "nameEn": "Makajama",
+    "labelKo": "마카쟈마",
+    "negotiation": [
+      "angel"
+    ],
+    "itemization": [
+      "kaiwan"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "makajamaon",
+    "nameEn": "Makajamaon",
+    "labelKo": "마카쟈마온",
+    "negotiation": [
+      "mothman"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "kaiwan"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "makarakarn",
+    "nameEn": "Makarakarn",
+    "labelKo": "마카라칸",
+    "negotiation": [],
+    "itemization": [
+      "scathach"
+    ],
+    "alarmItemization": [
+      "clotho"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "makouga",
+    "nameEn": "Makouga",
+    "labelKo": "마하코우가",
+    "negotiation": [
+      "power"
+    ],
+    "itemization": [
+      "anubis"
+    ],
+    "alarmItemization": [
+      "isis"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "makougaon",
+    "nameEn": "Makougaon",
+    "labelKo": "마하코우가온",
+    "negotiation": [
+      "dominion"
+    ],
+    "itemization": [
+      "dominion"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "makouha",
+    "nameEn": "Makouha",
+    "labelKo": "마하코우하",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "angel"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mamudo",
+    "nameEn": "Mamudo",
+    "labelKo": "마하무드",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "leanan_sidhe"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mamudoon",
+    "nameEn": "Mamudoon",
+    "labelKo": "마하무드온",
+    "negotiation": [
+      "belial"
+    ],
+    "itemization": [
+      "belial"
+    ],
+    "alarmItemization": [
+      "chernobog"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mapsi",
+    "nameEn": "Mapsi",
+    "labelKo": "마하사이",
+    "negotiation": [],
+    "itemization": [
+      "sudama"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mapsiodyne",
+    "nameEn": "Mapsiodyne",
+    "labelKo": "마하사이다인",
+    "negotiation": [
+      "mara"
+    ],
+    "itemization": [
+      "mara"
+    ],
+    "alarmItemization": [
+      "forneus"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "maragi",
+    "nameEn": "Maragi",
+    "labelKo": "마하라기",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "cait_sith"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Big Bang Burger (Shibuya)"
+    ]
+  },
+  {
+    "skillId": "maragidyne",
+    "nameEn": "Maragidyne",
+    "labelKo": "마하라기다인",
+    "negotiation": [
+      "lilith"
+    ],
+    "itemization": [
+      "surt"
+    ],
+    "alarmItemization": [
+      "orpheus_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "maragion",
+    "nameEn": "Maragion",
+    "labelKo": "마하라기온",
+    "negotiation": [],
+    "itemization": [
+      "decarabia"
+    ],
+    "alarmItemization": [
+      "orthrus"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "marakukaja",
+    "nameEn": "Marakukaja",
+    "labelKo": "마하라쿠카자",
+    "negotiation": [
+      "sarasvati"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "lamia"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "marakunda",
+    "nameEn": "Marakunda",
+    "labelKo": "마하라쿤다",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "orobas"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "marin_karin",
+    "nameEn": "Marin Karin",
+    "labelKo": "마린카린",
+    "negotiation": [],
+    "itemization": [
+      "nebiros"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "masukukaja",
+    "nameEn": "Masukukaja",
+    "labelKo": "마하스쿠카자",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Aquarium (Shinagawa)"
+    ]
+  },
+  {
+    "skillId": "masukunda",
+    "nameEn": "Masukunda",
+    "labelKo": "마하스쿤다",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "mandrake"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Aquarium (Shinagawa)"
+    ]
+  },
+  {
+    "skillId": "matarukaja",
+    "nameEn": "Matarukaja",
+    "labelKo": "마하타루카자",
+    "negotiation": [
+      "kushinada"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "eligor"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "matarunda",
+    "nameEn": "Matarunda",
+    "labelKo": "마하타룬다",
+    "negotiation": [
+      "rangda"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "slime"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mazio",
+    "nameEn": "Mazio",
+    "labelKo": "마하지오",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "agathion"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "maziodyne",
+    "nameEn": "Maziodyne",
+    "labelKo": "마하지오다인",
+    "negotiation": [
+      "thor"
+    ],
+    "itemization": [
+      "dionysus"
+    ],
+    "alarmItemization": [
+      "barong"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mazionga",
+    "nameEn": "Mazionga",
+    "labelKo": "마하지온가",
+    "negotiation": [
+      "thunderbird"
+    ],
+    "itemization": [
+      "atropos"
+    ],
+    "alarmItemization": [
+      "take_minakata"
+    ],
+    "accident": [],
+    "other": [
+      "Challenge Battle - Trial: Lv. 30 (35,000 pts)"
+    ]
+  },
+  {
+    "skillId": "media",
+    "nameEn": "Media",
+    "labelKo": "메디아",
+    "negotiation": [],
+    "itemization": [
+      "apsaras"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Madarame's Palace — Monk of the Valley mini-boss drop"
+    ]
+  },
+  {
+    "skillId": "mediarahan",
+    "nameEn": "Mediarahan",
+    "labelKo": "메디아라한",
+    "negotiation": [],
+    "itemization": [
+      "izanagi_no_okami_picaro"
+    ],
+    "alarmItemization": [
+      "kaguya_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mediarama",
+    "nameEn": "Mediarama",
+    "labelKo": "메디라마",
+    "negotiation": [
+      "kikuri_hime"
+    ],
+    "itemization": [
+      "sarasvati"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"Bad Medicine\""
+    ]
+  },
+  {
+    "skillId": "megaton_raid",
+    "nameEn": "Megaton Raid",
+    "labelKo": "메가톤 레이드",
+    "negotiation": [
+      "cerberus"
+    ],
+    "itemization": [
+      "cerberus"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "megido",
+    "nameEn": "Megido",
+    "labelKo": "메기도",
+    "negotiation": [
+      "thoth"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Lv. 1-35 white-named Persona"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "megidola",
+    "nameEn": "Megidola",
+    "labelKo": "메기도라",
+    "negotiation": [],
+    "itemization": [
+      "black_rider"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "megidolaon",
+    "nameEn": "Megidolaon",
+    "labelKo": "메기도라온",
+    "negotiation": [
+      "mot"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "black_rider"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "memory_blow",
+    "nameEn": "Memory Blow",
+    "labelKo": "망살 러시",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "black_ooze"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mind_slice",
+    "nameEn": "Mind Slice",
+    "labelKo": "마인드 슬라이스",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "mothman"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "miracle_punch",
+    "nameEn": "Miracle Punch",
+    "labelKo": "미라클 펀치",
+    "negotiation": [
+      "ganesha"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "obariyon"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mudo",
+    "nameEn": "Mudo",
+    "labelKo": "무드",
+    "negotiation": [
+      "onmoraki"
+    ],
+    "itemization": [
+      "leanan_sidhe"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "mudoon",
+    "nameEn": "Mudoon",
+    "labelKo": "무드온",
+    "negotiation": [
+      "loa"
+    ],
+    "itemization": [
+      "chernobog"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "myriad_slashes",
+    "nameEn": "Myriad Slashes",
+    "labelKo": "찰나 장대비 베기",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "dakini"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "negative_pile",
+    "nameEn": "Negative Pile",
+    "labelKo": "네거티브 파일",
+    "negotiation": [
+      "lamia"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "nocturnal_flash",
+    "nameEn": "Nocturnal Flash",
+    "labelKo": "암야의 섬광",
+    "negotiation": [
+      "narcissus"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "narcissus"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "nuke_amp",
+    "nameEn": "Nuke Amp",
+    "labelKo": "핵열 하이부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "mithras"
+    ],
+    "accident": [
+      "Yellow-named Persona not weak to Nuke"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "nuke_boost",
+    "nameEn": "Nuke Boost",
+    "labelKo": "핵열 부스터",
+    "negotiation": [],
+    "itemization": [
+      "mithras"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Nuke"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_bless",
+    "nameEn": "Null Bless",
+    "labelKo": "축복 무효",
+    "negotiation": [],
+    "itemization": [
+      "raphael"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_curse",
+    "nameEn": "Null Curse",
+    "labelKo": "주원 무효",
+    "negotiation": [],
+    "itemization": [
+      "attis"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_elec",
+    "nameEn": "Null Elec",
+    "labelKo": "전격 무효",
+    "negotiation": [],
+    "itemization": [
+      "mot"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_fire",
+    "nameEn": "Null Fire",
+    "labelKo": "화염 무효",
+    "negotiation": [],
+    "itemization": [
+      "chimera"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_ice",
+    "nameEn": "Null Ice",
+    "labelKo": "빙결 무효",
+    "negotiation": [],
+    "itemization": [
+      "parvati"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_nuke",
+    "nameEn": "Null Nuke",
+    "labelKo": "핵열 무효",
+    "negotiation": [],
+    "itemization": [
+      "lilith"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_phys",
+    "nameEn": "Null Phys",
+    "labelKo": "물리 무효",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": [
+      "Mementos Request: \"Winners Don't Use Cheats\""
+    ]
+  },
+  {
+    "skillId": "null_psy",
+    "nameEn": "Null Psy",
+    "labelKo": "염동 무효",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [
+      "kali"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "null_wind",
+    "nameEn": "Null Wind",
+    "labelKo": "질풍 무효",
+    "negotiation": [],
+    "itemization": [
+      "byakhee"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that nulls at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "ominous_words",
+    "nameEn": "Ominous Words",
+    "labelKo": "불길한 말",
+    "negotiation": [
+      "pisaca"
+    ],
+    "itemization": [
+      "loa"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "one_shot_kill",
+    "nameEn": "One-shot Kill",
+    "labelKo": "원 샷 킬",
+    "negotiation": [
+      "cu_chulainn"
+    ],
+    "itemization": [
+      "cu_chulainn"
+    ],
+    "alarmItemization": [
+      "yamata_no_orochi"
+    ],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"An Idol and a Unicorn\""
+    ]
+  },
+  {
+    "skillId": "oni_kagura",
+    "nameEn": "Oni-Kagura",
+    "labelKo": "귀신락",
+    "negotiation": [
+      "ose"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "yaksini"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "panta_rhei",
+    "nameEn": "Panta Rhei",
+    "labelKo": "만물유전",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "quetzalcoatl"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "patra",
+    "nameEn": "Patra",
+    "labelKo": "파트라",
+    "negotiation": [
+      "silky"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "power_slash",
+    "nameEn": "Power Slash",
+    "labelKo": "파워 슬래시",
+    "negotiation": [
+      "berith"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "berith"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "psi",
+    "nameEn": "Psi",
+    "labelKo": "사이",
+    "negotiation": [
+      "kodama"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Movie Theater (Shibuya)",
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "psio",
+    "nameEn": "Psio",
+    "labelKo": "사이오",
+    "negotiation": [
+      "kaiwan"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "sudama"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "psiodyne",
+    "nameEn": "Psiodyne",
+    "labelKo": "사이다인",
+    "negotiation": [
+      "moloch"
+    ],
+    "itemization": [
+      "forneus"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "psy_amp",
+    "nameEn": "Psy Amp",
+    "labelKo": "염동 하이부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Psy"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "psy_boost",
+    "nameEn": "Psy Boost",
+    "labelKo": "염동 부스터",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Psy"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "psy_wall",
+    "nameEn": "Psy Wall",
+    "labelKo": "방념의 벽",
+    "negotiation": [
+      "oberon"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "psycho_force",
+    "nameEn": "Psycho Force",
+    "labelKo": "사이코키네시스",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "mara"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "pulinpa",
+    "nameEn": "Pulinpa",
+    "labelKo": "프린파",
+    "negotiation": [
+      "mandrake"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "rakukaja",
+    "nameEn": "Rakukaja",
+    "labelKo": "라쿠카자",
+    "negotiation": [
+      "agathion"
+    ],
+    "itemization": [
+      "lamia"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Skytree (Asakusa)",
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "rakunda",
+    "nameEn": "Rakunda",
+    "labelKo": "라쿤다",
+    "negotiation": [
+      "leanan_sidhe"
+    ],
+    "itemization": [
+      "orobas"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "rampage",
+    "nameEn": "Rampage",
+    "labelKo": "난동 부리기",
+    "negotiation": [
+      "oni"
+    ],
+    "itemization": [
+      "oni"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "rebellion",
+    "nameEn": "Rebellion",
+    "labelKo": "리벨리온",
+    "negotiation": [],
+    "itemization": [
+      "ganesha"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "recarm",
+    "nameEn": "Recarm",
+    "labelKo": "리캄",
+    "negotiation": [],
+    "itemization": [
+      "norn"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Emperor Confidant, Rank 1"
+    ]
+  },
+  {
+    "skillId": "regenerate_1",
+    "nameEn": "Regenerate 1",
+    "labelKo": "치유 촉진 소",
+    "negotiation": [],
+    "itemization": [
+      "rakshasa"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "regenerate_2",
+    "nameEn": "Regenerate 2",
+    "labelKo": "치유 촉진 중",
+    "negotiation": [],
+    "itemization": [
+      "koumokuten"
+    ],
+    "alarmItemization": [
+      "rakshasa"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "regenerate_3",
+    "nameEn": "Regenerate 3",
+    "labelKo": "치유 촉진 대",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "koumokuten"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Art Gallery (Ueno)"
+    ]
+  },
+  {
+    "skillId": "repel_bless",
+    "nameEn": "Repel Bless",
+    "labelKo": "축복 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "raphael"
+    ],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_curse",
+    "nameEn": "Repel Curse",
+    "labelKo": "주원 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_elec",
+    "nameEn": "Repel Elec",
+    "labelKo": "전격 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "mot"
+    ],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_fire",
+    "nameEn": "Repel Fire",
+    "labelKo": "화염 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_ice",
+    "nameEn": "Repel Ice",
+    "labelKo": "빙결 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "parvati"
+    ],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_nuke",
+    "nameEn": "Repel Nuke",
+    "labelKo": "핵열 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "lilith"
+    ],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_phys",
+    "nameEn": "Repel Phys",
+    "labelKo": "물리 반사",
+    "negotiation": [],
+    "itemization": [
+      "chi_you"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_psy",
+    "nameEn": "Repel Psy",
+    "labelKo": "염동 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "kali"
+    ],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "repel_wind",
+    "nameEn": "Repel Wind",
+    "labelKo": "질풍 반사",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "byakhee"
+    ],
+    "accident": [
+      "Yellow-named Persona that repels at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_bless",
+    "nameEn": "Resist Bless",
+    "labelKo": "축복 내성",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_curse",
+    "nameEn": "Resist Curse",
+    "labelKo": "주원 내성",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_elec",
+    "nameEn": "Resist Elec",
+    "labelKo": "전격 내성",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_fire",
+    "nameEn": "Resist Fire",
+    "labelKo": "화염 내성",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_ice",
+    "nameEn": "Resist Ice",
+    "labelKo": "빙결 내성",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_nuke",
+    "nameEn": "Resist Nuke",
+    "labelKo": "핵열 내성",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_phys",
+    "nameEn": "Resist Phys",
+    "labelKo": "물리 내성",
+    "proposedId": true,
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_psy",
+    "nameEn": "Resist Psy",
+    "labelKo": "염동 내성",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "resist_wind",
+    "nameEn": "Resist Wind",
+    "labelKo": "질풍 내성",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona that resists at least one element"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "revolution",
+    "nameEn": "Revolution",
+    "labelKo": "레볼루션",
+    "negotiation": [
+      "melchizedek"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "ganesha"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "riot_gun",
+    "nameEn": "Riot Gun",
+    "labelKo": "지고의 마탄",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "cu_chulainn"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "rising_slash",
+    "nameEn": "Rising Slash",
+    "labelKo": "레이즈 슬래시",
+    "negotiation": [],
+    "itemization": [
+      "valkyrie"
+    ],
+    "alarmItemization": [
+      "inugami"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "salvation",
+    "nameEn": "Salvation",
+    "labelKo": "메시아라이저",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "izanagi_no_okami_picaro"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "samarecarm",
+    "nameEn": "Samarecarm",
+    "labelKo": "사마리캄",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "norn"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - (Kanda Church)"
+    ]
+  },
+  {
+    "skillId": "skull_cracker",
+    "nameEn": "Skull Cracker",
+    "labelKo": "정수리 찍기",
+    "negotiation": [
+      "nue"
+    ],
+    "itemization": [
+      "mothman"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "sledgehammer",
+    "nameEn": "Sledgehammer",
+    "labelKo": "슬레지 해머",
+    "negotiation": [
+      "ippon_datara"
+    ],
+    "itemization": [
+      "ippon_datara"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "sleep_boost",
+    "nameEn": "Sleep Boost",
+    "labelKo": "수면율 UP",
+    "negotiation": [
+      "succubus"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "snap",
+    "nameEn": "Snap",
+    "labelKo": "지탄",
+    "negotiation": [
+      "mokoi"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "speed_master",
+    "nameEn": "Speed Master",
+    "labelKo": "신속함의 마음가짐",
+    "negotiation": [],
+    "itemization": [
+      "jatayu"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "spell_master",
+    "nameEn": "Spell Master",
+    "labelKo": "마술의 소양",
+    "negotiation": [],
+    "itemization": [
+      "tsukiyomi_picaro"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "stagnant_air",
+    "nameEn": "Stagnant Air",
+    "labelKo": "무거운 항체",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "legion"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "sukukaja",
+    "nameEn": "Sukukaja",
+    "labelKo": "스쿠카자",
+    "negotiation": [
+      "sudama"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Skytree (Asakusa)",
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "sukunda",
+    "nameEn": "Sukunda",
+    "labelKo": "스쿤다",
+    "negotiation": [
+      "obariyon"
+    ],
+    "itemization": [
+      "mandrake"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "survival_trick",
+    "nameEn": "Survival Trick",
+    "labelKo": "생환 트릭",
+    "negotiation": [
+      "abaddon"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "swift_strike",
+    "nameEn": "Swift Strike",
+    "labelKo": "전광석화",
+    "negotiation": [
+      "take_minakata"
+    ],
+    "itemization": [
+      "girimehkala"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "sword_dance",
+    "nameEn": "Sword Dance",
+    "labelKo": "검의 춤",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "atavaka"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "tarukaja",
+    "nameEn": "Tarukaja",
+    "labelKo": "타루카자",
+    "negotiation": [
+      "eligor"
+    ],
+    "itemization": [
+      "eligor"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Skytree (Asakusa)",
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "tarunda",
+    "nameEn": "Tarunda",
+    "labelKo": "타룬다",
+    "negotiation": [
+      "slime"
+    ],
+    "itemization": [
+      "slime"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "taunt",
+    "nameEn": "Taunt",
+    "labelKo": "도발",
+    "negotiation": [
+      "koppa_tengu"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "tempest_slash",
+    "nameEn": "Tempest Slash",
+    "labelKo": "장대비 베기",
+    "negotiation": [
+      "hanuman"
+    ],
+    "itemization": [
+      "dakini"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "terror_claw",
+    "nameEn": "Terror Claw",
+    "labelKo": "테라 클로우",
+    "negotiation": [
+      "nekomata"
+    ],
+    "itemization": [
+      "kumbhanda"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "tetra_break",
+    "nameEn": "Tetra Break",
+    "labelKo": "테트라 브레이크",
+    "negotiation": [
+      "legion"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "tetraja",
+    "nameEn": "Tetraja",
+    "labelKo": "테트라쟈",
+    "negotiation": [],
+    "itemization": [
+      "clotho"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Maid Café (Akihabara)"
+    ]
+  },
+  {
+    "skillId": "tetrakarn",
+    "nameEn": "Tetrakarn",
+    "labelKo": "테트라칸",
+    "negotiation": [
+      "decarabia"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "scathach"
+    ],
+    "accident": [],
+    "other": [
+      "Twins Hangout - Destinyland (Maihama)"
+    ]
+  },
+  {
+    "skillId": "thermopylae",
+    "nameEn": "Thermopylae",
+    "labelKo": "테르모필라이",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Mementos Request: \"Man of Many Faces and Debts\""
+    ]
+  },
+  {
+    "skillId": "thunder_reign",
+    "nameEn": "Thunder Reign",
+    "labelKo": "진리의 번개",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "dionysus"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "triple_down",
+    "nameEn": "Triple Down",
+    "labelKo": "트리플 다운",
+    "negotiation": [],
+    "itemization": [
+      "yamata_no_orochi"
+    ],
+    "alarmItemization": [
+      "shiki_ouji"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "vajra_blast",
+    "nameEn": "Vajra Blast",
+    "labelKo": "금강발파",
+    "negotiation": [
+      "kin_ki"
+    ],
+    "itemization": [
+      "kin_ki"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "vicious_strike",
+    "nameEn": "Vicious Strike",
+    "labelKo": "열풍파",
+    "negotiation": [],
+    "itemization": [],
+    "alarmItemization": [
+      "kin_ki"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "vorpal_blade",
+    "nameEn": "Vorpal Blade",
+    "labelKo": "공간살법",
+    "negotiation": [
+      "kali"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "oberon"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "wage_war",
+    "nameEn": "Wage War",
+    "labelKo": "선전 포고",
+    "negotiation": [
+      "yaksini"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "wind_amp",
+    "nameEn": "Wind Amp",
+    "labelKo": "질풍 하이부스터",
+    "negotiation": [
+      "hastur"
+    ],
+    "itemization": [],
+    "alarmItemization": [
+      "fuu_ki"
+    ],
+    "accident": [
+      "Yellow-named Persona not weak to Wind"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "wind_boost",
+    "nameEn": "Wind Boost",
+    "labelKo": "질풍 부스터",
+    "negotiation": [
+      "baal"
+    ],
+    "itemization": [
+      "fuu_ki"
+    ],
+    "alarmItemization": [],
+    "accident": [
+      "Yellow-named Persona not weak to Wind"
+    ],
+    "other": []
+  },
+  {
+    "skillId": "wind_break",
+    "nameEn": "Wind Break",
+    "labelKo": "질풍 가드킬",
+    "negotiation": [
+      "anzu"
+    ],
+    "itemization": [],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "zio",
+    "nameEn": "Zio",
+    "labelKo": "지오",
+    "negotiation": [],
+    "itemization": [
+      "agathion"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": [
+      "Skill Card Set DLC"
+    ]
+  },
+  {
+    "skillId": "ziodyne",
+    "nameEn": "Ziodyne",
+    "labelKo": "지오다인",
+    "negotiation": [
+      "barong"
+    ],
+    "itemization": [
+      "barong"
+    ],
+    "alarmItemization": [
+      "atropos"
+    ],
+    "accident": [],
+    "other": []
+  },
+  {
+    "skillId": "zionga",
+    "nameEn": "Zionga",
+    "labelKo": "지온가",
+    "negotiation": [
+      "naga"
+    ],
+    "itemization": [
+      "take_minakata"
+    ],
+    "alarmItemization": [],
+    "accident": [],
+    "other": []
+  }
+]
