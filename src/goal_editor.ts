@@ -1,20 +1,23 @@
 import { skillInfo, traits, skillName, traitName, nameOf, byId, externalSkillSources } from './engine'
 import type { Persona } from './engine'
-import { recommend, uniqueTraitIds, normalizePlan } from './goal_recommend'
+import { recommend, uniqueTraitIds, normalizePlan, cardTeachSkills } from './goal_recommend'
 import type { GoalBuild, Recommendation } from './goal_recommend'
+import { recommendMulti } from './multistep'
+import type { FusionStep, MultiRecommendation } from './multistep'
 
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const norm=(s:string)=>s.toLowerCase().replace(/[\s\-·'’]/g,'')
-export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, enabled: Set<string>, save: (build: GoalBuild)=>void, showDetail: (id: string)=>void, saveRecipe: (rec: Recommendation, build: GoalBuild)=>boolean) {
+export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, enabled: Set<string>, save: (build: GoalBuild)=>void, showDetail: (id: string)=>void, saveRecipe: (rec: Recommendation, build: GoalBuild, step?: FusionStep)=>boolean) {
   const draft: GoalBuild={skills:[...(initial?.skills || [])],trait:initial?.trait ?? target.traitId ?? ''}
   const plan=normalizePlan(initial?.plan)
   draft.plan=plan
   const dialog=document.createElement('dialog')
   dialog.className='goal-editor'
   document.body.append(dialog)
-  let tab: 'edit'|'recommend'='edit', visible=10, query='', traitQuery=''
+  let tab: 'edit'|'recommend'|'multi'='edit', visible=10, query='', traitQuery=''
   let activeTrait=-1
   let currentRecommendations:Recommendation[]=[]
+  let multiResults:MultiRecommendation[]=[], multiKey=''
   function skillOptions() {
     const q=norm(query)
     return [...skillInfo.values()].filter(s=>!draft.skills.includes(s.id) &&
@@ -73,6 +76,8 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
       '<label><input type="checkbox" id="plan-target-lock" '+(plan.lockedIds.includes(target.id)?'checked':'')+'> 목표 페르소나 미해금</label>'+
       '<p class="hint">해금 여부는 게임 진행에 맞춰 직접 표시합니다. DLC 포함 여부는 합체 검색 설정을 따릅니다.</p>'+
       (plan.lockedIds.length?'<div class="goal-chips">'+plan.lockedIds.map(id=>'<button data-unlock="'+esc(id)+'">'+esc(byId.get(id)?.nameEn||id)+' 해금 표시 ×</button>').join('')+'</div>':'')+
+      (Object.entries(plan.cardSkills).some(([,skills])=>skills.length)?'<div class="goal-chips">'+Object.entries(plan.cardSkills).flatMap(([id,skills])=>
+        skills.map(skill=>'<button data-remove-card="'+esc(id)+'" data-card-skill="'+esc(skill)+'">'+esc(nameOf(byId.get(id)!))+' · '+esc(skillName(skill))+' ×</button>')).join('')+'</div>':'')+
       '<button class="more" data-reset-levels>재료 레벨 초기화</button></details>'
   }
   function refreshPlan() {
@@ -89,7 +94,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   }
   function render() {
     const head='<div class="goal-editor-head"><div><span class="kicker">GOAL BUILD</span><h2>'+esc(nameOf(target))+' 목표 설정</h2></div><button class="icon-button" data-close aria-label="닫기">×</button></div>'
-    const tabs='<div class="recipe-tabs"><button data-tab="edit" aria-selected="'+(tab==='edit')+'">목표 설정</button><button data-tab="recommend" aria-selected="'+(tab==='recommend')+'">1단계 추천</button></div>'
+    const tabs='<div class="recipe-tabs"><button data-tab="edit" aria-selected="'+(tab==='edit')+'">목표 설정</button><button data-tab="recommend" aria-selected="'+(tab==='recommend')+'">1단계 추천</button><button data-tab="multi" aria-selected="'+(tab==='multi')+'">다단계 추천</button></div>'
     if(tab==='edit') {
       dialog.innerHTML=head+affinitySummary()+tabs+'<h3>목표 스킬 <small>'+draft.skills.length+' / 8</small></h3>'+
         '<div class="goal-chips">'+(draft.skills.map(id=>'<button data-remove="'+esc(id)+'">'+esc(skillName(id))+' ×</button>').join('') || '<span class="hint">스킬을 추가해 주세요.</span>')+'</div>'+
@@ -100,6 +105,27 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
         '<button class="text-link" data-clear-trait>특성 선택 해제</button>'+
         '<p class="hint">직접 습득할 수 있는 스킬은 추천에서 따로 표시합니다.</p>'+
         '<button class="primary" data-save>목표 설정 저장</button><p class="goal-save-status" role="status" aria-live="polite"></p>'
+    } else if(tab==='multi') {
+      const key=JSON.stringify([draft.skills,draft.trait,plan])
+      if(key!==multiKey) { multiResults=recommendMulti(target,draft,enabled); multiKey=key }
+      dialog.innerHTML=head+affinitySummary()+tabs+planSettings()+
+        '<p class="hint">중간 페르소나 하나를 제작한 뒤 목표를 합체하는 경로입니다. 1단계보다 목표 충족 수가 늘어나는 후보를 우선 탐색합니다. 보마 경로와 합체 경보는 제외합니다.</p>'+
+        (multiResults.length?'<div class="goal-recommend-list">'+multiResults.slice(0,visible).map((r,index)=>
+          '<article class="recipe"><div class="recipe-top"><strong>'+r.matched+' / '+(draft.skills.length+(draft.trait?1:0))+' 충족</strong><small>2회 합체</small></div>'+
+          (r.final.blocked.length?'<p class="goal-blocked">'+esc(r.final.blocked.join(' · '))+'</p>':'')+
+          '<h3>1단계 · '+esc(nameOf(byId.get(r.step.targetId)!))+' 제작</h3><div class="goal-recipe-materials">'+
+          r.step.ingredientIds.map(id=>'<button data-persona="'+esc(id)+'">'+esc(nameOf(byId.get(id)!))+'</button>').join(' + ')+'</div>'+
+          '<p class="hint">중간 페르소나 Lv. '+r.step.level+'까지 육성 · 전달할 스킬 '+esc(r.step.build.skills.map(skillName).join(', ')||'없음')+
+          (r.step.build.trait?' · 특성 '+esc(traitName(r.step.build.trait)):'')+'</p>'+
+          '<h3>2단계 · 목표 합체</h3><div class="goal-recipe-materials">'+r.final.recipe.ingredients.map(p=>
+            '<button data-persona="'+esc(p.id)+'">'+esc(nameOf(p))+(p.id===r.step.targetId?' · 1단계 결과':'')+'</button>').join(' + ')+'</div>'+
+          '<div class="goal-match-list">'+r.final.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+
+            esc(s.status==='native'?'직접 습득':s.status==='inherit'?'계승 · '+s.sources.map(nameOf).join(', '):s.status==='capacity'?'슬롯 부족':s.reason||'충족 불가')+'</span>').join('')+
+          (draft.trait?'<span>'+esc(traitName(draft.trait))+' · '+(r.final.trait==='missing'?'충족 불가':'충족')+'</span>':'')+'</div>'+
+          '<div class="saved-actions"><button class="more" data-save-multi="'+index+'">경로 저장</button><span class="recipe-save-status" role="status"></span></div></article>'
+        ).join('')+'</div>'+(multiResults.length>visible?'<button class="more" data-more>10개 더 보기</button>':''):
+          '<div class="empty">현재 조건에서 목표 충족 수를 높이는 2회 합체 경로를 찾지 못했습니다.</div>')+
+        '<p class="hint">추천은 유망한 중간 페르소나와 경로 일부를 탐색합니다. 모든 가능한 경로를 보장하지 않습니다.</p>'
     } else {
       const ranked=draft.skills.length || draft.trait ? recommend(target,draft,enabled) : []
       currentRecommendations=ranked
@@ -119,9 +145,12 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
             const level=r.treasureLevel?.personaId===p.id?r.treasureLevel.chosen:(plan.materialLevels[p.id]??p.baseLevel)
             return '<label>'+esc(nameOf(p))+' Lv. <input type="number" min="'+p.baseLevel+'" max="99" data-material-level="'+esc(p.id)+'" value="'+level+'"></label>'
           }).join('')+
+          r.recipe.ingredients.map(p=>draft.skills.filter(id=>cardTeachSkills.has(id) && !p.skills.some(s=>s.skillId===id)).map(id=>
+            '<label><input type="checkbox" data-card-persona="'+esc(p.id)+'" data-card-skill="'+esc(id)+'" '+
+            (plan.cardSkills[p.id]?.includes(id)?'checked':'')+'> '+esc(nameOf(p))+'에 '+esc(skillName(id))+' 카드로 부여</label>').join('')).join('')+
           r.recipe.ingredients.map(p=>'<button data-lock="'+esc(p.id)+'">'+esc(nameOf(p))+(plan.lockedIds.includes(p.id)?' 해금 표시':' 미해금 표시')+'</button>').join('')+'</details><div class="saved-actions"><button class="more" data-save-recipe="'+index+'">레시피 저장</button><span class="recipe-save-status" role="status"></span></div></article>'
         }).join('')+'</div>'+(ranked.length>visible?'<button class="more" data-more>10개 더 보기</button>':''):'<div class="empty">현재 DLC 설정에서 합체 레시피가 없습니다.</div>')+
-        '<p class="hint">재료는 기본 레벨부터 계산합니다. 레벨을 조정하면 습득 스킬과 슬롯이 갱신됩니다. 합체 경보와 스킬 카드는 제외합니다.</p>'+
+        '<p class="hint">재료 레벨을 조정하면 습득 스킬과 슬롯이 갱신됩니다. 핵열 무효 카드는 재료에 직접 부여하도록 선택할 수 있습니다. 합체 경보는 제외합니다.</p>'+
         '<button class="primary" data-save>목표 설정 저장</button><p class="goal-save-status" role="status" aria-live="polite"></p>'
     }
   }
@@ -171,6 +200,13 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   }
   dialog.addEventListener('change',e=>{
     const el=e.target as HTMLSelectElement
+    if(el.dataset.cardPersona && el.dataset.cardSkill && cardTeachSkills.has(el.dataset.cardSkill)) {
+      const id=el.dataset.cardPersona, skill=el.dataset.cardSkill
+      const selected=new Set(plan.cardSkills[id]||[])
+      if((el as unknown as HTMLInputElement).checked) selected.add(skill); else selected.delete(skill)
+      if(selected.size) plan.cardSkills[id]=[...selected]; else delete plan.cardSkills[id]
+      refreshPlan(); return
+    }
     if(el.id==='plan-player-level') {
       plan.playerLevel=el.value?Math.max(1,Math.min(99,Math.floor(Number(el.value)||1))):null
       refreshPlan()
@@ -198,8 +234,14 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     if(el.hasAttribute('data-clear-trait')) { draft.trait=''; traitQuery=''; render(); return }
     if(el.dataset.lock) { toggleLock(el.dataset.lock); refreshPlan(); return }
     if(el.dataset.unlock) { toggleLock(el.dataset.unlock); refreshPlan(); return }
+    if(el.dataset.removeCard && el.dataset.cardSkill) {
+      const id=el.dataset.removeCard
+      plan.cardSkills[id]=(plan.cardSkills[id]||[]).filter(s=>s!==el.dataset.cardSkill)
+      if(!plan.cardSkills[id].length) delete plan.cardSkills[id]
+      refreshPlan(); return
+    }
     if(el.hasAttribute('data-reset-levels')) { plan.materialLevels={}; refreshPlan(); return }
-    if(el.dataset.tab) { tab=el.dataset.tab==='edit'?'edit':'recommend'; visible=10; render(); return }
+    if(el.dataset.tab) { tab=el.dataset.tab==='edit'?'edit':el.dataset.tab==='multi'?'multi':'recommend'; visible=10; render(); return }
     if(el.dataset.remove) { draft.skills=draft.skills.filter(id=>id!==el.dataset.remove); render(); return }
     if(el.hasAttribute('data-add')) {
       const id=dialog.querySelector<HTMLSelectElement>('#goal-skill-select')?.value
@@ -212,6 +254,15 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
         const saved=saveRecipe(rec,{skills:[...draft.skills],trait:draft.trait,plan:normalizePlan(plan)})
         const status=el.parentElement?.querySelector<HTMLElement>('.recipe-save-status')
         if(status) status.textContent=saved?'저장했습니다.':'이미 저장한 레시피입니다.'
+      }
+      return
+    }
+    if(el.dataset.saveMulti!==undefined) {
+      const r=multiResults[Number(el.dataset.saveMulti)]
+      if(r) {
+        const saved=saveRecipe(r.final,{skills:[...draft.skills],trait:draft.trait,plan:normalizePlan(plan)},r.step)
+        const status=el.parentElement?.querySelector<HTMLElement>('.recipe-save-status')
+        if(status) status.textContent=saved?'경로를 저장했습니다.':'이미 저장한 경로입니다.'
       }
       return
     }

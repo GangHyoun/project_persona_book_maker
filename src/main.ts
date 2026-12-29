@@ -4,7 +4,7 @@ import type { Persona, Recipe } from './engine'
 import { openGoalEditor } from './goal_editor'
 import type { GoalBuild } from './goal_recommend'
 import { normalizePlan } from './goal_recommend'
-import { normalizeSavedRecipes, makeSavedRecipe, isDuplicateRecipe, savedRecipesPage } from './saved_recipes'
+import { normalizeSavedRecipes, makeSavedRecipe, isDuplicateRecipe, savedRecipesPage, goalProgressHtml, primaryRecipe } from './saved_recipes'
 
 const icons: Record<string, string> = {
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
@@ -280,7 +280,7 @@ function libraryContent() {
     <div class="skill-list">${unlinked.map(s=>`<span>${esc(skillName(s.id))} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small></span>`).join('')}</div>` : ''
   el.innerHTML=`<div class="library-count">페르소나 <b>${list.length}</b></div><div class="library-grid">${list.map(p=>`<article class="library-card">
     <button class="library-main" data-detail="${p.id}">${token(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)}</small><em>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}${p.dlcGroupId?' · DLC':''}</em></span></button>
-    <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`<button class="goal-config" data-config-goal="${p.id}">목표 스킬·특성 설정 및 추천</button>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
+    <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`${goalProgressHtml(p,goalBuilds[p.id],savedRecipes,enabled)}<button class="goal-config" data-config-goal="${p.id}">목표 스킬·특성 설정 및 추천</button>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
 }
 function render() {
   closePicker()
@@ -395,7 +395,20 @@ document.addEventListener('click',e=>{
   if(el.dataset.page) { navigate(el.dataset.page as Page); return }
   if(el.dataset.goalsView) {
     goalsView=el.dataset.goalsView==='recipes'?'recipes':'personas'
+    savedTargetFilter=''; comparedRecipes.clear()
     render(); return
+  }
+  if(el.dataset.goalRecipes) {
+    goalsView='recipes'; savedTargetFilter=el.dataset.goalRecipes; comparedRecipes.clear()
+    render(); window.scrollTo(0,0); return
+  }
+  if(el.dataset.primaryRecipe) {
+    const selected=savedRecipes.find(r=>r.id===el.dataset.primaryRecipe)
+    if(selected) {
+      savedRecipes.filter(r=>r.targetId===selected.targetId).forEach(r=>r.primary=r.id===selected.id)
+      persistRecipes(); const top=window.scrollY; render(); window.scrollTo(0,top)
+    }
+    return
   }
   if(el.dataset.deleteRecipe) {
     if(!confirm('저장한 레시피를 삭제할까요?')) return
@@ -412,16 +425,21 @@ document.addEventListener('click',e=>{
       openGoalEditor(p,goalBuilds[id],new Set(enabled),build=>{
         goalBuilds[id]=build; writeStore('arcana-lab-goal-builds-v1',goalBuilds)
         if(!goals.has(id)) {
-          goals.add(id); writeStore('arcana-lab-goals-v1',[...goals]); render()
+          goals.add(id); writeStore('arcana-lab-goals-v1',[...goals])
         }
-      },detail,(rec,build)=>{
-        const entry=makeSavedRecipe(id,rec,build)
+        render()
+      },detail,(rec,build,step)=>{
+        const entry=makeSavedRecipe(id,rec,build,step)
         if(isDuplicateRecipe(savedRecipes,entry)) return false
+        const previous=primaryRecipe(savedRecipes,id)
+        if(previous) previous.primary=true
+        entry.primary=!previous
         savedRecipes.push(entry); persistRecipes()
         if(!goals.has(id)) {
           goals.add(id); goalBuilds[id]=build
-          writeStore('arcana-lab-goals-v1',[...goals]); writeStore('arcana-lab-goal-builds-v1',goalBuilds); render()
+          writeStore('arcana-lab-goals-v1',[...goals]); writeStore('arcana-lab-goal-builds-v1',goalBuilds)
         }
+        render()
         return true
       })
     }
@@ -518,6 +536,17 @@ document.addEventListener('keydown',e=>{
 })
 document.addEventListener('change',e=>{
   const input=e.target as HTMLInputElement | HTMLSelectElement
+  if(input.dataset.readyRecipe && input.dataset.readyMaterial) {
+    const recipe=savedRecipes.find(r=>r.id===input.dataset.readyRecipe)
+    const id=input.dataset.readyMaterial
+    if(recipe && (recipe.ingredientIds.includes(id) || recipe.step?.ingredientIds.includes(id))) {
+      const ready=new Set(recipe.preparedIds||[])
+      if((input as HTMLInputElement).checked) ready.add(id); else ready.delete(id)
+      recipe.preparedIds=[...ready]; persistRecipes()
+      const top=window.scrollY; render(); window.scrollTo(0,top)
+    }
+    return
+  }
   if(input.dataset.compare) {
     if((input as HTMLInputElement).checked && comparedRecipes.size<3) comparedRecipes.add(input.dataset.compare)
     else comparedRecipes.delete(input.dataset.compare)

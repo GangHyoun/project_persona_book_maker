@@ -3,13 +3,14 @@ import traitData from './data/p5r/traits.json'
 import { skillInfo, recipesFor, cost, personas, available, fuse, nameOf, externalSkillSources } from './engine'
 import type { Persona, Recipe } from './engine'
 
-export type PlanOptions = { playerLevel: number | null; specialTreatment: boolean; lockedIds: string[]; materialLevels: Record<string,number> }
+export type PlanOptions = { playerLevel: number | null; specialTreatment: boolean; lockedIds: string[]; materialLevels: Record<string,number>; cardSkills: Record<string,string[]> }
+export const cardTeachSkills = new Set(['null_nuke'])
 export type GoalBuild = { skills: string[]; trait: string; plan?: PlanOptions }
 export type SkillMatch = { id: string; status: 'native' | 'inherit' | 'missing' | 'capacity'; sources: Persona[]; learnLevel?: number | null; reason?: string }
 export type TreasureLevel = { personaId: string; min: number; max: number; chosen: number }
 export type Recommendation = { recipe: Recipe; skills: SkillMatch[]; trait: 'native' | 'inherit' | 'missing' | 'none'; traitSources: Persona[]; matched: number; slots: number; parentSkillCount: number; blocked: string[]; treasureLevel?: TreasureLevel }
 
-export const defaultPlan = (): PlanOptions => ({playerLevel:null,specialTreatment:false,lockedIds:[],materialLevels:{}})
+export const defaultPlan = (): PlanOptions => ({playerLevel:null,specialTreatment:false,lockedIds:[],materialLevels:{},cardSkills:{}})
 export function normalizePlan(value: unknown): PlanOptions {
   const p=defaultPlan()
   if(!value || typeof value!=='object') return p
@@ -22,6 +23,12 @@ export function normalizePlan(value: unknown): PlanOptions {
       const persona=personas.find(x=>x.id===id)
       if(persona && typeof level==='number' && Number.isFinite(level))
         p.materialLevels[id]=Math.max(persona.baseLevel,Math.min(99,Math.floor(level)))
+    }
+  }
+  if(v.cardSkills && typeof v.cardSkills==='object') {
+    for(const [id,skills] of Object.entries(v.cardSkills)) {
+      if(personas.some(p=>p.id===id) && Array.isArray(skills))
+        p.cardSkills[id]=[...new Set(skills.filter(s=>cardTeachSkills.has(s)))].slice(0,8)
     }
   }
   return p
@@ -51,7 +58,12 @@ function levelOf(p: Persona, plan: PlanOptions) {
 export function scoreRecipe(target: Persona, build: GoalBuild, recipe: Recipe, treasureLevel?: TreasureLevel): Recommendation {
   const plan=build.plan || defaultPlan()
   const levels=new Map(recipe.ingredients.map(p=>[p.id,treasureLevel?.personaId===p.id?treasureLevel.chosen:levelOf(p,plan)]))
-  const held=(p: Persona)=>skillsAtLevel(p,levels.get(p.id) ?? p.baseLevel)
+  const held=(p: Persona)=>{
+    const native=skillsAtLevel(p,levels.get(p.id) ?? p.baseLevel)
+    const cards=(plan.cardSkills?.[p.id]||[]).filter(id=>!native.some(s=>s.skillId===id))
+      .map(skillId=>({skillId,initial:true,learnLevel:null}))
+    return cards.length?[...cards,...native].slice(0,8):native
+  }
   const parentSkillCount=recipe.ingredients.reduce((n,p)=>n+held(p).length,0)
   const slots=inheritanceSlots(parentSkillCount)
   let used=0
@@ -62,7 +74,7 @@ export function scoreRecipe(target: Persona, build: GoalBuild, recipe: Recipe, t
     if(!sources.length) {
       const info=skillInfo.get(id)
       const later=recipe.ingredients.some(p=>p.skills.some(s=>s.skillId===id))
-      const reason=externalSkillSources.get(id)==='Network Fusion'?'네트워크 합체로 별도 획득':info?.uniqueToName?'고유 스킬':!canInheritSkill(target,id)?'계승 타입 제한':later?'재료 레벨 부족':'재료에 없음'
+      const reason=externalSkillSources.get(id)==='Network Fusion'?'네트워크 합체로 별도 획득':info?.uniqueToName?'고유 스킬':!canInheritSkill(target,id)?'계승 타입 제한':later?'재료 레벨 부족':cardTeachSkills.has(id)?'스킬 카드를 재료에 부여한 뒤 계승 가능':'재료에 없음'
       return {id,status:'missing',sources,reason}
     }
     used++
@@ -80,12 +92,12 @@ export function scoreRecipe(target: Persona, build: GoalBuild, recipe: Recipe, t
 }
 type PlannedRecipe = { recipe: Recipe; treasureLevel?: TreasureLevel }
 const cache = new Map<string,Recipe[]>()
-function plannedRecipes(target: Persona, enabled: Set<string>, plan: PlanOptions): PlannedRecipe[] {
+function plannedRecipes(target: Persona, enabled: Set<string>, plan: PlanOptions, includeTreasure: boolean): PlannedRecipe[] {
   const key=target.id+'|'+[...enabled].sort().join(',')
   let base=cache.get(key)
   if(!base) { base=recipesFor(target,enabled); cache.set(key,base) }
   const result:PlannedRecipe[]=base.filter(r=>!r.ingredients.some(p=>p.treasureDemon)).map(recipe=>({recipe}))
-  if(target.treasureDemon || target.specialFusion || !available(target,enabled)) return result
+  if(!includeTreasure || target.treasureDemon || target.specialFusion || !available(target,enabled)) return result
   const treasures=personas.filter(p=>p.treasureDemon && available(p,enabled))
   const normals=personas.filter(p=>!p.treasureDemon && p.arcanaId===target.arcanaId && p.id!==target.id && available(p,enabled))
   for(const normal of normals) {
@@ -107,9 +119,9 @@ function plannedRecipes(target: Persona, enabled: Set<string>, plan: PlanOptions
   }
   return result
 }
-export function recommend(target: Persona, build: GoalBuild, enabled: Set<string>): Recommendation[] {
+export function recommend(target: Persona, build: GoalBuild, enabled: Set<string>, includeTreasure=true): Recommendation[] {
   const plan=build.plan || defaultPlan()
-  return plannedRecipes(target,enabled,plan).map(({recipe,treasureLevel})=>{
+  return plannedRecipes(target,enabled,plan,includeTreasure).map(({recipe,treasureLevel})=>{
     let best=scoreRecipe(target,build,recipe,treasureLevel)
     if(treasureLevel && plan.materialLevels[treasureLevel.personaId]===undefined) {
       const normal=recipe.ingredients.find(p=>p.id===treasureLevel.personaId)!
