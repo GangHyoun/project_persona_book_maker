@@ -2,15 +2,18 @@ import rules from './data/p5r/fusion-rules.json'
 import traitData from './data/p5r/traits.json'
 import { skillInfo, recipesFor, cost, personas, available, fuse, nameOf, externalSkillSources } from './engine'
 import type { Persona, Recipe } from './engine'
+import { normalizeInventory } from './inventory'
+import type { InventoryEntry } from './inventory'
+import { skillCardIds } from './skill_cards'
 
-export type PlanOptions = { playerLevel: number | null; specialTreatment: boolean; lockedIds: string[]; materialLevels: Record<string,number>; cardSkills: Record<string,string[]> }
-export const cardTeachSkills = new Set(['null_nuke'])
+export type PlanOptions = { playerLevel: number | null; specialTreatment: boolean; lockedIds: string[]; materialLevels: Record<string,number>; cardSkills: Record<string,string[]>; inventoryMaterials: Record<string,InventoryEntry> }
+export const cardTeachSkills = skillCardIds
 export type GoalBuild = { skills: string[]; trait: string; plan?: PlanOptions }
 export type SkillMatch = { id: string; status: 'native' | 'inherit' | 'missing' | 'capacity'; sources: Persona[]; learnLevel?: number | null; reason?: string }
 export type TreasureLevel = { personaId: string; min: number; max: number; chosen: number }
-export type Recommendation = { recipe: Recipe; skills: SkillMatch[]; trait: 'native' | 'inherit' | 'missing' | 'none'; traitSources: Persona[]; matched: number; slots: number; parentSkillCount: number; blocked: string[]; treasureLevel?: TreasureLevel }
+export type Recommendation = { recipe: Recipe; skills: SkillMatch[]; trait: 'native' | 'inherit' | 'missing' | 'none'; traitSources: Persona[]; matched: number; slots: number; parentSkillCount: number; blocked: string[]; treasureLevel?: TreasureLevel; materialPlan?: PlanOptions; ownedCount?: number; registeredCount?: number }
 
-export const defaultPlan = (): PlanOptions => ({playerLevel:null,specialTreatment:false,lockedIds:[],materialLevels:{},cardSkills:{}})
+export const defaultPlan = (): PlanOptions => ({playerLevel:null,specialTreatment:false,lockedIds:[],materialLevels:{},cardSkills:{},inventoryMaterials:{}})
 export function normalizePlan(value: unknown): PlanOptions {
   const p=defaultPlan()
   if(!value || typeof value!=='object') return p
@@ -29,6 +32,12 @@ export function normalizePlan(value: unknown): PlanOptions {
     for(const [id,skills] of Object.entries(v.cardSkills)) {
       if(personas.some(p=>p.id===id) && Array.isArray(skills))
         p.cardSkills[id]=[...new Set(skills.filter(s=>cardTeachSkills.has(s)))].slice(0,8)
+    }
+  }
+  if(v.inventoryMaterials && typeof v.inventoryMaterials==='object') {
+    for(const [id,raw] of Object.entries(v.inventoryMaterials)) {
+      const entry=normalizeInventory([raw])[0]
+      if(entry?.personaId===id) p.inventoryMaterials[id]=entry
     }
   }
   return p
@@ -59,6 +68,9 @@ export function scoreRecipe(target: Persona, build: GoalBuild, recipe: Recipe, t
   const plan=build.plan || defaultPlan()
   const levels=new Map(recipe.ingredients.map(p=>[p.id,treasureLevel?.personaId===p.id?treasureLevel.chosen:levelOf(p,plan)]))
   const held=(p: Persona)=>{
+    const entry=plan.inventoryMaterials?.[p.id]
+    if(entry) return [...new Set([...(plan.cardSkills?.[p.id]||[]),...entry.skills])].slice(0,8)
+      .map(skillId=>({skillId,initial:true,learnLevel:null}))
     const native=skillsAtLevel(p,levels.get(p.id) ?? p.baseLevel)
     const cards=(plan.cardSkills?.[p.id]||[]).filter(id=>!native.some(s=>s.skillId===id))
       .map(skillId=>({skillId,initial:true,learnLevel:null}))
@@ -74,14 +86,15 @@ export function scoreRecipe(target: Persona, build: GoalBuild, recipe: Recipe, t
     if(!sources.length) {
       const info=skillInfo.get(id)
       const later=recipe.ingredients.some(p=>p.skills.some(s=>s.skillId===id))
-      const reason=externalSkillSources.get(id)==='Network Fusion'?'네트워크 합체로 별도 획득':info?.uniqueToName?'고유 스킬':!canInheritSkill(target,id)?'계승 타입 제한':later?'재료 레벨 부족':cardTeachSkills.has(id)?'스킬 카드를 재료에 부여한 뒤 계승 가능':'재료에 없음'
+      const reason=externalSkillSources.get(id)==='Network Fusion'?'네트워크 합체로 별도 획득':info?.uniqueToName?'고유 스킬':!canInheritSkill(target,id)?'계승 타입 제한':later?'재료 레벨 부족':cardTeachSkills.has(id)?'스킬 카드로 부여 가능':'재료에 없음'
       return {id,status:'missing',sources,reason}
     }
     used++
     return {id,status:used<=slots?'inherit':'capacity',sources}
   })
   const traitSources=build.trait && !uniqueTraitIds.has(build.trait)
-    ? recipe.ingredients.filter(p=>p.traitId===build.trait || p.inheritanceTraitIds?.includes(build.trait)) : []
+    ? recipe.ingredients.filter(p=>plan.inventoryMaterials?.[p.id]?plan.inventoryMaterials[p.id].trait===build.trait:
+      p.traitId===build.trait || p.inheritanceTraitIds?.includes(build.trait)) : []
   const trait: Recommendation['trait']=!build.trait?'none':target.traitId===build.trait?'native':traitSources.length?'inherit':'missing'
   const blocked:string[]=[]
   if(plan.lockedIds.includes(target.id)) blocked.push('결과 미해금')
@@ -119,8 +132,13 @@ function plannedRecipes(target: Persona, enabled: Set<string>, plan: PlanOptions
   }
   return result
 }
-export function recommend(target: Persona, build: GoalBuild, enabled: Set<string>, includeTreasure=true): Recommendation[] {
+export function recommend(target: Persona, build: GoalBuild, enabled: Set<string>, includeTreasure=true, inventory: InventoryEntry[]=[]): Recommendation[] {
   const plan=build.plan || defaultPlan()
+  const copiesByPersona=new Map<string,InventoryEntry[]>()
+  for(const entry of inventory) {
+    const copies=copiesByPersona.get(entry.personaId)||[]
+    copies.push(entry); copiesByPersona.set(entry.personaId,copies)
+  }
   return plannedRecipes(target,enabled,plan,includeTreasure).map(({recipe,treasureLevel})=>{
     let best=scoreRecipe(target,build,recipe,treasureLevel)
     if(treasureLevel && plan.materialLevels[treasureLevel.personaId]===undefined) {
@@ -131,8 +149,41 @@ export function recommend(target: Persona, build: GoalBuild, enabled: Set<string
         if(candidate.matched>best.matched) best=candidate
       }
     }
-    return best
+    if(!inventory.length) return best
+    // Evaluate each saved copy independently, keeping the best combination for this recipe.
+    const choices=recipe.ingredients.map(p=>{
+      const copies=[...(copiesByPersona.get(p.id)||[])].sort((a,b)=>{
+        const relevance=(e:InventoryEntry)=>e.skills.filter(s=>build.skills.includes(s)).length+Number(!!build.trait && e.trait===build.trait)
+        return relevance(b)-relevance(a) || Number(b.status==='owned')-Number(a.status==='owned')
+      })
+      return copies.length?copies:[undefined]
+    })
+    let bestValue=choices.some(c=>c[0]!==undefined)?-Infinity:best.matched*1000-Number(!!best.blocked.length)*10000
+    let bestOwned=0, bestRegistered=0
+    const visit=(index:number, selected:InventoryEntry[])=>{
+      if(index<choices.length) {
+        for(const choice of choices[index]) {
+          if(choice && treasureLevel?.personaId===choice.personaId && (choice.level<treasureLevel.min || choice.level>treasureLevel.max)) continue
+          visit(index+1,choice?[...selected,choice]:selected)
+        }
+        return
+      }
+      if(!selected.length) return
+      const variant=normalizePlan(plan)
+      for(const entry of selected) {
+        variant.inventoryMaterials[entry.personaId]=entry
+        variant.materialLevels[entry.personaId]=entry.level
+      }
+      const variantTreasure=treasureLevel?{...treasureLevel,chosen:selected.find(e=>e.personaId===treasureLevel.personaId)?.level??treasureLevel.chosen}:undefined
+      const scored=scoreRecipe(target,{...build,plan:variant},recipe,variantTreasure)
+      const owned=selected.filter(e=>e.status==='owned').length, registered=selected.length-owned
+      const value=scored.matched*1000-Number(!!scored.blocked.length)*10000+owned*10+registered
+      if(value>bestValue) { bestValue=value; bestOwned=owned; bestRegistered=registered; best={...scored,materialPlan:variant,ownedCount:owned,registeredCount:registered} }
+    }
+    visit(0,[])
+    return {...best,ownedCount:bestOwned,registeredCount:bestRegistered}
   }).sort((a,b)=>
     Number(!!a.blocked.length)-Number(!!b.blocked.length) || b.matched-a.matched ||
+    (b.ownedCount||0)-(a.ownedCount||0) || (b.registeredCount||0)-(a.registeredCount||0) ||
     cost(a.recipe)-cost(b.recipe) || a.recipe.ingredients.map(p=>p.id).join().localeCompare(b.recipe.ingredients.map(p=>p.id).join()))
 }

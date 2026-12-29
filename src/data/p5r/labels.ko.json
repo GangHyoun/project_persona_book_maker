@@ -1,5 +1,13 @@
 {
   "skills": {
+    "absorb_elec": "전격 흡수",
+    "null_psy": "염동 무효",
+    "resist_curse": "주원 내성",
+    "resist_elec": "전격 내성",
+    "resist_fire": "화염 내성",
+    "resist_ice": "빙결 내성",
+    "resist_nuke": "핵열 내성",
+    "resist_phys": "물리 내성",
     "mamudoon": "마하무드온",
     "mudo_boost": "무드 성공률 UP",
     "maeigaon": "마하에이가온",

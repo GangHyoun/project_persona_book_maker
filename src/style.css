@@ -154,6 +154,22 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .stat-grid b, .affinity-grid b { color: var(--cream); margin-left: 3px }
 .aff-wk b { color: #ff7772 }.aff-rp b,.aff-ab b { color: #86d3c2 }
 .skill-list small { color: #a69aa4; margin-left: 3px }
+.skill-card-tag {
+  display: inline-block;
+  padding: 1px 5px;
+  margin-left: 4px;
+  border: 1px solid #806b43;
+  border-radius: 3px;
+  color: #ead197;
+  background: #393022;
+  font-size: 10px;
+  cursor: pointer;
+}
+.skill-card-tag:hover, .skill-card-tag:focus-visible { background: #534127; color: #fff0bd; }
+.skill-card-dialog h2 { margin: 8px 0 0; }
+.skill-card-dialog section { border-top: 1px solid #3c3943; margin-top: 12px; }
+.skill-card-dialog ul { margin: 6px 0 12px; padding-left: 20px; color: #d4cbd0; font-size: 14px; }
+.skill-card-dialog li { margin: 5px 0; }
 .dialog-content .primary { margin-top: 20px }
 .footer { max-width: 1280px; margin: auto; padding: 17px 30px 22px; border-top: 1px solid #2a2931; display: flex; justify-content: space-between; gap: 12px; color: #88838d; font-size: 11px }
 .footer span:first-child { font-weight: 800; letter-spacing: 1.4px }
@@ -310,3 +326,15 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .material-checklist strong { width: 100%; }
 .material-checklist label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
 .material-checklist input { accent-color: var(--red); }
+.inventory-field { display: flex; align-items: center; gap: 10px; margin: 12px 0; font-size: 14px; }
+.inventory-field select, .inventory-field input { flex: 1; min-width: 0; padding: 8px; color: var(--cream); background: #15151c; border: 1px solid var(--line); border-radius: 5px; }
+.inventory-import.more { width: auto; margin: 0; cursor: pointer; }
+.saved-actions > .primary { width: auto; margin: 0; }
+@media (min-width: 651px) and (max-width: 1050px) {
+  .top-inner { gap: 16px; }
+  .nav-item { padding: 0 8px; }
+}
+@media (max-width: 650px) {
+  nav { overflow-x: auto; }
+  .nav-item { font-size: 12px; padding: 0 5px; gap: 4px; }
+}

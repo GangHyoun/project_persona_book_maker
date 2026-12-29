@@ -1,13 +1,15 @@
 import { skillInfo, traits, skillName, traitName, nameOf, byId, externalSkillSources } from './engine'
 import type { Persona } from './engine'
 import { recommend, uniqueTraitIds, normalizePlan, cardTeachSkills } from './goal_recommend'
+import { skillCardLabel } from './skill_cards'
 import type { GoalBuild, Recommendation } from './goal_recommend'
 import { recommendMulti } from './multistep'
 import type { FusionStep, MultiRecommendation } from './multistep'
+import type { InventoryEntry } from './inventory'
 
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const norm=(s:string)=>s.toLowerCase().replace(/[\s\-·'’]/g,'')
-export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, enabled: Set<string>, save: (build: GoalBuild)=>void, showDetail: (id: string)=>void, saveRecipe: (rec: Recommendation, build: GoalBuild, step?: FusionStep)=>boolean) {
+export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, enabled: Set<string>, save: (build: GoalBuild)=>void, showDetail: (id: string)=>void, saveRecipe: (rec: Recommendation, build: GoalBuild, step?: FusionStep)=>boolean, inventory: InventoryEntry[]=[]) {
   const draft: GoalBuild={skills:[...(initial?.skills || [])],trait:initial?.trait ?? target.traitId ?? ''}
   const plan=normalizePlan(initial?.plan)
   draft.plan=plan
@@ -16,6 +18,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   document.body.append(dialog)
   let tab: 'edit'|'recommend'|'multi'='edit', visible=10, query='', traitQuery=''
   let activeTrait=-1
+  let useInventory=true
   let currentRecommendations:Recommendation[]=[]
   let multiResults:MultiRecommendation[]=[], multiKey=''
   function skillOptions() {
@@ -24,7 +27,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
       (!s.uniqueToName || target.skills.some(t=>t.skillId===s.id)) &&
       (!q || [skillName(s.id),s.nameEn].some(n=>norm(n).includes(q))))
       .sort((a,b)=>skillName(a.id).localeCompare(skillName(b.id),'ko'))
-      .slice(0,100).map(s=>'<option value="'+esc(s.id)+'">'+esc(skillName(s.id))+' · '+esc(s.nameEn)+(externalSkillSources.has(s.id)?' · 네트워크 합체':'')+'</option>').join('')
+      .slice(0,100).map(s=>'<option value="'+esc(s.id)+'">'+esc(skillName(s.id))+' · '+esc(s.nameEn)+skillCardLabel(s.id)+(externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':'')+'</option>').join('')
   }
   function traitMatches() {
     const q=norm(traitQuery)
@@ -71,6 +74,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   }
   function planSettings() {
     return '<details class="goal-plan-settings" id="goal-plan-settings"><summary>추천 조건 설정</summary>'+
+      '<label><input type="checkbox" id="plan-inventory" '+(useInventory?'checked':'')+'> 보유·전서 등록 정보 반영 ('+inventory.length+'개)</label>'+
       '<label>주인공 레벨 <input type="number" min="1" max="99" id="plan-player-level" placeholder="미지정" value="'+(plan.playerLevel??'')+'"></label>'+
       '<label><input type="checkbox" id="plan-special" '+(plan.specialTreatment?'checked':'')+'> 특별 조치 사용</label>'+
       '<label><input type="checkbox" id="plan-target-lock" '+(plan.lockedIds.includes(target.id)?'checked':'')+'> 목표 페르소나 미해금</label>'+
@@ -106,8 +110,8 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
         '<p class="hint">직접 습득할 수 있는 스킬은 추천에서 따로 표시합니다.</p>'+
         '<button class="primary" data-save>목표 설정 저장</button><p class="goal-save-status" role="status" aria-live="polite"></p>'
     } else if(tab==='multi') {
-      const key=JSON.stringify([draft.skills,draft.trait,plan])
-      if(key!==multiKey) { multiResults=recommendMulti(target,draft,enabled); multiKey=key }
+      const key=JSON.stringify([draft.skills,draft.trait,plan,useInventory])
+      if(key!==multiKey) { multiResults=recommendMulti(target,draft,enabled,useInventory?inventory:[]); multiKey=key }
       dialog.innerHTML=head+affinitySummary()+tabs+planSettings()+
         '<p class="hint">중간 페르소나 하나를 제작한 뒤 목표를 합체하는 경로입니다. 1단계보다 목표 충족 수가 늘어나는 후보를 우선 탐색합니다. 보마 경로와 합체 경보는 제외합니다.</p>'+
         (multiResults.length?'<div class="goal-recommend-list">'+multiResults.slice(0,visible).map((r,index)=>
@@ -115,10 +119,18 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
           (r.final.blocked.length?'<p class="goal-blocked">'+esc(r.final.blocked.join(' · '))+'</p>':'')+
           '<h3>1단계 · '+esc(nameOf(byId.get(r.step.targetId)!))+' 제작</h3><div class="goal-recipe-materials">'+
           r.step.ingredientIds.map(id=>'<button data-persona="'+esc(id)+'">'+esc(nameOf(byId.get(id)!))+'</button>').join(' + ')+'</div>'+
+          (r.step.build.plan?'<p class="hint">1단계 재료 · '+r.step.ingredientIds.map(id=>{
+            const entry=r.step.build.plan?.inventoryMaterials[id]
+            return esc(nameOf(byId.get(id)!))+' · '+(entry?(entry.status==='owned'?'보유':'전서 소환')+' Lv. '+entry.level:'기본 전서 기준')
+          }).join(' / ')+'</p>':'')+
           '<p class="hint">중간 페르소나 Lv. '+r.step.level+'까지 육성 · 전달할 스킬 '+esc(r.step.build.skills.map(skillName).join(', ')||'없음')+
           (r.step.build.trait?' · 특성 '+esc(traitName(r.step.build.trait)):'')+'</p>'+
           '<h3>2단계 · 목표 합체</h3><div class="goal-recipe-materials">'+r.final.recipe.ingredients.map(p=>
             '<button data-persona="'+esc(p.id)+'">'+esc(nameOf(p))+(p.id===r.step.targetId?' · 1단계 결과':'')+'</button>').join(' + ')+'</div>'+
+          (r.final.materialPlan?'<p class="hint">2단계 재료 · '+r.final.recipe.ingredients.filter(p=>p.id!==r.step.targetId).map(p=>{
+            const entry=r.final.materialPlan?.inventoryMaterials[p.id]
+            return esc(nameOf(p))+' · '+(entry?(entry.status==='owned'?'보유':'전서 소환')+' Lv. '+entry.level:'기본 전서 기준')
+          }).join(' / ')+'</p>':'')+
           '<div class="goal-match-list">'+r.final.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+
             esc(s.status==='native'?'직접 습득':s.status==='inherit'?'계승 · '+s.sources.map(nameOf).join(', '):s.status==='capacity'?'슬롯 부족':s.reason||'충족 불가')+'</span>').join('')+
           (draft.trait?'<span>'+esc(traitName(draft.trait))+' · '+(r.final.trait==='missing'?'충족 불가':'충족')+'</span>':'')+'</div>'+
@@ -127,7 +139,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
           '<div class="empty">현재 조건에서 목표 충족 수를 높이는 2회 합체 경로를 찾지 못했습니다.</div>')+
         '<p class="hint">추천은 유망한 중간 페르소나와 경로 일부를 탐색합니다. 모든 가능한 경로를 보장하지 않습니다.</p>'
     } else {
-      const ranked=draft.skills.length || draft.trait ? recommend(target,draft,enabled) : []
+      const ranked=draft.skills.length || draft.trait ? recommend(target,draft,enabled,true,useInventory?inventory:[]) : []
       currentRecommendations=ranked
       dialog.innerHTML=head+affinitySummary()+tabs+planSettings()+'<p class="hint">합체 경보가 없는 1단계 합체 기준입니다. 계승 슬롯 안에서 충족하는 항목 수를 우선합니다.</p>'+
         (!draft.skills.length && !draft.trait?'<div class="empty">목표 스킬이나 특성을 먼저 설정해 주세요.</div>':
@@ -136,21 +148,28 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
           const traitLabel=r.trait==='native'?'기본 특성':r.trait==='inherit'?'계승 후보 · '+r.traitSources.map(p=>nameOf(p)).join(', '):'충족 불가'
           return '<article class="recipe"><div class="recipe-top"><strong>'+r.matched+' / '+(draft.skills.length+(draft.trait?1:0))+' 충족</strong><small>계승 '+r.slots+'칸 · 재료 스킬 '+r.parentSkillCount+'개</small></div>'+
           (r.blocked.length?'<p class="goal-blocked">'+esc(r.blocked.join(' · '))+'</p>':'')+
+          (useInventory && inventory.length?'<p class="hint">'+r.recipe.ingredients.map(p=>{
+            const entry=r.materialPlan?.inventoryMaterials[p.id]
+            return esc(nameOf(p))+' · '+(entry?(entry.status==='owned'?'보유':'전서 소환')+' Lv. '+entry.level:'기록 없음 · 기본 전서 가정')
+          }).join(' / ')+'</p>':'')+
           (r.treasureLevel?'<p class="hint">보마 합체 · 일반 재료 Lv. '+r.treasureLevel.min+'–'+r.treasureLevel.max+' 필요 · 계산 Lv. '+r.treasureLevel.chosen+'</p>':'')+
           '<div class="goal-recipe-materials">'+r.recipe.ingredients.map(p=>'<button data-persona="'+esc(p.id)+'">'+esc(nameOf(p))+' · Lv. '+p.baseLevel+'</button>').join(' + ')+'</div>'+
           '<div class="goal-match-list">'+r.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+esc(label(s))+'</span>').join('')+
           (draft.trait?'<span class="match-'+r.trait+'">'+esc(traitName(draft.trait))+' · '+esc(traitLabel)+'</span>':'')+'</div>'+
           '<details class="goal-material-settings" data-recipe-key="'+esc(r.recipe.ingredients.map(p=>p.id).join('|'))+'"><summary>재료 레벨·해금 조정</summary>'+
           r.recipe.ingredients.map(p=>{
-            const level=r.treasureLevel?.personaId===p.id?r.treasureLevel.chosen:(plan.materialLevels[p.id]??p.baseLevel)
-            return '<label>'+esc(nameOf(p))+' Lv. <input type="number" min="'+p.baseLevel+'" max="99" data-material-level="'+esc(p.id)+'" value="'+level+'"></label>'
+            const entry=r.materialPlan?.inventoryMaterials[p.id]
+            const level=entry?entry.level:r.treasureLevel?.personaId===p.id?r.treasureLevel.chosen:(plan.materialLevels[p.id]??p.baseLevel)
+            return '<label>'+esc(nameOf(p))+' Lv. <input type="number" min="'+p.baseLevel+'" max="99" data-material-level="'+esc(p.id)+'" value="'+level+'" '+(entry?'disabled':'')+'></label>'
           }).join('')+
+          Object.values(r.materialPlan?.inventoryMaterials||{}).map(entry=>'<p class="hint">'+esc(nameOf(byId.get(entry.personaId)!))+' · '+
+            esc(entry.trait?traitName(entry.trait):'특성 없음')+' · '+esc(entry.skills.map(skillName).join(', '))+'</p>').join('')+
           r.recipe.ingredients.map(p=>draft.skills.filter(id=>cardTeachSkills.has(id) && !p.skills.some(s=>s.skillId===id)).map(id=>
             '<label><input type="checkbox" data-card-persona="'+esc(p.id)+'" data-card-skill="'+esc(id)+'" '+
             (plan.cardSkills[p.id]?.includes(id)?'checked':'')+'> '+esc(nameOf(p))+'에 '+esc(skillName(id))+' 카드로 부여</label>').join('')).join('')+
           r.recipe.ingredients.map(p=>'<button data-lock="'+esc(p.id)+'">'+esc(nameOf(p))+(plan.lockedIds.includes(p.id)?' 해금 표시':' 미해금 표시')+'</button>').join('')+'</details><div class="saved-actions"><button class="more" data-save-recipe="'+index+'">레시피 저장</button><span class="recipe-save-status" role="status"></span></div></article>'
         }).join('')+'</div>'+(ranked.length>visible?'<button class="more" data-more>10개 더 보기</button>':''):'<div class="empty">현재 DLC 설정에서 합체 레시피가 없습니다.</div>')+
-        '<p class="hint">재료 레벨을 조정하면 습득 스킬과 슬롯이 갱신됩니다. 핵열 무효 카드는 재료에 직접 부여하도록 선택할 수 있습니다. 합체 경보는 제외합니다.</p>'+
+        '<p class="hint">재료 레벨을 조정하면 습득 스킬과 슬롯이 갱신됩니다. 일부 스킬은 재료 레벨·해금 조정에서 카드 부여를 선택할 수 있습니다. 합체 경보는 제외합니다.</p>'+
         '<button class="primary" data-save>목표 설정 저장</button><p class="goal-save-status" role="status" aria-live="polite"></p>'
     }
   }
@@ -200,6 +219,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   }
   dialog.addEventListener('change',e=>{
     const el=e.target as HTMLSelectElement
+    if(el.id==='plan-inventory') { useInventory=(el as unknown as HTMLInputElement).checked; refreshPlan(); return }
     if(el.dataset.cardPersona && el.dataset.cardSkill && cardTeachSkills.has(el.dataset.cardSkill)) {
       const id=el.dataset.cardPersona, skill=el.dataset.cardSkill
       const selected=new Set(plan.cardSkills[id]||[])
