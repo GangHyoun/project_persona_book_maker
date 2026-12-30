@@ -7,6 +7,7 @@ import { openGoalEditor } from './goal_editor'
 import type { GoalBuild } from './goal_recommend'
 import { normalizePlan } from './goal_recommend'
 import { normalizeSavedRecipes, makeSavedRecipe, isDuplicateRecipe, savedRecipesPage, goalProgressHtml, primaryRecipe, inventoryFromRecipe } from './saved_recipes'
+import { checklistDone, updateChecklist } from './fusion_checklist'
 import { normalizeInventory } from './inventory'
 import type { InventoryEntry } from './inventory'
 import { inventoryPage, inventoryCards, openInventoryEditor, exportInventory, importInventory } from './inventory_ui'
@@ -589,6 +590,17 @@ document.addEventListener('change',e=>{
       entries.forEach(x=>merged.set(x.id,x)); inventory=[...merged.values()]
       persistInventory(); render(); toast('백업을 가져왔습니다.')
     })
+    return
+  }
+  if(input.dataset.checkRecipe && input.dataset.checkKey) {
+    const recipe=savedRecipes.find(r=>r.id===input.dataset.checkRecipe)
+    if(recipe) {
+      updateChecklist(recipe,input.dataset.checkKey,(input as HTMLInputElement).checked)
+      persistRecipes()
+      const count=input.closest('.fusion-checklist')?.querySelector<HTMLElement>('[data-check-count]')
+      const total=input.closest('.fusion-checklist')?.querySelectorAll('input[type="checkbox"]').length
+      if(count) count.textContent=checklistDone(recipe).size+' / '+total
+    }
     return
   }
   if(input.dataset.readyRecipe && input.dataset.readyMaterial) {

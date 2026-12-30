@@ -341,6 +341,15 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .material-checklist strong { width: 100%; }
 .material-checklist label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
 .material-checklist input { accent-color: var(--red); }
+.ability-sources { border-top: 1px solid var(--line); margin-top: 16px; }
+.ability-sources .source-row { display: grid; grid-template-columns: 100px 1fr; gap: 8px; margin: 10px 0; font-size: 13px; line-height: 1.6; }
+.ability-sources .source-row strong { color: var(--cream); }
+.ability-sources .source-row div { color: #d4cbd0; }
+.fusion-checklist { border-top: 1px solid var(--line); margin: 12px 0; padding-top: 10px; }
+.fusion-checklist summary { cursor: pointer; font-size: 14px; }
+.fusion-checklist summary span { color: var(--muted); margin-left: 6px; }
+.fusion-checklist h4 { margin: 12px 0 4px; color: var(--cream); }
+.fusion-checklist .material-checklist { flex-direction: column; align-items: flex-start; gap: 7px; }
 .inventory-field { display: flex; align-items: center; gap: 10px; margin: 12px 0; font-size: 14px; }
 .inventory-field select, .inventory-field input { flex: 1; min-width: 0; padding: 8px; color: var(--cream); background: #15151c; border: 1px solid var(--line); border-radius: 5px; }
 .inventory-import.more { width: auto; margin: 0; cursor: pointer; }
