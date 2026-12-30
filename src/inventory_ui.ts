@@ -3,6 +3,7 @@ import { newInventoryId, inventoryFormat, readInventoryBackup } from './inventor
 import type { InventoryEntry } from './inventory'
 import { skillsAtLevel, uniqueTraitIds } from './goal_recommend'
 import { skillCardLabel } from './skill_cards'
+import { abilityButton } from './ability_info'
 
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const norm=(s:string)=>s.toLowerCase().replace(/[\s'’·-]/g,'')
@@ -98,6 +99,8 @@ export function openInventoryEditor(initial: InventoryEntry | undefined, persona
       draft.trait=id
       const label=dialog.querySelector<HTMLElement>('#inv-current-trait')
       if(label) label.textContent='선택한 특성 · '+traitName(id)
+      const info=dialog.querySelector<HTMLElement>('#inv-trait-info')
+      if(info) info.innerHTML=abilityButton('trait',id,'설명')
     }
     hideOptions(kind)
   }
@@ -112,7 +115,8 @@ export function openInventoryEditor(initial: InventoryEntry | undefined, persona
       '<h3>실제 특성</h3><div class="goal-trait-picker"><input id="inv-trait-query" role="combobox" autocomplete="off" aria-expanded="false" aria-controls="inv-trait-options" placeholder="특성 이름 검색" value="'+esc(draft.trait?traitName(draft.trait):'')+'">'+
       '<div class="options" id="inv-trait-options" role="listbox" hidden></div></div>'+
       '<p class="hint" id="inv-current-trait">선택한 특성 · '+esc(draft.trait?traitName(draft.trait):'없음')+'</p><button class="text-link" data-inv-clear-trait>특성 선택 해제</button>'+
-      '<h3>실제 스킬 · '+draft.skills.length+' / 8</h3><div class="goal-chips">'+draft.skills.map(id=>'<button data-inv-remove="'+esc(id)+'">'+esc(skillName(id))+' ×</button>').join('')+'</div>'+
+      '<span id="inv-trait-info">'+abilityButton('trait',draft.trait,'설명')+'</span>'+
+      '<h3>실제 스킬 · '+draft.skills.length+' / 8</h3><div class="goal-chips">'+draft.skills.map(id=>'<span class="ability-chip">'+abilityButton('skill',id)+'<button data-inv-remove="'+esc(id)+'" aria-label="'+esc(skillName(id))+' 제거">×</button></span>').join('')+'</div>'+
       '<div class="goal-add"><input id="inv-query" placeholder="스킬 이름 검색" value="'+esc(query)+'"><select id="inv-skill">'+skillOptions()+'</select><button class="more" data-inv-add '+(draft.skills.length>=8?'disabled':'')+'>추가</button></div>'+
       '<button class="more" data-inv-reset>현재 레벨의 기본 스킬·특성 불러오기</button><button class="primary" data-inv-save>기록 저장</button>'
   }

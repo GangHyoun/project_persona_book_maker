@@ -1,5 +1,6 @@
 import './style.css'
 import { skillCardBadge, showSkillCard } from './skill_cards'
+import { abilityButton, showAbilityInfo } from './ability_info'
 import { personas, byId, nameOf, arcanaName, arcanaNames, groups, available, fuse, recipesFor, skills, traits, skillName, traitName, skillInfo, externalSkillSources } from './engine'
 import type { Persona, Recipe } from './engine'
 import { openGoalEditor } from './goal_editor'
@@ -291,7 +292,7 @@ function libraryContent() {
   const unlinked = (filterField==='skill' || filterField==='name') && q && page==='compendium' ? Array.from(skillInfo.values()).filter(s=>
     !linkedSkills.has(s.id) && [s.nameEn,skillName(s.id)].some(n=>filterField==='name'?normalizeSearch(n)===q:normalizeSearch(n).includes(q))) : []
   const unlinkedHtml = unlinked.length ? `<div class="library-count">전서에 연결되지 않은 스킬</div>
-    <div class="skill-list">${unlinked.map(s=>`<span>${esc(skillName(s.id))} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small>${skillCardBadge(s.id)}</span>`).join('')}</div>` : ''
+    <div class="skill-list">${unlinked.map(s=>`<span>${abilityButton('skill',s.id)} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small>${skillCardBadge(s.id)}</span>`).join('')}</div>` : ''
   el.innerHTML=`<div class="library-count">페르소나 <b>${list.length}</b></div><div class="library-grid">${list.map(p=>`<article class="library-card">
     <button class="library-main" data-detail="${p.id}">${token(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)}</small><em>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}${p.dlcGroupId?' · DLC':''}</em></span></button>
     <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`${goalProgressHtml(p,goalBuilds[p.id],savedRecipes,enabled)}<button class="goal-config" data-config-goal="${p.id}">목표 스킬·특성 설정 및 추천</button>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
@@ -392,8 +393,8 @@ function detail(id: string) {
   <span class="kicker">PERSONA DETAILS</span><div class="detail-title">${token(p,true)}<div><h2>${esc(nameOf(p))}</h2><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></div></div>
   <h3>기본 능력치</h3><div class="stat-grid">${Object.entries(p.stats).map(([k,v])=>`<span>${statNames[k]||k} <b>${v}</b></span>`).join('')}</div>
   <h3>속성 내성</h3><div class="affinity-grid">${Object.entries(p.affinities).map(([k,v])=>`<span class="aff-${esc(v)}">${affinityNames[k]||k} <b>${affinityValues[v]||esc(v)}</b></span>`).join('')}</div>
-  <h3>기본 특성</h3><p>${esc(traitName(p.traitId||'')||'정보 없음')}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>esc(traitName(id))).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
-  <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${esc(skillName(s.skillId))} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
+  <h3>기본 특성</h3><p>${p.traitId?abilityButton('trait',p.traitId):'정보 없음'}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>abilityButton('trait',id)).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
+  <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${abilityButton('skill',s.skillId)} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
   <button class="primary" data-goal="${p.id}">${icon(goals.has(p.id)?'check':'bookmark',18)} ${goals.has(p.id)?'목표 목록에서 제거':'목표 목록에 저장'}</button>
   <button class="more" data-register-inventory="${p.id}">보유 페르소나로 등록</button>
   <button class="more" data-config-goal="${p.id}">목표 스킬·특성 설정</button>
@@ -406,6 +407,9 @@ function navigate(p: Page) { page=p; filterText=''; filterArcana=''; filterField
 document.addEventListener('click',e=>{
   const el=(e.target as HTMLElement).closest<HTMLElement>('button, summary, .picker')
   if(!el) { closePicker(); return }
+  if(el.dataset.abilityId && (el.dataset.abilityKind==='skill'||el.dataset.abilityKind==='trait')) {
+    showAbilityInfo(el.dataset.abilityKind,el.dataset.abilityId); return
+  }
   if(el.dataset.skillCard) { showSkillCard(el.dataset.skillCard); return }
   if(el.dataset.pick) { choose(el.dataset.pick); return }
   if(el.dataset.page) { navigate(el.dataset.page as Page); return }
