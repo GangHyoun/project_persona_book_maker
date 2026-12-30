@@ -1,0 +1,578 @@
+[
+  {
+    "traitId": "ailment_hunter",
+    "labelKo": "팬더믹의 눈동자",
+    "descriptionKo": "적의 상태 이상 수에 따라 공격력이 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 23.3125
+  },
+  {
+    "traitId": "allure_of_wisdom",
+    "labelKo": "지혜의 유혹",
+    "descriptionKo": "마법 스킬 공격 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 88.3125
+  },
+  {
+    "traitId": "atomic_bloodline",
+    "labelKo": "열병의 혈통",
+    "descriptionKo": "핵열 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "rule",
+    "sourceNameEn": "Atomic Bloodline",
+    "ruleExampleId": "frigid_bloodline"
+  },
+  {
+    "traitId": "atomic_hellscape",
+    "labelKo": "작열의 수라도",
+    "descriptionKo": "핵열 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 113.0625
+  },
+  {
+    "traitId": "ave_maria",
+    "labelKo": "아베 마리아",
+    "descriptionKo": "보조 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 133.8125
+  },
+  {
+    "traitId": "bargain_bolts",
+    "labelKo": "사냥철의 예감",
+    "descriptionKo": "전격 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 36.5625
+  },
+  {
+    "traitId": "blessed_bloodline",
+    "labelKo": "축복받은 혈통",
+    "descriptionKo": "축복 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "rule",
+    "sourceNameEn": "Blessed Bloodline",
+    "ruleExampleId": "frigid_bloodline"
+  },
+  {
+    "traitId": "bloodstained_eyes",
+    "labelKo": "피투성이 눈동자",
+    "descriptionKo": "상태 이상에 걸려 있는 적의 공격을 높은 확률로 피한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 285.4375
+  },
+  {
+    "traitId": "bolstering_force",
+    "labelKo": "계수나무의 유래",
+    "descriptionKo": "자신의 1 MORE에 의한 행동에서 공격력이 50% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 93.5625
+  },
+  {
+    "traitId": "chi_you_s_blessing",
+    "labelKo": "군신의 이능",
+    "descriptionKo": "염동 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Chi You's Blessing",
+    "ruleExampleId": "atomic_hellscape"
+  },
+  {
+    "traitId": "circle_of_sadness",
+    "labelKo": "슬픔의 굴레",
+    "descriptionKo": "HP가 0이 됐을 때 자동으로 4번까지 HP 1로 복귀한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 174.4375
+  },
+  {
+    "traitId": "cocytus",
+    "labelKo": "코퀴토스",
+    "descriptionKo": "빙결 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Cocytus",
+    "ruleExampleId": "atomic_hellscape"
+  },
+  {
+    "traitId": "cold_blooded",
+    "labelKo": "뒤따르는 냉혈",
+    "descriptionKo": "자신의 1 MORE에 의한 행동에서 빙결 속성의 동결 부여율이 증가",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 81
+  },
+  {
+    "traitId": "country_maker",
+    "labelKo": "나라를 낳은 업",
+    "descriptionKo": "죄수 명부의 등록률에 따라 공격력과 방어력이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 163.4375
+  },
+  {
+    "traitId": "crisis_control",
+    "labelKo": "타고난 위기관리",
+    "descriptionKo": "자신이 받는 약점에 대한 대미지를 경감시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 45.0625
+  },
+  {
+    "traitId": "cursed_bloodline",
+    "labelKo": "저주받은 혈통",
+    "descriptionKo": "주원 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "rule",
+    "sourceNameEn": "Cursed Bloodline",
+    "ruleExampleId": "frigid_bloodline"
+  },
+  {
+    "traitId": "deathly_illness",
+    "labelKo": "죽음에 이르는 병",
+    "descriptionKo": "즉사 스킬의 성공률이 상승한다",
+    "source": "video",
+    "timeSeconds": 14,
+    "videoFile": "2026-12-30 19-32-35.mp4"
+  },
+  {
+    "traitId": "demon_s_bite",
+    "labelKo": "귀신의 식탐",
+    "descriptionKo": "자신에 대한 HP 회복 효과가 자동으로 2배가 된다",
+    "source": "rule",
+    "sourceNameEn": "Demon's Bite",
+    "ruleExampleId": "hallowed_spirit"
+  },
+  {
+    "traitId": "draining_mouth",
+    "labelKo": "빨아들이는 입",
+    "descriptionKo": "자신에 대한 흡수 효과와 흡혈 · 흡마 효과가 2배가 된다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 69
+  },
+  {
+    "traitId": "drunken_passion",
+    "labelKo": "도취되는 정열",
+    "descriptionKo": "화염 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Drunken Passion",
+    "ruleExampleId": "atomic_hellscape"
+  },
+  {
+    "traitId": "electric_bloodline",
+    "labelKo": "천둥지기의 혈통",
+    "descriptionKo": "전격 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "rule",
+    "sourceNameEn": "Electric Bloodline",
+    "ruleExampleId": "frigid_bloodline"
+  },
+  {
+    "traitId": "foul_odor",
+    "labelKo": "전염되는 악취",
+    "descriptionKo": "배턴 터치를 받았을 때 상태 이상 부여율이 증가한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 77
+  },
+  {
+    "traitId": "foul_stench",
+    "labelKo": "힘을 잃은 오라",
+    "descriptionKo": "상태 이상을 부여하는 확률이 상승한다",
+    "source": "video",
+    "timeSeconds": 73,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "frenzied_bull",
+    "labelKo": "격노한 수소",
+    "descriptionKo": "자신의 HP가 적어지면 공격 대미지가 상승한다",
+    "source": "video",
+    "timeSeconds": 132,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "frigid_bloodline",
+    "labelKo": "빙결의 혈통",
+    "descriptionKo": "빙결 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 70.1875
+  },
+  {
+    "traitId": "ghost_nest",
+    "labelKo": "타락한 영혼의 소굴",
+    "descriptionKo": "다운된 적을 향한 상태 이상 부여율이 증가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 0.1875
+  },
+  {
+    "traitId": "gloomy_child",
+    "labelKo": "악천후를 부르는 아이",
+    "descriptionKo": "실제 날씨에 상관없이 항상 비 · 눈 · 주의보 취급을 받는다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 100
+  },
+  {
+    "traitId": "gluttonmouth",
+    "labelKo": "탐식의 입",
+    "descriptionKo": "자신에 대한 HP 회복 효과가 자동으로 50% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 95
+  },
+  {
+    "traitId": "god_maker",
+    "labelKo": "신을 낳은 업",
+    "descriptionKo": "동료의 페르소나 특성이 쉽게 활성화된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 201.9375
+  },
+  {
+    "traitId": "grace_of_mother",
+    "labelKo": "모신의 은총",
+    "descriptionKo": "회복 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 33.0625
+  },
+  {
+    "traitId": "grace_of_the_olive",
+    "labelKo": "올리브의 가호",
+    "descriptionKo": "자신의 1 MORE에 의한 행동에서 HP와 SP가 소비되지 않는다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 0.1875
+  },
+  {
+    "traitId": "hallowed_spirit",
+    "labelKo": "축복받은 귀신",
+    "descriptionKo": "자신에 대한 HP 및 SP의 회복 효과가 자동으로 2배가 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 122.0625
+  },
+  {
+    "traitId": "hazy_presence",
+    "labelKo": "무형의 존재감",
+    "descriptionKo": "동료에 의한 추격타 및 찌르기가 쉽게 발생한다",
+    "source": "video",
+    "timeSeconds": 154,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "heated_bloodline",
+    "labelKo": "배화교의 혈통",
+    "descriptionKo": "화염 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 271.8125
+  },
+  {
+    "traitId": "hollow_jester",
+    "labelKo": "허무의 어릿광대",
+    "descriptionKo": "적의 상태 이상 수에 따라 공격력이 40% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 76.5625
+  },
+  {
+    "traitId": "immunity",
+    "labelKo": "철벽의 항체",
+    "descriptionKo": "모든 상태 이상에 걸리지 않게 된다",
+    "source": "video",
+    "timeSeconds": 3,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "intense_focus",
+    "labelKo": "각개 집중의 눈",
+    "descriptionKo": "적 하나에 대한 마법 스킬의 공격력이 자동으로 20% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Intense Focus",
+    "ruleExampleId": "mighty_gaze"
+  },
+  {
+    "traitId": "internal_hypnosis",
+    "labelKo": "월등한 자기 암시력",
+    "descriptionKo": "자신에게 거는 보조 효과의 턴 수가 1 증가한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 89
+  },
+  {
+    "traitId": "inviolable_beauty",
+    "labelKo": "불가침의 미모",
+    "descriptionKo": "자신이 발동하는 카운터, 반사의 대미지가 3배가 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 104.0625
+  },
+  {
+    "traitId": "iron_heart",
+    "labelKo": "철의 심장",
+    "descriptionKo": "배턴 터치를 받았을 때 SP 소비량이 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 50.9375
+  },
+  {
+    "traitId": "just_die",
+    "labelKo": "얼른 죽어",
+    "descriptionKo": "즉사 효과 스킬을 사용할 때 SP가 소비되지 않는다",
+    "source": "video",
+    "timeSeconds": 98,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "linked_bloodline",
+    "labelKo": "계승되는 혈맥",
+    "descriptionKo": "배턴 터치를 받았을 때 대미지가 크게 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Linked Bloodline",
+    "ruleExampleId": "skillful_combo"
+  },
+  {
+    "traitId": "martyr_s_gift",
+    "labelKo": "대리인의 은혜",
+    "descriptionKo": "축복 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Martyr's Gift",
+    "ruleExampleId": "atomic_hellscape"
+  },
+  {
+    "traitId": "mighty_gaze",
+    "labelKo": "일기당천의 눈",
+    "descriptionKo": "적 전체에 대한 마법 스킬의 공격력이 자동으로 20% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 103.9375
+  },
+  {
+    "traitId": "mother_s_lament",
+    "labelKo": "풍양 신의 원한",
+    "descriptionKo": "주원 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Mother's Lament",
+    "ruleExampleId": "atomic_hellscape"
+  },
+  {
+    "traitId": "mouth_of_savoring",
+    "labelKo": "맛을 아는 입",
+    "descriptionKo": "자신에 대한 SP 회복 효과가 자동으로 50% 상승한다",
+    "source": "video",
+    "timeSeconds": 90,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "naranari",
+    "labelKo": "나라나리",
+    "descriptionKo": "자신에 대한 SP 회복 효과가 자동으로 2배가 된다",
+    "source": "video",
+    "timeSeconds": 164,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "omen",
+    "labelKo": "단죄의 선고자",
+    "descriptionKo": "즉사 스킬의 성공률이 대폭 상승한다",
+    "source": "video",
+    "timeSeconds": 141,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "pagan_allure",
+    "labelKo": "이단의 매력",
+    "descriptionKo": "마법 스킬의 공격력이 자동으로 50% 상승한다",
+    "source": "video",
+    "timeSeconds": 148,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "pinch_anchor",
+    "labelKo": "배수의 닻",
+    "descriptionKo": "배턴 터치를 받았을 때 포위됐을 때의 스킬 사용 가능",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 5
+  },
+  {
+    "traitId": "positive_thoughts",
+    "labelKo": "선한 사고",
+    "descriptionKo": "자신이 받는 보조 효과의 턴 수가 2 증가한다",
+    "source": "rule",
+    "sourceNameEn": "Positive Thoughts",
+    "ruleExampleId": "wealth_of_lotus"
+  },
+  {
+    "traitId": "potent_hypnosis",
+    "labelKo": "탁월한 암시력",
+    "descriptionKo": "자신이 아군을 향해 발동하는 보조 효과의 턴 수가 1 증가한다",
+    "source": "rule",
+    "sourceNameEn": "Potent Hypnosis",
+    "ruleExampleId": "wealth_of_lotus"
+  },
+  {
+    "traitId": "psychic_bloodline",
+    "labelKo": "염술사의 혈통",
+    "descriptionKo": "염동 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "rule",
+    "sourceNameEn": "Psychic Bloodline",
+    "ruleExampleId": "frigid_bloodline"
+  },
+  {
+    "traitId": "rare_antibody",
+    "labelKo": "뛰어난 항체",
+    "descriptionKo": "모든 상태 이상에 잘 걸리지 않게 된다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 62
+  },
+  {
+    "traitId": "relentless",
+    "labelKo": "몰아붙이는 기질",
+    "descriptionKo": "약점을 찔렀을 때 대미지가 50% 상승한다",
+    "source": "video",
+    "timeSeconds": 82,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "relief_bloodline",
+    "labelKo": "지원의 혈통",
+    "descriptionKo": "보조 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "rule",
+    "sourceNameEn": "Relief Bloodline",
+    "ruleExampleId": "frigid_bloodline"
+  },
+  {
+    "traitId": "retaliating_body",
+    "labelKo": "보복하는 육체",
+    "descriptionKo": "자신이 발동하는 카운터, 반사의 대미지가 2배가 된다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 108
+  },
+  {
+    "traitId": "savior_bloodline",
+    "labelKo": "구원자의 혈통",
+    "descriptionKo": "회복 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 51
+  },
+  {
+    "traitId": "skillful_combo",
+    "labelKo": "연쇄 속임수",
+    "descriptionKo": "배턴 터치를 받았을 때 대미지가 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 211.8125
+  },
+  {
+    "traitId": "skillful_technique",
+    "labelKo": "교묘한 속임수",
+    "descriptionKo": "테크니컬에 의한 대미지가 25% 상승한다",
+    "source": "video",
+    "timeSeconds": 7,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "static_electricity",
+    "labelKo": "추가 전도체",
+    "descriptionKo": "다운된 적을 향한 전격 속성의 감전 부여율이 증가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 305.4375
+  },
+  {
+    "traitId": "striking_weight",
+    "labelKo": "남다른 중량",
+    "descriptionKo": "물리 속성의 공격력이 자동으로 20% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 234.0625
+  },
+  {
+    "traitId": "tag_team",
+    "labelKo": "묘수의 유혹",
+    "descriptionKo": "배턴 터치를 받았을 때 소비 아이템이 줄어들지 않는다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 40.4375
+  },
+  {
+    "traitId": "thermal_conduct",
+    "labelKo": "손끝으로 전해지는 열",
+    "descriptionKo": "배턴 터치를 받았을 때 화상 부여율이 증가한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 41
+  },
+  {
+    "traitId": "ultimate_vessel",
+    "labelKo": "지극의 대기",
+    "descriptionKo": "보마에게 숨겨진 특성을 합체 시 획득할 수 있다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 123.6875
+  },
+  {
+    "traitId": "undying_fury",
+    "labelKo": "궁극 불멸의 노기충천",
+    "descriptionKo": "물리 속성의 공격력이 자동으로 30% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Undying Fury",
+    "ruleExampleId": "striking_weight"
+  },
+  {
+    "traitId": "universal_law",
+    "labelKo": "삼라만상의 이치",
+    "descriptionKo": "테크니컬에 의한 대미지가 50% 상승한다",
+    "source": "video",
+    "timeSeconds": 117,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "vahana_s_wings",
+    "labelKo": "바하나의 날갯짓",
+    "descriptionKo": "질풍 스킬 사용 시 SP 소비량이 자동으로 75% 감소한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 88.8125
+  },
+  {
+    "traitId": "vitality_of_the_tree",
+    "labelKo": "소나무의 생명력",
+    "descriptionKo": "포위되지 않았을 때에도 포위됐을 때의 스킬 사용 가능",
+    "source": "video",
+    "timeSeconds": 53,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "traitId": "wealth_of_lotus",
+    "labelKo": "연꽃이 가져온 부",
+    "descriptionKo": "자신이 아군을 향해 발동하는 보조 효과의 턴 수가 2 증가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 4.5625
+  },
+  {
+    "traitId": "will_of_the_sword",
+    "labelKo": "검 신의 염원",
+    "descriptionKo": "차지와 컨센트레이트의 효과가 3배가량이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 47.3125
+  },
+  {
+    "traitId": "wind_bloodline",
+    "labelKo": "풍려의 혈통",
+    "descriptionKo": "질풍 스킬 사용 시 SP 소비량이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 27.6875
+  }
+]
