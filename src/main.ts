@@ -87,7 +87,10 @@ const art = `<svg class="hero-art" viewBox="0 0 500 280" aria-hidden="true">
 <defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#190f19" opacity=".55"/></pattern>
 <pattern id="lines" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v9" stroke="#f6d6b4" stroke-width="2" opacity=".22"/></pattern></defs>
 <path d="M0 260 115 0h385v280H0z" fill="#1e131c"/><path d="M28 280 155 0h345v280z" fill="url(#dots)"/>
-<g transform="translate(155 -17) rotate(13 120 145)"><rect x="9" y="10" width="216" height="286" rx="12" fill="#090b10"/><rect width="216" height="286" rx="12" fill="#f5e9d5" stroke="#0c0b10" stroke-width="5"/><rect x="11" y="11" width="194" height="264" rx="5" fill="#2a1923" stroke="#a74043" stroke-width="2"/><path d="m25 70 84-39 82 39-19 118-63 63-65-63z" fill="#e84947"/><path d="m29 75 79 28 79-28-26 87-53 61-53-61z" fill="#11121a"/><path d="m35 92 65 25-14 23-33-17zm146 0-65 25 14 23 33-17z" fill="#f9ebd4"/><path d="m49 102 43 17-11 7-23-10zm118 0-43 17 11 7 23-10z" fill="#f34b49"/><path d="m108 114-15 52 15 13 15-13z" fill="#d7333b"/><path d="m70 177 38 23 38-23-38 44z" fill="#f5e9d5"/><path d="m20 27 7-10 7 10-7 10zm162 232 7-10 7 10-7 10z" fill="#f5e9d5"/></g>
+<g transform="translate(265 140) rotate(13) scale(1.08) translate(-265 -140)">
+  <rect x="204" y="23" width="138" height="252" rx="5" fill="#090b10"/>
+  <image href="${import.meta.env.BASE_URL}arcana/fool.png" x="198" y="14" width="134.4" height="252"/>
+</g>
 <path d="m100 244 37-79 22-7-37 92zM385 21l42-21h25l-57 39z" fill="#f2d8bb"/><path d="m420 0 80 0v280H390z" fill="url(#lines)"/>
 </svg>`
 function hero() {
