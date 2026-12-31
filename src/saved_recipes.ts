@@ -1,4 +1,5 @@
 import { byId, skillInfo, traits, nameOf, skillName, traitName, available, fuse, recipesFor } from './engine'
+import { abilityButton } from './ability_info'
 import { normalizePlan, scoreRecipe } from './goal_recommend'
 import type { GoalBuild, Recommendation, TreasureLevel } from './goal_recommend'
 import type { Persona } from './engine'
@@ -6,8 +7,9 @@ import { intermediatePersona } from './multistep'
 import type { FusionStep } from './multistep'
 import { newInventoryId } from './inventory'
 import type { InventoryEntry } from './inventory'
+import { checklistHtml } from './fusion_checklist'
 
-export type SavedRecipe = { id: string; targetId: string; ingredientIds: string[]; build: GoalBuild; treasureLevel?: TreasureLevel; savedAt: number; preparedIds?: string[]; primary?: boolean; step?: FusionStep }
+export type SavedRecipe = { id: string; targetId: string; ingredientIds: string[]; build: GoalBuild; treasureLevel?: TreasureLevel; savedAt: number; preparedIds?: string[]; checklistDone?: string[]; primary?: boolean; step?: FusionStep }
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 export function normalizeSavedRecipes(value: unknown): SavedRecipe[] {
   if(!Array.isArray(value)) return []
@@ -35,6 +37,7 @@ export function normalizeSavedRecipes(value: unknown): SavedRecipe[] {
     }
     if(s && !step) continue
     result.push({id:r.id,targetId:r.targetId,ingredientIds:[...new Set(r.ingredientIds)],build,treasureLevel,step,
+      checklistDone:Array.isArray(r.checklistDone)?[...new Set(r.checklistDone.filter(key=>typeof key==='string'))]:undefined,
       preparedIds:Array.isArray(r.preparedIds)?[...new Set(r.preparedIds.filter(id=>r.ingredientIds!.includes(id)||step?.ingredientIds.includes(id)))]:[],primary:r.primary===true,
       savedAt:typeof r.savedAt==='number' && Number.isFinite(r.savedAt)?r.savedAt:0})
   }
@@ -141,13 +144,10 @@ export function savedRecipesPage(list: SavedRecipe[], enabled: Set<string>, sele
       Object.values(plan.inventoryMaterials).map(entry=>'<p class="hint">저장 당시 '+(entry.status==='owned'?'보유':'전서 등록')+' · '+
         esc(nameOf(byId.get(entry.personaId)!))+' · '+esc(entry.trait?traitName(entry.trait):'특성 없음')+' · '+esc(entry.skills.map(skillName).join(', '))+'</p>').join('')+
       Object.entries(plan.cardSkills).flatMap(([id,skills])=>skills.map(skill=>'<p class="hint">카드 부여 · '+esc(nameOf(byId.get(id)!))+' → '+esc(skillName(skill))+'</p>')).join('')+
-      '<div class="material-checklist"><strong>재료 준비 '+ingredients.filter(p=>r.preparedIds?.includes(p.id)).length+' / '+ingredients.length+'</strong>'+
-      ingredients.map(p=>'<label><input type="checkbox" data-ready-recipe="'+esc(r.id)+'" data-ready-material="'+esc(p.id)+'" '+(r.preparedIds?.includes(p.id)?'checked':'')+'> '+esc(nameOf(p))+' · Lv. '+(plan.materialLevels[p.id]??p.baseLevel)+'</label>').join('')+'</div>'+
-      (r.step?'<div class="material-checklist"><strong>1단계 재료 준비</strong>'+r.step.ingredientIds.map(id=>
-        '<label><input type="checkbox" data-ready-recipe="'+esc(r.id)+'" data-ready-material="'+esc(id)+'" '+(r.preparedIds?.includes(id)?'checked':'')+'> '+esc(nameOf(byId.get(id)!))+'</label>').join('')+'</div>':'')+
+      checklistHtml(r)+
       '<p class="hint">목표 '+x.matched+' / '+(r.build.skills.length+(r.build.trait?1:0))+' 충족 · 계승 '+x.slots+'칸</p>'+
-      '<details><summary>계승 정보</summary><div class="goal-match-list">'+x.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+esc(skillLabel(s))+'</span>').join('')+
-      (r.build.trait?'<span>'+esc(traitName(r.build.trait))+' · '+esc(x.trait==='native'?'기본 특성':x.trait==='inherit'?'계승 후보':'충족 불가')+'</span>':'')+'</div></details>'+
+      '<details><summary>계승 정보</summary><div class="goal-match-list">'+x.skills.map(s=>'<span class="match-'+s.status+'">'+abilityButton('skill',s.id)+' · '+esc(skillLabel(s))+'</span>').join('')+
+      (r.build.trait?'<span>'+abilityButton('trait',r.build.trait)+' · '+esc(x.trait==='native'?'기본 특성':x.trait==='inherit'?'계승 후보':'충족 불가')+'</span>':'')+'</div></details>'+
       '<div class="saved-actions"><button class="more" data-recipe-inventory="'+esc(r.id)+'" '+(!valid||x.blocked.length?'disabled':'')+'>완성 페르소나 보유 등록</button><button class="more" data-primary-recipe="'+esc(r.id)+'" '+(primaryRecipe(list,r.targetId)?.id===r.id?'disabled':'')+'>'+(primaryRecipe(list,r.targetId)?.id===r.id?'대표 레시피':'대표로 지정')+'</button><button class="more" data-detail="'+esc(target.id)+'">결과 상세</button><button class="more" data-delete-recipe="'+esc(r.id)+'">저장 삭제</button></div></article>'
   }).join('')
   const compareHtml=comparison.length>=2?'<section class="saved-comparison"><h2>레시피 비교</h2><div class="compare-grid">'+comparison.map(r=>{
@@ -155,8 +155,8 @@ export function savedRecipesPage(list: SavedRecipe[], enabled: Set<string>, sele
     return '<article class="recipe"><h3>'+esc(nameOf(target))+'</h3><p class="hint">'+(valid&&!x.blocked.length?'조건 충족':'조건 확인 필요')+'</p>'+
       '<p>'+ingredients.map(p=>esc(nameOf(p))+' Lv. '+(plan.materialLevels[p.id]??p.baseLevel)).join(' + ')+'</p>'+
       '<p class="hint">'+x.matched+' / '+(r.build.skills.length+(r.build.trait?1:0))+' 충족 · 계승 '+x.slots+'칸</p>'+
-      '<div class="goal-match-list">'+x.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+esc(skillLabel(s))+'</span>').join('')+
-      (r.build.trait?'<span>'+esc(traitName(r.build.trait))+' · '+esc(x.trait==='native'?'기본 특성':x.trait==='inherit'?'계승 후보':'충족 불가')+'</span>':'')+'</div></article>'
+      '<div class="goal-match-list">'+x.skills.map(s=>'<span class="match-'+s.status+'">'+abilityButton('skill',s.id)+' · '+esc(skillLabel(s))+'</span>').join('')+
+      (r.build.trait?'<span>'+abilityButton('trait',r.build.trait)+' · '+esc(x.trait==='native'?'기본 특성':x.trait==='inherit'?'계승 후보':'충족 불가')+'</span>':'')+'</div></article>'
   }).join('')+'</div></section>':''
   return '<section class="library"><div class="library-title"><span class="kicker">SAVED RECIPES</span><h1>저장한 레시피</h1><p>최대 3개를 선택해 계승 조건을 비교할 수 있습니다.</p></div>'+
     '<div class="recipe-tabs"><button data-goals-view="personas">목표 페르소나</button><button data-goals-view="recipes" aria-selected="true">저장한 레시피 · '+list.length+'</button></div>'+

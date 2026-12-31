@@ -6,6 +6,7 @@ export const skillCardIds = new Set(cardData.map(card => card.skillId))
 export const hasSkillCard = (id: string) => skillCardIds.has(id)
 export const skillCardLabel = (id: string) => hasSkillCard(id) ? ' · 스킬 카드' : ''
 const cards = new Map(cardData.map(card => [card.skillId, card]))
+export const skillCardSources = (id: string) => cards.get(id)
 const esc = (s: string) => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 
 export function skillCardBadge(id: string): string {

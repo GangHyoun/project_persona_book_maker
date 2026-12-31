@@ -1,0 +1,1626 @@
+[
+  {
+    "personaId": "abaddon",
+    "imagePath": "/images/personas/abaddon.webp",
+    "width": 1552,
+    "height": 1342,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Abaddon.webp"
+  },
+  {
+    "personaId": "agathion",
+    "imagePath": "/images/personas/agathion.webp",
+    "width": 1074,
+    "height": 1135,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Agathion.png"
+  },
+  {
+    "personaId": "alice",
+    "imagePath": "/images/personas/alice.webp",
+    "width": 350,
+    "height": 1249,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Alice.png"
+  },
+  {
+    "personaId": "alilat",
+    "imagePath": "/images/personas/alilat.webp",
+    "width": 601,
+    "height": 1933,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Alilat.webp"
+  },
+  {
+    "personaId": "ame_no_uzume",
+    "imagePath": "/images/personas/ame_no_uzume.webp",
+    "width": 1696,
+    "height": 1356,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ame-no-Uzume.webp"
+  },
+  {
+    "personaId": "ananta",
+    "imagePath": "/images/personas/ananta.webp",
+    "width": 945,
+    "height": 1363,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ananta.png"
+  },
+  {
+    "personaId": "andras",
+    "imagePath": "/images/personas/andras.webp",
+    "width": 536,
+    "height": 1266,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Andras.png"
+  },
+  {
+    "personaId": "angel",
+    "imagePath": "/images/personas/angel.webp",
+    "width": 834,
+    "height": 1248,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Angel.png"
+  },
+  {
+    "personaId": "anubis",
+    "imagePath": "/images/personas/anubis.webp",
+    "width": 1278,
+    "height": 1153,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Anubis.png"
+  },
+  {
+    "personaId": "anzu",
+    "imagePath": "/images/personas/anzu.webp",
+    "width": 881,
+    "height": 1229,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Anzu.png"
+  },
+  {
+    "personaId": "apsaras",
+    "imagePath": "/images/personas/apsaras.webp",
+    "width": 570,
+    "height": 1264,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Apsaras.png"
+  },
+  {
+    "personaId": "ara_mitama",
+    "imagePath": "/images/personas/ara_mitama.webp",
+    "width": 656,
+    "height": 983,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ara_Mitama.png"
+  },
+  {
+    "personaId": "arahabaki",
+    "imagePath": "/images/personas/arahabaki.webp",
+    "width": 837,
+    "height": 1232,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Arahabaki.png"
+  },
+  {
+    "personaId": "archangel",
+    "imagePath": "/images/personas/archangel.webp",
+    "width": 954,
+    "height": 1222,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Archangel.png"
+  },
+  {
+    "personaId": "ardha",
+    "imagePath": "/images/personas/ardha.webp",
+    "width": 699,
+    "height": 1303,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ardha.png"
+  },
+  {
+    "personaId": "arse_ne",
+    "imagePath": "/images/personas/arse_ne.webp",
+    "width": 577,
+    "height": 820,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Arsene.png"
+  },
+  {
+    "personaId": "asura",
+    "imagePath": "/images/personas/asura.webp",
+    "width": 846,
+    "height": 1289,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Asura-Ou.png"
+  },
+  {
+    "personaId": "atavaka",
+    "imagePath": "/images/personas/atavaka.webp",
+    "width": 1000,
+    "height": 1371,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Atavaka.webp"
+  },
+  {
+    "personaId": "atropos",
+    "imagePath": "/images/personas/atropos.webp",
+    "width": 528,
+    "height": 1276,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Atropos.png"
+  },
+  {
+    "personaId": "attis",
+    "imagePath": "/images/personas/attis.webp",
+    "width": 710,
+    "height": 1271,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Attis.png"
+  },
+  {
+    "personaId": "baal",
+    "imagePath": "/images/personas/baal.webp",
+    "width": 698,
+    "height": 1279,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Baal.png"
+  },
+  {
+    "personaId": "baphomet",
+    "imagePath": "/images/personas/baphomet.webp",
+    "width": 1285,
+    "height": 1225,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Baphomet.png"
+  },
+  {
+    "personaId": "barong",
+    "imagePath": "/images/personas/barong.webp",
+    "width": 956,
+    "height": 1284,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Barong.png"
+  },
+  {
+    "personaId": "beelzebub",
+    "imagePath": "/images/personas/beelzebub.webp",
+    "width": 1278,
+    "height": 1286,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Beelzebub.png"
+  },
+  {
+    "personaId": "belial",
+    "imagePath": "/images/personas/belial.webp",
+    "width": 1286,
+    "height": 1189,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Belial.png"
+  },
+  {
+    "personaId": "belphegor",
+    "imagePath": "/images/personas/belphegor.webp",
+    "width": 785,
+    "height": 1271,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Belphegor.png"
+  },
+  {
+    "personaId": "berith",
+    "imagePath": "/images/personas/berith.webp",
+    "width": 1284,
+    "height": 1304,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Berith.png"
+  },
+  {
+    "personaId": "bicorn",
+    "imagePath": "/images/personas/bicorn.webp",
+    "width": 823,
+    "height": 1253,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Bicorn.png"
+  },
+  {
+    "personaId": "bishamonten",
+    "imagePath": "/images/personas/bishamonten.webp",
+    "width": 784,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Bishamonten.png"
+  },
+  {
+    "personaId": "black_frost",
+    "imagePath": "/images/personas/black_frost.webp",
+    "width": 1025,
+    "height": 1252,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Black_Frost.png"
+  },
+  {
+    "personaId": "black_ooze",
+    "imagePath": "/images/personas/black_ooze.webp",
+    "width": 1225,
+    "height": 894,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Black_Ooze.png"
+  },
+  {
+    "personaId": "black_rider",
+    "imagePath": "/images/personas/black_rider.webp",
+    "width": 830,
+    "height": 1286,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Black_Rider.png"
+  },
+  {
+    "personaId": "bugs",
+    "imagePath": "/images/personas/bugs.webp",
+    "width": 855,
+    "height": 1216,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Bugs.png"
+  },
+  {
+    "personaId": "byakhee",
+    "imagePath": "/images/personas/byakhee.webp",
+    "width": 1000,
+    "height": 1580,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Byakhee.webp"
+  },
+  {
+    "personaId": "byakko",
+    "imagePath": "/images/personas/byakko.webp",
+    "width": 1265,
+    "height": 933,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Byakko.png"
+  },
+  {
+    "personaId": "cait_sith",
+    "imagePath": "/images/personas/cait_sith.webp",
+    "width": 917,
+    "height": 1279,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Cait_Sith.webp"
+  },
+  {
+    "personaId": "cerberus",
+    "imagePath": "/images/personas/cerberus.webp",
+    "width": 1266,
+    "height": 1060,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Cerberus.png"
+  },
+  {
+    "personaId": "chernobog",
+    "imagePath": "/images/personas/chernobog.webp",
+    "width": 935,
+    "height": 1303,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Chernobog.png"
+  },
+  {
+    "personaId": "chi_you",
+    "imagePath": "/images/personas/chi_you.webp",
+    "width": 1074,
+    "height": 1292,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Chi_You.png"
+  },
+  {
+    "personaId": "chimera",
+    "imagePath": "/images/personas/chimera.webp",
+    "width": 788,
+    "height": 926,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Chimera.webp"
+  },
+  {
+    "personaId": "choronzon",
+    "imagePath": "/images/personas/choronzon.webp",
+    "width": 1265,
+    "height": 1232,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Choronzon.webp"
+  },
+  {
+    "personaId": "clotho",
+    "imagePath": "/images/personas/clotho.webp",
+    "width": 545,
+    "height": 1375,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Clotho.png"
+  },
+  {
+    "personaId": "crystal_skull",
+    "imagePath": "/images/personas/crystal_skull.webp",
+    "width": 508,
+    "height": 1062,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Crystal_Skull.png"
+  },
+  {
+    "personaId": "cu_chulainn",
+    "imagePath": "/images/personas/cu_chulainn.webp",
+    "width": 941,
+    "height": 1286,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Cu_Chulainn.png"
+  },
+  {
+    "personaId": "cybele",
+    "imagePath": "/images/personas/cybele.webp",
+    "width": 1253,
+    "height": 1021,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Cybele.png"
+  },
+  {
+    "personaId": "daisoujou",
+    "imagePath": "/images/personas/daisoujou.webp",
+    "width": 1291,
+    "height": 1147,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Daisoujou.png"
+  },
+  {
+    "personaId": "dakini",
+    "imagePath": "/images/personas/dakini.webp",
+    "width": 755,
+    "height": 1290,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Dakini.png"
+  },
+  {
+    "personaId": "decarabia",
+    "imagePath": "/images/personas/decarabia.webp",
+    "width": 1032,
+    "height": 1152,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Decarabia.png"
+  },
+  {
+    "personaId": "dionysus",
+    "imagePath": "/images/personas/dionysus.webp",
+    "width": 779,
+    "height": 1289,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Dionysus.png"
+  },
+  {
+    "personaId": "dominion",
+    "imagePath": "/images/personas/dominion.webp",
+    "width": 1290,
+    "height": 1077,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Dominion.png"
+  },
+  {
+    "personaId": "eligor",
+    "imagePath": "/images/personas/eligor.webp",
+    "width": 1221,
+    "height": 1272,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Eligor.png"
+  },
+  {
+    "personaId": "emperor_s_amulet",
+    "imagePath": "/images/personas/emperor_s_amulet.webp",
+    "width": 664,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Emperor's_Amulet.png"
+  },
+  {
+    "personaId": "fafnir",
+    "imagePath": "/images/personas/fafnir.webp",
+    "width": 1000,
+    "height": 1331,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Fafnir.webp"
+  },
+  {
+    "personaId": "flauros",
+    "imagePath": "/images/personas/flauros.webp",
+    "width": 576,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Flauros.png"
+  },
+  {
+    "personaId": "forneus",
+    "imagePath": "/images/personas/forneus.webp",
+    "width": 1280,
+    "height": 791,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Forneus.png"
+  },
+  {
+    "personaId": "fortuna",
+    "imagePath": "/images/personas/fortuna.webp",
+    "width": 921,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Fortuna.png"
+  },
+  {
+    "personaId": "futsunushi",
+    "imagePath": "/images/personas/futsunushi.webp",
+    "width": 1270,
+    "height": 1171,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Futsunushi.png"
+  },
+  {
+    "personaId": "fuu_ki",
+    "imagePath": "/images/personas/fuu_ki.webp",
+    "width": 1188,
+    "height": 1281,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Fuu-Ki.png"
+  },
+  {
+    "personaId": "gabriel",
+    "imagePath": "/images/personas/gabriel.webp",
+    "width": 988,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Gabriel.png"
+  },
+  {
+    "personaId": "ganesha",
+    "imagePath": "/images/personas/ganesha.webp",
+    "width": 1103,
+    "height": 1296,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ganesha.png"
+  },
+  {
+    "personaId": "garuda",
+    "imagePath": "/images/personas/garuda.webp",
+    "width": 1290,
+    "height": 766,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Garuda.png"
+  },
+  {
+    "personaId": "genbu",
+    "imagePath": "/images/personas/genbu.webp",
+    "width": 1260,
+    "height": 1224,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Genbu.png"
+  },
+  {
+    "personaId": "girimehkala",
+    "imagePath": "/images/personas/girimehkala.webp",
+    "width": 1050,
+    "height": 1259,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Girimehkala.png"
+  },
+  {
+    "personaId": "hanuman",
+    "imagePath": "/images/personas/hanuman.webp",
+    "width": 940,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Hanuman.png"
+  },
+  {
+    "personaId": "hariti",
+    "imagePath": "/images/personas/hariti.webp",
+    "width": 697,
+    "height": 1284,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Hariti.png"
+  },
+  {
+    "personaId": "hastur",
+    "imagePath": "/images/personas/hastur.webp",
+    "width": 1000,
+    "height": 1423,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Hastur.webp"
+  },
+  {
+    "personaId": "hecatoncheires",
+    "imagePath": "/images/personas/hecatoncheires.webp",
+    "width": 1269,
+    "height": 1282,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Hecatoncheires.webp"
+  },
+  {
+    "personaId": "hell_biker",
+    "imagePath": "/images/personas/hell_biker.webp",
+    "width": 1283,
+    "height": 957,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Hell_Biker.png"
+  },
+  {
+    "personaId": "high_pixie",
+    "imagePath": "/images/personas/high_pixie.webp",
+    "width": 810,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/High_Pixie.png"
+  },
+  {
+    "personaId": "hope_diamond",
+    "imagePath": "/images/personas/hope_diamond.webp",
+    "width": 476,
+    "height": 1056,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Hope_Diamond.png"
+  },
+  {
+    "personaId": "horus",
+    "imagePath": "/images/personas/horus.webp",
+    "width": 1297,
+    "height": 1277,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Horus.webp"
+  },
+  {
+    "personaId": "hua_po",
+    "imagePath": "/images/personas/hua_po.webp",
+    "width": 821,
+    "height": 1241,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Hua_Po.png"
+  },
+  {
+    "personaId": "incubus",
+    "imagePath": "/images/personas/incubus.webp",
+    "width": 772,
+    "height": 1260,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Incubus.png"
+  },
+  {
+    "personaId": "inugami",
+    "imagePath": "/images/personas/inugami.webp",
+    "width": 471,
+    "height": 1294,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Inugami.png"
+  },
+  {
+    "personaId": "ippon_datara",
+    "imagePath": "/images/personas/ippon_datara.webp",
+    "width": 903,
+    "height": 1238,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ippon-Datara.png"
+  },
+  {
+    "personaId": "ishtar",
+    "imagePath": "/images/personas/ishtar.webp",
+    "width": 706,
+    "height": 1236,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ishtar.png"
+  },
+  {
+    "personaId": "isis",
+    "imagePath": "/images/personas/isis.webp",
+    "width": 784,
+    "height": 1255,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Isis.png"
+  },
+  {
+    "personaId": "jack_frost",
+    "imagePath": "/images/personas/jack_frost.webp",
+    "width": 964,
+    "height": 1156,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Jack_Frost.png"
+  },
+  {
+    "personaId": "jack_o_lantern",
+    "imagePath": "/images/personas/jack_o_lantern.webp",
+    "width": 1116,
+    "height": 1145,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Jack-o'-Lantern.png"
+  },
+  {
+    "personaId": "jatayu",
+    "imagePath": "/images/personas/jatayu.webp",
+    "width": 1297,
+    "height": 1089,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Jatayu.png"
+  },
+  {
+    "personaId": "jikokuten",
+    "imagePath": "/images/personas/jikokuten.webp",
+    "width": 487,
+    "height": 1293,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Jikokuten.png"
+  },
+  {
+    "personaId": "kaiwan",
+    "imagePath": "/images/personas/kaiwan.webp",
+    "width": 1106,
+    "height": 1243,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kaiwan.png"
+  },
+  {
+    "personaId": "kali",
+    "imagePath": "/images/personas/kali.webp",
+    "width": 1276,
+    "height": 1225,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kali.png"
+  },
+  {
+    "personaId": "kelpie",
+    "imagePath": "/images/personas/kelpie.webp",
+    "width": 1263,
+    "height": 892,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kelpie.png"
+  },
+  {
+    "personaId": "kikuri_hime",
+    "imagePath": "/images/personas/kikuri_hime.webp",
+    "width": 772,
+    "height": 1239,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kikuri-Hime.png"
+  },
+  {
+    "personaId": "kin_ki",
+    "imagePath": "/images/personas/kin_ki.webp",
+    "width": 644,
+    "height": 1285,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kin-Ki.png"
+  },
+  {
+    "personaId": "king_frost",
+    "imagePath": "/images/personas/king_frost.webp",
+    "width": 1281,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/King_Frost.webp"
+  },
+  {
+    "personaId": "kodama",
+    "imagePath": "/images/personas/kodama.webp",
+    "width": 1075,
+    "height": 1128,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kodama.png"
+  },
+  {
+    "personaId": "koh_i_noor",
+    "imagePath": "/images/personas/koh_i_noor.webp",
+    "width": 566,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Koh-i-Noor.png"
+  },
+  {
+    "personaId": "kohryu",
+    "imagePath": "/images/personas/kohryu.webp",
+    "width": 1281,
+    "height": 1094,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kohryu.png"
+  },
+  {
+    "personaId": "koppa_tengu",
+    "imagePath": "/images/personas/koppa_tengu.webp",
+    "width": 935,
+    "height": 1207,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Koppa_Tengu.png"
+  },
+  {
+    "personaId": "koropokkuru",
+    "imagePath": "/images/personas/koropokkuru.webp",
+    "width": 659,
+    "height": 1118,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Koropokkuru.png"
+  },
+  {
+    "personaId": "koumokuten",
+    "imagePath": "/images/personas/koumokuten.webp",
+    "width": 1178,
+    "height": 1293,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Koumokuten.png"
+  },
+  {
+    "personaId": "kumbhanda",
+    "imagePath": "/images/personas/kumbhanda.webp",
+    "width": 1074,
+    "height": 1269,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kumbhanda.png"
+  },
+  {
+    "personaId": "kurama_tengu",
+    "imagePath": "/images/personas/kurama_tengu.webp",
+    "width": 1102,
+    "height": 1268,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kurama_Tengu.png"
+  },
+  {
+    "personaId": "kushinada",
+    "imagePath": "/images/personas/kushinada.webp",
+    "width": 977,
+    "height": 1286,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kushinada-Hime.png"
+  },
+  {
+    "personaId": "kushi_mitama",
+    "imagePath": "/images/personas/kushi_mitama.webp",
+    "width": 964,
+    "height": 675,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kushi_Mitama.png"
+  },
+  {
+    "personaId": "lachesis",
+    "imagePath": "/images/personas/lachesis.webp",
+    "width": 1153,
+    "height": 1217,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Lachesis.png"
+  },
+  {
+    "personaId": "lakshmi",
+    "imagePath": "/images/personas/lakshmi.webp",
+    "width": 1019,
+    "height": 1298,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Lakshmi.png"
+  },
+  {
+    "personaId": "lamia",
+    "imagePath": "/images/personas/lamia.webp",
+    "width": 1186,
+    "height": 1219,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Lamia.png"
+  },
+  {
+    "personaId": "leanan_sidhe",
+    "imagePath": "/images/personas/leanan_sidhe.webp",
+    "width": 638,
+    "height": 1341,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Leanan_Sidhe.png"
+  },
+  {
+    "personaId": "legion",
+    "imagePath": "/images/personas/legion.webp",
+    "width": 585,
+    "height": 553,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Legion.png"
+  },
+  {
+    "personaId": "lilim",
+    "imagePath": "/images/personas/lilim.webp",
+    "width": 667,
+    "height": 1267,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Lilim.png"
+  },
+  {
+    "personaId": "lilith",
+    "imagePath": "/images/personas/lilith.webp",
+    "width": 646,
+    "height": 1294,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Lilith.png"
+  },
+  {
+    "personaId": "loa",
+    "imagePath": "/images/personas/loa.webp",
+    "width": 1000,
+    "height": 1448,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Loa.webp"
+  },
+  {
+    "personaId": "lucifer",
+    "imagePath": "/images/personas/lucifer.webp",
+    "width": 2041,
+    "height": 1348,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Lucifer.webp"
+  },
+  {
+    "personaId": "macabre",
+    "imagePath": "/images/personas/macabre.webp",
+    "width": 1000,
+    "height": 1733,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Macabre.webp"
+  },
+  {
+    "personaId": "mada",
+    "imagePath": "/images/personas/mada.webp",
+    "width": 776,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mada.png"
+  },
+  {
+    "personaId": "makami",
+    "imagePath": "/images/personas/makami.webp",
+    "width": 477,
+    "height": 1263,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Makami.png"
+  },
+  {
+    "personaId": "mandrake",
+    "imagePath": "/images/personas/mandrake.webp",
+    "width": 632,
+    "height": 1164,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mandrake.png"
+  },
+  {
+    "personaId": "mara",
+    "imagePath": "/images/personas/mara.webp",
+    "width": 632,
+    "height": 617,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mara.png"
+  },
+  {
+    "personaId": "maria",
+    "imagePath": "/images/personas/maria.webp",
+    "width": 1000,
+    "height": 1812,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Maria.webp"
+  },
+  {
+    "personaId": "matador",
+    "imagePath": "/images/personas/matador.webp",
+    "width": 877,
+    "height": 1278,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Matador.png"
+  },
+  {
+    "personaId": "melchizedek",
+    "imagePath": "/images/personas/melchizedek.webp",
+    "width": 828,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Melchizedek.png"
+  },
+  {
+    "personaId": "metatron",
+    "imagePath": "/images/personas/metatron.webp",
+    "width": 1296,
+    "height": 1214,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Metatron.webp"
+  },
+  {
+    "personaId": "michael",
+    "imagePath": "/images/personas/michael.webp",
+    "width": 914,
+    "height": 1300,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Michael.png"
+  },
+  {
+    "personaId": "mishaguji",
+    "imagePath": "/images/personas/mishaguji.webp",
+    "width": 812,
+    "height": 1866,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Mishaguji.webp"
+  },
+  {
+    "personaId": "mitra",
+    "imagePath": "/images/personas/mitra.webp",
+    "width": 989,
+    "height": 1290,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mithra.png"
+  },
+  {
+    "personaId": "mithras",
+    "imagePath": "/images/personas/mithras.webp",
+    "width": 911,
+    "height": 1270,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mithras.png"
+  },
+  {
+    "personaId": "mokoi",
+    "imagePath": "/images/personas/mokoi.webp",
+    "width": 712,
+    "height": 1144,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mokoi.png"
+  },
+  {
+    "personaId": "moloch",
+    "imagePath": "/images/personas/moloch.webp",
+    "width": 1224,
+    "height": 1293,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Moloch.png"
+  },
+  {
+    "personaId": "mot",
+    "imagePath": "/images/personas/mot.webp",
+    "width": 788,
+    "height": 1285,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mot.png"
+  },
+  {
+    "personaId": "mother_harlot",
+    "imagePath": "/images/personas/mother_harlot.webp",
+    "width": 1281,
+    "height": 1077,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mother_Harlot.webp"
+  },
+  {
+    "personaId": "mothman",
+    "imagePath": "/images/personas/mothman.webp",
+    "width": 907,
+    "height": 1281,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Mothman.png"
+  },
+  {
+    "personaId": "naga",
+    "imagePath": "/images/personas/naga.webp",
+    "width": 1278,
+    "height": 1227,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Naga.png"
+  },
+  {
+    "personaId": "narcissus",
+    "imagePath": "/images/personas/narcissus.webp",
+    "width": 485,
+    "height": 1303,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Narcissus.png"
+  },
+  {
+    "personaId": "nebiros",
+    "imagePath": "/images/personas/nebiros.webp",
+    "width": 696,
+    "height": 1299,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Nebiros.png"
+  },
+  {
+    "personaId": "neko_shogun",
+    "imagePath": "/images/personas/neko_shogun.webp",
+    "width": 820,
+    "height": 1210,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Neko_Shogun.png"
+  },
+  {
+    "personaId": "nekomata",
+    "imagePath": "/images/personas/nekomata.webp",
+    "width": 766,
+    "height": 1328,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Nekomata.png"
+  },
+  {
+    "personaId": "nigi_mitama",
+    "imagePath": "/images/personas/nigi_mitama.webp",
+    "width": 674,
+    "height": 978,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Nigi_Mitama.png"
+  },
+  {
+    "personaId": "norn",
+    "imagePath": "/images/personas/norn.webp",
+    "width": 1239,
+    "height": 1048,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Norn.png"
+  },
+  {
+    "personaId": "nue",
+    "imagePath": "/images/personas/nue.webp",
+    "width": 1262,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Nue.webp"
+  },
+  {
+    "personaId": "obariyon",
+    "imagePath": "/images/personas/obariyon.webp",
+    "width": 967,
+    "height": 1083,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Obariyon.png"
+  },
+  {
+    "personaId": "oberon",
+    "imagePath": "/images/personas/oberon.webp",
+    "width": 1120,
+    "height": 1270,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Oberon.png"
+  },
+  {
+    "personaId": "odin",
+    "imagePath": "/images/personas/odin.webp",
+    "width": 722,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Odin.png"
+  },
+  {
+    "personaId": "okuninushi",
+    "imagePath": "/images/personas/okuninushi.webp",
+    "width": 688,
+    "height": 1232,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Okuninushi.png"
+  },
+  {
+    "personaId": "ongyo_ki",
+    "imagePath": "/images/personas/ongyo_ki.webp",
+    "width": 1241,
+    "height": 1069,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ongyo-Ki.png"
+  },
+  {
+    "personaId": "oni",
+    "imagePath": "/images/personas/oni.webp",
+    "width": 1259,
+    "height": 970,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Oni.png"
+  },
+  {
+    "personaId": "onmoraki",
+    "imagePath": "/images/personas/onmoraki.webp",
+    "width": 896,
+    "height": 1222,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Onmoraki.png"
+  },
+  {
+    "personaId": "orichalcum",
+    "imagePath": "/images/personas/orichalcum.webp",
+    "width": 752,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Orichalcum.png"
+  },
+  {
+    "personaId": "orlov",
+    "imagePath": "/images/personas/orlov.webp",
+    "width": 566,
+    "height": 1012,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Orlov.png"
+  },
+  {
+    "personaId": "orobas",
+    "imagePath": "/images/personas/orobas.webp",
+    "width": 903,
+    "height": 1261,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Orobas.png"
+  },
+  {
+    "personaId": "orthrus",
+    "imagePath": "/images/personas/orthrus.webp",
+    "width": 1272,
+    "height": 1017,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Orthrus.png"
+  },
+  {
+    "personaId": "ose",
+    "imagePath": "/images/personas/ose.webp",
+    "width": 1213,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ose.png"
+  },
+  {
+    "personaId": "pale_rider",
+    "imagePath": "/images/personas/pale_rider.webp",
+    "width": 1203,
+    "height": 1281,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Pale_Rider.png"
+  },
+  {
+    "personaId": "parvati",
+    "imagePath": "/images/personas/parvati.webp",
+    "width": 518,
+    "height": 1259,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Parvati.png"
+  },
+  {
+    "personaId": "pazuzu",
+    "imagePath": "/images/personas/pazuzu.webp",
+    "width": 867,
+    "height": 1264,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Pazuzu.png"
+  },
+  {
+    "personaId": "phoenix",
+    "imagePath": "/images/personas/phoenix.webp",
+    "width": 1294,
+    "height": 724,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Phoenix.png"
+  },
+  {
+    "personaId": "pisaca",
+    "imagePath": "/images/personas/pisaca.webp",
+    "width": 556,
+    "height": 1287,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Pisaca.png"
+  },
+  {
+    "personaId": "pixie",
+    "imagePath": "/images/personas/pixie.webp",
+    "width": 1209,
+    "height": 1217,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Pixie.png"
+  },
+  {
+    "personaId": "power",
+    "imagePath": "/images/personas/power.webp",
+    "width": 869,
+    "height": 1292,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Power.png"
+  },
+  {
+    "personaId": "principality",
+    "imagePath": "/images/personas/principality.webp",
+    "width": 954,
+    "height": 1281,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Principality.png"
+  },
+  {
+    "personaId": "queen_mab",
+    "imagePath": "/images/personas/queen_mab.webp",
+    "width": 756,
+    "height": 1275,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Queen_Mab.png"
+  },
+  {
+    "personaId": "queen_s_necklace",
+    "imagePath": "/images/personas/queen_s_necklace.webp",
+    "width": 468,
+    "height": 970,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Queen's_Necklace.png"
+  },
+  {
+    "personaId": "quetzalcoatl",
+    "imagePath": "/images/personas/quetzalcoatl.webp",
+    "width": 1275,
+    "height": 1062,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Quetzalcoatl.png"
+  },
+  {
+    "personaId": "raja_naga",
+    "imagePath": "/images/personas/raja_naga.webp",
+    "width": 1032,
+    "height": 1299,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Raja_Naga.png"
+  },
+  {
+    "personaId": "rakshasa",
+    "imagePath": "/images/personas/rakshasa.webp",
+    "width": 483,
+    "height": 1256,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Rakshasa.png"
+  },
+  {
+    "personaId": "rangda",
+    "imagePath": "/images/personas/rangda.webp",
+    "width": 1034,
+    "height": 1289,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Rangda.png"
+  },
+  {
+    "personaId": "raphael",
+    "imagePath": "/images/personas/raphael.webp",
+    "width": 1043,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Raphael.png"
+  },
+  {
+    "personaId": "red_rider",
+    "imagePath": "/images/personas/red_rider.webp",
+    "width": 697,
+    "height": 1287,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Red_Rider.png"
+  },
+  {
+    "personaId": "regent",
+    "imagePath": "/images/personas/regent.webp",
+    "width": 723,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Regent.png"
+  },
+  {
+    "personaId": "saki_mitama",
+    "imagePath": "/images/personas/saki_mitama.webp",
+    "width": 1086,
+    "height": 939,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Saki_Mitama.png"
+  },
+  {
+    "personaId": "sandalphon",
+    "imagePath": "/images/personas/sandalphon.webp",
+    "width": 1049,
+    "height": 1292,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Sandalphon.webp"
+  },
+  {
+    "personaId": "sandman",
+    "imagePath": "/images/personas/sandman.webp",
+    "width": 759,
+    "height": 1128,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Sandman.png"
+  },
+  {
+    "personaId": "sarasvati",
+    "imagePath": "/images/personas/sarasvati.webp",
+    "width": 704,
+    "height": 1258,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Sarasvati.png"
+  },
+  {
+    "personaId": "satan",
+    "imagePath": "/images/personas/satan.webp",
+    "width": 1704,
+    "height": 1320,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Satan.webp"
+  },
+  {
+    "personaId": "satanael",
+    "imagePath": "/images/personas/satanael.webp",
+    "width": 2016,
+    "height": 1275,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Satanael.webp"
+  },
+  {
+    "personaId": "scathach",
+    "imagePath": "/images/personas/scathach.webp",
+    "width": 830,
+    "height": 1301,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Scathach.png"
+  },
+  {
+    "personaId": "seiryu",
+    "imagePath": "/images/personas/seiryu.webp",
+    "width": 1266,
+    "height": 1225,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Seiryu.png"
+  },
+  {
+    "personaId": "setanta",
+    "imagePath": "/images/personas/setanta.webp",
+    "width": 1271,
+    "height": 1271,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Setanta.png"
+  },
+  {
+    "personaId": "seth",
+    "imagePath": "/images/personas/seth.webp",
+    "width": 1100,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Seth.png"
+  },
+  {
+    "personaId": "shiisaa",
+    "imagePath": "/images/personas/shiisaa.webp",
+    "width": 1032,
+    "height": 1045,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Shiisaa.png"
+  },
+  {
+    "personaId": "shiki_ouji",
+    "imagePath": "/images/personas/shiki_ouji.webp",
+    "width": 554,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Shiki-Ouji.png"
+  },
+  {
+    "personaId": "shiva",
+    "imagePath": "/images/personas/shiva.webp",
+    "width": 943,
+    "height": 1292,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Shiva.png"
+  },
+  {
+    "personaId": "siegfried",
+    "imagePath": "/images/personas/siegfried.webp",
+    "width": 746,
+    "height": 1283,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Siegfried.png"
+  },
+  {
+    "personaId": "silky",
+    "imagePath": "/images/personas/silky.webp",
+    "width": 882,
+    "height": 1271,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Silky.png"
+  },
+  {
+    "personaId": "skadi",
+    "imagePath": "/images/personas/skadi.webp",
+    "width": 737,
+    "height": 1270,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Skadi.png"
+  },
+  {
+    "personaId": "slime",
+    "imagePath": "/images/personas/slime.webp",
+    "width": 1192,
+    "height": 913,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Slime.png"
+  },
+  {
+    "personaId": "sraosha",
+    "imagePath": "/images/personas/sraosha.webp",
+    "width": 981,
+    "height": 1294,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Sraosha.png"
+  },
+  {
+    "personaId": "stone_of_scone",
+    "imagePath": "/images/personas/stone_of_scone.webp",
+    "width": 528,
+    "height": 1018,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Stone_of_Scone.png"
+  },
+  {
+    "personaId": "succubus",
+    "imagePath": "/images/personas/succubus.webp",
+    "width": 1289,
+    "height": 764,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Succubus.png"
+  },
+  {
+    "personaId": "sudama",
+    "imagePath": "/images/personas/sudama.webp",
+    "width": 850,
+    "height": 1004,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Sudama.png"
+  },
+  {
+    "personaId": "sui_ki",
+    "imagePath": "/images/personas/sui_ki.webp",
+    "width": 1282,
+    "height": 1118,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Sui-Ki.png"
+  },
+  {
+    "personaId": "surt",
+    "imagePath": "/images/personas/surt.webp",
+    "width": 1013,
+    "height": 1289,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Surt.png"
+  },
+  {
+    "personaId": "suzaku",
+    "imagePath": "/images/personas/suzaku.webp",
+    "width": 964,
+    "height": 1304,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Suzaku.png"
+  },
+  {
+    "personaId": "take_minakata",
+    "imagePath": "/images/personas/take_minakata.webp",
+    "width": 701,
+    "height": 1262,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Take-Minakata.png"
+  },
+  {
+    "personaId": "tam_lin",
+    "imagePath": "/images/personas/tam_lin.webp",
+    "width": 1000,
+    "height": 1472,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Tam_Lin.webp"
+  },
+  {
+    "personaId": "thor",
+    "imagePath": "/images/personas/thor.webp",
+    "width": 1283,
+    "height": 1228,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Thor.png"
+  },
+  {
+    "personaId": "thoth",
+    "imagePath": "/images/personas/thoth.webp",
+    "width": 781,
+    "height": 1255,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Thoth.png"
+  },
+  {
+    "personaId": "throne",
+    "imagePath": "/images/personas/throne.webp",
+    "width": 1185,
+    "height": 1293,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Throne.png"
+  },
+  {
+    "personaId": "thunderbird",
+    "imagePath": "/images/personas/thunderbird.webp",
+    "width": 1000,
+    "height": 1031,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Thunderbird.webp"
+  },
+  {
+    "personaId": "titania",
+    "imagePath": "/images/personas/titania.webp",
+    "width": 944,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Titania.png"
+  },
+  {
+    "personaId": "trumpeter",
+    "imagePath": "/images/personas/trumpeter.webp",
+    "width": 1160,
+    "height": 1255,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Trumpeter.png"
+  },
+  {
+    "personaId": "unicorn",
+    "imagePath": "/images/personas/unicorn.webp",
+    "width": 1047,
+    "height": 1279,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Unicorn.png"
+  },
+  {
+    "personaId": "uriel",
+    "imagePath": "/images/personas/uriel.webp",
+    "width": 1287,
+    "height": 1018,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Uriel.png"
+  },
+  {
+    "personaId": "valkyrie",
+    "imagePath": "/images/personas/valkyrie.webp",
+    "width": 1011,
+    "height": 1218,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Valkyrie.png"
+  },
+  {
+    "personaId": "vasuki",
+    "imagePath": "/images/personas/vasuki.webp",
+    "width": 707,
+    "height": 1295,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Vasuki.png"
+  },
+  {
+    "personaId": "vishnu",
+    "imagePath": "/images/personas/vishnu.webp",
+    "width": 799,
+    "height": 1292,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Vishnu.png"
+  },
+  {
+    "personaId": "vohu_manah",
+    "imagePath": "/images/personas/vohu_manah.webp",
+    "width": 1000,
+    "height": 1280,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Vohu_Manah.webp"
+  },
+  {
+    "personaId": "white_rider",
+    "imagePath": "/images/personas/white_rider.webp",
+    "width": 616,
+    "height": 1300,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/White_Rider.png"
+  },
+  {
+    "personaId": "yaksini",
+    "imagePath": "/images/personas/yaksini.webp",
+    "width": 1004,
+    "height": 1291,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Yaksini.png"
+  },
+  {
+    "personaId": "yamata_no_orochi",
+    "imagePath": "/images/personas/yamata_no_orochi.webp",
+    "width": 1286,
+    "height": 948,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Yamata-no-Orochi.png"
+  },
+  {
+    "personaId": "yatagarasu",
+    "imagePath": "/images/personas/yatagarasu.webp",
+    "width": 1293,
+    "height": 834,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Yatagarasu.png"
+  },
+  {
+    "personaId": "yoshitsune",
+    "imagePath": "/images/personas/yoshitsune.webp",
+    "width": 798,
+    "height": 1288,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Yoshitsune.png"
+  },
+  {
+    "personaId": "yurlungur",
+    "imagePath": "/images/personas/yurlungur.webp",
+    "width": 1274,
+    "height": 647,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Yurlungur.png"
+  },
+  {
+    "personaId": "zaou_gongen",
+    "imagePath": "/images/personas/zaou_gongen.webp",
+    "width": 1111,
+    "height": 1275,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Zaou-Gongen.png"
+  },
+  {
+    "personaId": "zouchouten",
+    "imagePath": "/images/personas/zouchouten.webp",
+    "width": 599,
+    "height": 1339,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Zouchouten.png"
+  },
+  {
+    "personaId": "ariadne",
+    "imagePath": "/images/personas/ariadne.webp",
+    "width": 1178,
+    "height": 1761,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ariadne.webp"
+  },
+  {
+    "personaId": "ariadne_picaro",
+    "imagePath": "/images/personas/ariadne_picaro.webp",
+    "width": 1348,
+    "height": 1422,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Ariadne_Picaro.webp"
+  },
+  {
+    "personaId": "asterius",
+    "imagePath": "/images/personas/asterius.webp",
+    "width": 2020,
+    "height": 1198,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Asterius.webp"
+  },
+  {
+    "personaId": "asterius_picaro",
+    "imagePath": "/images/personas/asterius_picaro.webp",
+    "width": 1799,
+    "height": 1372,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Asterius_Picaro.webp"
+  },
+  {
+    "personaId": "athena",
+    "imagePath": "/images/personas/athena.webp",
+    "width": 1000,
+    "height": 1000,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Athena.webp"
+  },
+  {
+    "personaId": "athena_picaro",
+    "imagePath": "/images/personas/athena_picaro.webp",
+    "width": 191,
+    "height": 320,
+    "sourceUrl": "https://astravoy.net/images/persona/persona-5-royal/personas/athena-picaro-hero.webp"
+  },
+  {
+    "personaId": "izanagi",
+    "imagePath": "/images/personas/izanagi.webp",
+    "width": 2000,
+    "height": 1302,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Izanagi.png"
+  },
+  {
+    "personaId": "izanagi_picaro",
+    "imagePath": "/images/personas/izanagi_picaro.webp",
+    "width": 2025,
+    "height": 1226,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Izanagi_Picaro.png"
+  },
+  {
+    "personaId": "izanagi_no_okami",
+    "imagePath": "/images/personas/izanagi_no_okami.webp",
+    "width": 1000,
+    "height": 880,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Izanagi-no-Okami.webp"
+  },
+  {
+    "personaId": "izanagi_no_okami_picaro",
+    "imagePath": "/images/personas/izanagi_no_okami_picaro.webp",
+    "width": 1000,
+    "height": 1161,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Izanagi-no-Okami_Picaro.webp"
+  },
+  {
+    "personaId": "kaguya",
+    "imagePath": "/images/personas/kaguya.webp",
+    "width": 2040,
+    "height": 1027,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kaguya.webp"
+  },
+  {
+    "personaId": "kaguya_picaro",
+    "imagePath": "/images/personas/kaguya_picaro.webp",
+    "width": 2037,
+    "height": 1039,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Kaguya_Picaro.png"
+  },
+  {
+    "personaId": "magatsu_izanagi",
+    "imagePath": "/images/personas/magatsu_izanagi.webp",
+    "width": 1982,
+    "height": 1357,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Magatsu-Izanagi.png"
+  },
+  {
+    "personaId": "magatsu_izanagi_picaro",
+    "imagePath": "/images/personas/magatsu_izanagi_picaro.webp",
+    "width": 1596,
+    "height": 1371,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Magatsu-Izanagi_Picaro.png"
+  },
+  {
+    "personaId": "messiah",
+    "imagePath": "/images/personas/messiah.webp",
+    "width": 834,
+    "height": 1472,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Messiah.png"
+  },
+  {
+    "personaId": "messiah_picaro",
+    "imagePath": "/images/personas/messiah_picaro.webp",
+    "width": 1079,
+    "height": 1371,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Messiah_Picaro.png"
+  },
+  {
+    "personaId": "orpheus",
+    "imagePath": "/images/personas/orpheus.webp",
+    "width": 1217,
+    "height": 1368,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Orpheus.png"
+  },
+  {
+    "personaId": "orpheus_f",
+    "imagePath": "/images/personas/orpheus_f.webp",
+    "width": 1000,
+    "height": 1708,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Orpheus_F.webp"
+  },
+  {
+    "personaId": "orpheus_f_picaro",
+    "imagePath": "/images/personas/orpheus_f_picaro.webp",
+    "width": 894,
+    "height": 894,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Orpheus_F_Picaro.webp"
+  },
+  {
+    "personaId": "orpheus_picaro",
+    "imagePath": "/images/personas/orpheus_picaro.webp",
+    "width": 814,
+    "height": 1375,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Orpheus_Picaro.png"
+  },
+  {
+    "personaId": "raoul",
+    "imagePath": "/images/personas/raoul.webp",
+    "width": 1000,
+    "height": 930,
+    "sourceUrl": "https://raw.githubusercontent.com/felipevogtf/persona-dex/8f31053ec524305915035fd45e91ea13ec02b261/public/personas/Raoul.webp"
+  },
+  {
+    "personaId": "thanatos",
+    "imagePath": "/images/personas/thanatos.webp",
+    "width": 1800,
+    "height": 1362,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Thanatos.png"
+  },
+  {
+    "personaId": "thanatos_picaro",
+    "imagePath": "/images/personas/thanatos_picaro.webp",
+    "width": 1580,
+    "height": 1355,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Thanatos_Picaro.png"
+  },
+  {
+    "personaId": "tsukiyomi",
+    "imagePath": "/images/personas/tsukiyomi.webp",
+    "width": 1378,
+    "height": 1365,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Tsukiyomi.png"
+  },
+  {
+    "personaId": "tsukiyomi_picaro",
+    "imagePath": "/images/personas/tsukiyomi_picaro.webp",
+    "width": 1872,
+    "height": 1315,
+    "sourceUrl": "https://raw.githubusercontent.com/busydayhuh/persona-5-fusions/22eb0850b0ae89450060be98aa6a4fadcc347093/src/assets/images/personas/Tsukiyomi_Picaro.png"
+  }
+]

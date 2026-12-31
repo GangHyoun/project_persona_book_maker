@@ -1,0 +1,2909 @@
+[
+  {
+    "skillId": "absorb_elec",
+    "labelKo": "전격 흡수",
+    "descriptionKo": "전격 속성 공격을 흡수한다",
+    "source": "rule",
+    "sourceNameEn": "Absorb Elec"
+  },
+  {
+    "skillId": "null_psy",
+    "labelKo": "염동 무효",
+    "descriptionKo": "염동 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Psy"
+  },
+  {
+    "skillId": "resist_elec",
+    "labelKo": "전격 내성",
+    "descriptionKo": "전격 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Elec"
+  },
+  {
+    "skillId": "resist_fire",
+    "labelKo": "화염 내성",
+    "descriptionKo": "화염 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Fire"
+  },
+  {
+    "skillId": "resist_ice",
+    "labelKo": "빙결 내성",
+    "descriptionKo": "빙결 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Ice"
+  },
+  {
+    "skillId": "resist_nuke",
+    "labelKo": "핵열 내성",
+    "descriptionKo": "핵열 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Nuke"
+  },
+  {
+    "skillId": "resist_phys",
+    "labelKo": "물리 내성",
+    "descriptionKo": "물리 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Phys"
+  },
+  {
+    "skillId": "resist_curse",
+    "labelKo": "주원 내성",
+    "descriptionKo": "주원 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Curse"
+  },
+  {
+    "skillId": "absorb_bless",
+    "labelKo": "축복 흡수",
+    "descriptionKo": "축복 속성 공격을 흡수한다",
+    "source": "rule",
+    "sourceNameEn": "Absorb Bless"
+  },
+  {
+    "skillId": "absorb_curse",
+    "labelKo": "주원 흡수",
+    "descriptionKo": "주원 속성 공격을 흡수한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 20.8125
+  },
+  {
+    "skillId": "absorb_fire",
+    "labelKo": "화염 흡수",
+    "descriptionKo": "화염 속성 공격을 흡수한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 145.9375
+  },
+  {
+    "skillId": "absorb_ice",
+    "labelKo": "빙결 흡수",
+    "descriptionKo": "빙결 속성 공격을 흡수한다",
+    "source": "rule",
+    "sourceNameEn": "Absorb Ice"
+  },
+  {
+    "skillId": "absorb_nuke",
+    "labelKo": "핵열 흡수",
+    "descriptionKo": "핵열 속성 공격을 흡수한다",
+    "source": "rule",
+    "sourceNameEn": "Absorb Nuke"
+  },
+  {
+    "skillId": "absorb_phys",
+    "labelKo": "물리 흡수",
+    "descriptionKo": "물리 속성 공격을 흡수한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 59.5625
+  },
+  {
+    "skillId": "absorb_psy",
+    "labelKo": "염동 흡수",
+    "descriptionKo": "염동 속성 공격을 흡수한다",
+    "source": "rule",
+    "sourceNameEn": "Absorb Psy"
+  },
+  {
+    "skillId": "absorb_wind",
+    "labelKo": "질풍 흡수",
+    "descriptionKo": "질풍 속성 공격을 흡수한다",
+    "source": "rule",
+    "sourceNameEn": "Absorb Wind"
+  },
+  {
+    "skillId": "abysmal_surge",
+    "labelKo": "나락의 파동",
+    "descriptionKo": "적 전체에 중간 확률로 절망 부여",
+    "source": "rule",
+    "sourceNameEn": "Abysmal Surge",
+    "ruleExampleId": "brain_jack"
+  },
+  {
+    "skillId": "abyssal_eye",
+    "labelKo": "심연의 눈",
+    "descriptionKo": "적 전체에 만능 속성으로 특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Abyssal Eye",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "abyssal_wings",
+    "labelKo": "연옥의 날개",
+    "descriptionKo": "적 전체에 주원 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 93.5625
+  },
+  {
+    "skillId": "adverse_resolve",
+    "labelKo": "역경의 각오",
+    "descriptionKo": "포위당했을 때 크리티컬 공격을 가할 확률이 자동으로 상승",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 5
+  },
+  {
+    "skillId": "agi",
+    "labelKo": "아기",
+    "descriptionKo": "적 1체에게 화염 속성으로 약한 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 38
+  },
+  {
+    "skillId": "agidyne",
+    "labelKo": "아기다인",
+    "descriptionKo": "적 1체에게 화염 속성으로 큰 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 189.0625
+  },
+  {
+    "skillId": "agilao",
+    "labelKo": "아기라오",
+    "descriptionKo": "적 1체에게 화염 속성으로 중간 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 196.4375
+  },
+  {
+    "skillId": "agneyastra",
+    "labelKo": "야그네야스토라",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 1~3번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 129.4375
+  },
+  {
+    "skillId": "ailment_boost",
+    "labelKo": "상태 이상 성공률 UP",
+    "descriptionKo": "상태 이상을 부여할 확률이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 38.0625
+  },
+  {
+    "skillId": "akashic_arts",
+    "labelKo": "아카샤 아츠",
+    "descriptionKo": "적 전체에 물리 속성으로 크리티컬 확률이 높은 특대 대미지를 1~2번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 0.1875
+  },
+  {
+    "skillId": "ali_dance",
+    "labelKo": "얼리 댄스",
+    "descriptionKo": "공격하는 적의 명중률이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 16.4375
+  },
+  {
+    "skillId": "almighty_boost",
+    "labelKo": "만능 부스터",
+    "descriptionKo": "만능 속성 공격력이 자동으로 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 156.3125
+  },
+  {
+    "skillId": "ambient_aid",
+    "labelKo": "우중충한 하늘",
+    "descriptionKo": "눈, 비나 주의보 발령 시 상태 이상 공격의 부여율이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 100
+  },
+  {
+    "skillId": "amrita_drop",
+    "labelKo": "암리타 드롭",
+    "descriptionKo": "아군 한 명의 특수한 종류를 제외한 나머지 상태 이상을 회복한다",
+    "source": "video",
+    "timeSeconds": 67,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "amrita_shower",
+    "labelKo": "암리타 샤워",
+    "descriptionKo": "아군 전체의 특수한 종류를 제외한 나머지 상태 이상을 회복한다",
+    "source": "video",
+    "timeSeconds": 35,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "angelic_grace",
+    "labelKo": "대천사의 가호",
+    "descriptionKo": "화염 · 빙결 · 질풍 · 전격 · 축복 · 주원 · 핵열 · 염동의 회피율이 자동으로 상승한다",
+    "source": "video",
+    "timeSeconds": 56,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "apt_pupil",
+    "labelKo": "어드바이스",
+    "descriptionKo": "크리티컬 공격을 가할 확률이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 61.6875
+  },
+  {
+    "skillId": "arms_master",
+    "labelKo": "무도의 마음가짐",
+    "descriptionKo": "스킬 사용 시의 HP 소비량이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 67.1875
+  },
+  {
+    "skillId": "assault_dive",
+    "labelKo": "어설트 다이브",
+    "descriptionKo": "적 1체에게 물리 속성으로 큰 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Assault Dive",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "atomic_flare",
+    "labelKo": "아토믹 플레어",
+    "descriptionKo": "적 1체에게 핵열 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 88.3125
+  },
+  {
+    "skillId": "attack_master",
+    "labelKo": "공격의 마음가짐",
+    "descriptionKo": "전투 개시 시에 자동으로 타루카쟈가 발동한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 284.0625
+  },
+  {
+    "skillId": "auto_maraku",
+    "labelKo": "마하라쿠카 오토",
+    "descriptionKo": "전투 개시 시에 자동으로 마하라쿠카쟈가 발동한다",
+    "source": "rule",
+    "sourceNameEn": "Auto-Maraku",
+    "ruleExampleId": "auto_mataru"
+  },
+  {
+    "skillId": "auto_masuku",
+    "labelKo": "마하스쿠카 오토",
+    "descriptionKo": "전투 개시 시에 자동으로 마하스쿠카쟈가 발동한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 67.9375
+  },
+  {
+    "skillId": "auto_mataru",
+    "labelKo": "마하타루카 오토",
+    "descriptionKo": "전투 개시 시에 자동으로 마하타루카쟈가 발동한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 26.0625
+  },
+  {
+    "skillId": "ayamur",
+    "labelKo": "마이무르",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 3번 가한다. 명중률이 높다",
+    "source": "video",
+    "timeSeconds": 159,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "bad_beat",
+    "labelKo": "배드 비트",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다. 낮은 확률로 절망 부여",
+    "source": "rule",
+    "sourceNameEn": "Bad Beat",
+    "ruleExampleId": "oni_kagura"
+  },
+  {
+    "skillId": "baisudi",
+    "labelKo": "바이스디",
+    "descriptionKo": "아군 한 명의 화상 · 동결 · 감전 상태를 치료한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 61
+  },
+  {
+    "skillId": "beast_weaver",
+    "labelKo": "스트링 아츠 맹수",
+    "descriptionKo": "적 1체에게 물리 속성으로 초특대 대미지를 입히나 사용 후에 공격력이 저하된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 40.5625
+  },
+  {
+    "skillId": "black_viper",
+    "labelKo": "칠흑의 뱀",
+    "descriptionKo": "적 1체에게 만능 속성으로 특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Black Viper",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "blazing_hell",
+    "labelKo": "대화염",
+    "descriptionKo": "적 전체에 화염 속성으로 특대 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 271.4375
+  },
+  {
+    "skillId": "bless_amp",
+    "labelKo": "축복 하이부스터",
+    "descriptionKo": "축복 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "rule",
+    "sourceNameEn": "Bless Amp",
+    "ruleExampleId": "elec_amp"
+  },
+  {
+    "skillId": "bless_boost",
+    "labelKo": "축복 부스터",
+    "descriptionKo": "축복 속성 공격력이 자동으로 25% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Bless Boost",
+    "ruleExampleId": "elec_boost"
+  },
+  {
+    "skillId": "bloodbath",
+    "labelKo": "피의 축제",
+    "descriptionKo": "적 전체에 물리 속성으로 큰 대미지를 입힌다. 낮은 확률로 공포 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 158.6875
+  },
+  {
+    "skillId": "brain_buster",
+    "labelKo": "브레인 버스터",
+    "descriptionKo": "적 전체에 물리 속성으로 큰 대미지를 입힌다. 낮은 확률로 세뇌 부여",
+    "source": "rule",
+    "sourceNameEn": "Brain Buster",
+    "ruleExampleId": "oni_kagura"
+  },
+  {
+    "skillId": "brain_jack",
+    "labelKo": "브레인 잭",
+    "descriptionKo": "적 전체에 중간 확률로 세뇌 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 289.0625
+  },
+  {
+    "skillId": "brain_shake",
+    "labelKo": "브레인 셰이크",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 중간 확률로 세뇌 부여",
+    "source": "rule",
+    "sourceNameEn": "Brain Shake",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "brainwash_boost",
+    "labelKo": "세뇌율 UP",
+    "descriptionKo": "세뇌 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Brainwash Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "brave_blade",
+    "labelKo": "브레이브 재퍼",
+    "descriptionKo": "적 1체에게 물리 속성으로 초특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 266.6875
+  },
+  {
+    "skillId": "bufu",
+    "labelKo": "부흐",
+    "descriptionKo": "적 1체에게 빙결 속성으로 약한 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 81
+  },
+  {
+    "skillId": "bufudyne",
+    "labelKo": "부흐다인",
+    "descriptionKo": "적 1체에게 빙결 속성으로 큰 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "rule",
+    "sourceNameEn": "Bufudyne",
+    "ruleExampleId": "diamond_dust"
+  },
+  {
+    "skillId": "bufula",
+    "labelKo": "부흐라",
+    "descriptionKo": "적 1체에게 빙결 속성으로 중간 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "rule",
+    "sourceNameEn": "Bufula",
+    "ruleExampleId": "diamond_dust"
+  },
+  {
+    "skillId": "burn_boost",
+    "labelKo": "화상률 UP",
+    "descriptionKo": "화상 부여율이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 308.0625
+  },
+  {
+    "skillId": "cadenza",
+    "labelKo": "카덴차",
+    "descriptionKo": "아군 전체의 명중 · 회피율이 상승하고 HP를 50% 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 174.0625
+  },
+  {
+    "skillId": "charge",
+    "labelKo": "차지",
+    "descriptionKo": "사용 후 물리 공격력이 딱 한 번 2배 이상이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 9.5625
+  },
+  {
+    "skillId": "cleave",
+    "labelKo": "슬래시",
+    "descriptionKo": "적 1체에게 물리 속성으로 약한 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 257.4375
+  },
+  {
+    "skillId": "climate_decorum",
+    "labelKo": "빗속의 노래",
+    "descriptionKo": "눈, 비나 주의보 발령 시 모든 속성의 회피율이 자동으로 2배가 된다",
+    "source": "video",
+    "timeSeconds": 127,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "concentrate",
+    "labelKo": "컨센트레이트",
+    "descriptionKo": "사용 후 마법 공격력이 딱 한 번 2배 이상이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 7.3125
+  },
+  {
+    "skillId": "confuse_boost",
+    "labelKo": "혼란율 UP",
+    "descriptionKo": "혼란 부여 성공률이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Confuse Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "cornered_fang",
+    "labelKo": "궁서아",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 포위당했을 때 위력 상승",
+    "source": "rule",
+    "sourceNameEn": "Cornered Fang",
+    "ruleExampleId": "rising_slash"
+  },
+  {
+    "skillId": "cosmic_flare",
+    "labelKo": "코즈믹 플레어",
+    "descriptionKo": "적 전체에 핵열 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 90.9375
+  },
+  {
+    "skillId": "counter",
+    "labelKo": "카운터",
+    "descriptionKo": "물리 공격을 10% 확률로 자동 반사한다",
+    "source": "rule",
+    "sourceNameEn": "Counter",
+    "ruleExampleId": "counterstrike"
+  },
+  {
+    "skillId": "counterstrike",
+    "labelKo": "헤비 카운터",
+    "descriptionKo": "물리 공격을 15% 확률로 자동 반사한다. 다른 카운터와 효과 누적 없음",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 142.0625
+  },
+  {
+    "skillId": "cross_slash",
+    "labelKo": "십자 베기",
+    "descriptionKo": "적 1체에게 물리 속성으로 큰 대미지를 입힌다. 명중률이 높다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 201.5625
+  },
+  {
+    "skillId": "curse_amp",
+    "labelKo": "주원 하이부스터",
+    "descriptionKo": "주원 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 102.0625
+  },
+  {
+    "skillId": "curse_boost",
+    "labelKo": "주원 부스터",
+    "descriptionKo": "주원 속성 공격력이 자동으로 25% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Curse Boost",
+    "ruleExampleId": "elec_boost"
+  },
+  {
+    "skillId": "dazzler",
+    "labelKo": "현기증",
+    "descriptionKo": "적 1체에게 높은 확률로 현기증 부여",
+    "source": "rule",
+    "sourceNameEn": "Dazzler",
+    "ruleExampleId": "dormina"
+  },
+  {
+    "skillId": "deadly_fury",
+    "labelKo": "사망유희",
+    "descriptionKo": "적 1체에게 물리 속성으로 특대 대미지를 입힌다. 배턴 터치 시에 위력 상승",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 57.8125
+  },
+  {
+    "skillId": "death_scythe",
+    "labelKo": "데스 사이드 컷",
+    "descriptionKo": "적 1체에게 물리 속성으로 특대 대미지를 입힌다. 중간 확률로 공포 부여",
+    "source": "rule",
+    "sourceNameEn": "Death Scythe",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "deathbound",
+    "labelKo": "데스바운드",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 1~2번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Deathbound",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "debilitate",
+    "labelKo": "랜더마이저",
+    "descriptionKo": "적 하나의 공격 · 방어력과 명중 · 회피율이 저하된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 11.9375
+  },
+  {
+    "skillId": "defense_master",
+    "labelKo": "방어의 마음가짐",
+    "descriptionKo": "전투 개시 시에 자동으로 라쿠카쟈가 발동한다",
+    "source": "rule",
+    "sourceNameEn": "Defense Master",
+    "ruleExampleId": "attack_master"
+  },
+  {
+    "skillId": "dekaja",
+    "labelKo": "데카자",
+    "descriptionKo": "적 전체에 걸린 스테이터스 상승을 해제한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 249.6875
+  },
+  {
+    "skillId": "dekunda",
+    "labelKo": "데쿤다",
+    "descriptionKo": "아군 전체에 걸린 스테이터스 저하를 해제한다",
+    "source": "rule",
+    "sourceNameEn": "Dekunda",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "demonic_decree",
+    "labelKo": "악마의 심판",
+    "descriptionKo": "적 하나를 주원 속성으로 공격하고 HP를 1/2로 만든다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 155.8125
+  },
+  {
+    "skillId": "despair_boost",
+    "labelKo": "절망률 UP",
+    "descriptionKo": "절망 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Despair Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "dia",
+    "labelKo": "디아",
+    "descriptionKo": "아군 한 명의 HP를 조금 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 26
+  },
+  {
+    "skillId": "diamond_dust",
+    "labelKo": "다이아몬드 더스트",
+    "descriptionKo": "적 1체에게 빙결 속성으로 특대 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 73.3125
+  },
+  {
+    "skillId": "diarahan",
+    "labelKo": "디아라한",
+    "descriptionKo": "아군 한 명의 HP를 전부 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 56.4375
+  },
+  {
+    "skillId": "diarama",
+    "labelKo": "디아라마",
+    "descriptionKo": "아군 한 명의 HP를 중간 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 216.3125
+  },
+  {
+    "skillId": "die_for_me",
+    "labelKo": "죽어 줄래?",
+    "descriptionKo": "적 전체에 주원 속성의 즉사 효과를 높은 확률로 가한다",
+    "source": "rule",
+    "sourceNameEn": "Die For Me!",
+    "ruleExampleId": "mamudoon"
+  },
+  {
+    "skillId": "divine_grace",
+    "labelKo": "신들의 가호",
+    "descriptionKo": "사용하는 회복 마법의 효과가 자동으로 1.5배가 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 111.0625
+  },
+  {
+    "skillId": "divine_judgement",
+    "labelKo": "신의 심판",
+    "descriptionKo": "적 하나를 축복 속성으로 공격하고 HP를 1/2로 만든다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 157.8125
+  },
+  {
+    "skillId": "dizzy_boost",
+    "labelKo": "현기증률 UP",
+    "descriptionKo": "현기증 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dizzy Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "dodge_bless",
+    "labelKo": "축복 회피",
+    "descriptionKo": "즉사를 제외한 축복 속성에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Bless",
+    "ruleExampleId": "dodge_curse"
+  },
+  {
+    "skillId": "dodge_curse",
+    "labelKo": "주원 회피",
+    "descriptionKo": "즉사를 제외한 주원 속성에 대한 회피율이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 224.9375
+  },
+  {
+    "skillId": "dodge_elec",
+    "labelKo": "전격 회피",
+    "descriptionKo": "전격 속성 공격에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Elec",
+    "ruleExampleId": "dodge_fire"
+  },
+  {
+    "skillId": "dodge_fire",
+    "labelKo": "화염 회피",
+    "descriptionKo": "화염 속성 공격에 대한 회피율이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 226.8125
+  },
+  {
+    "skillId": "dodge_ice",
+    "labelKo": "빙결 회피",
+    "descriptionKo": "빙결 속성 공격에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Ice",
+    "ruleExampleId": "dodge_fire"
+  },
+  {
+    "skillId": "dodge_nuke",
+    "labelKo": "핵열 회피",
+    "descriptionKo": "핵열 속성 공격에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Nuke",
+    "ruleExampleId": "dodge_fire"
+  },
+  {
+    "skillId": "dodge_phys",
+    "labelKo": "물리 회피",
+    "descriptionKo": "물리 속성 공격에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Phys",
+    "ruleExampleId": "dodge_fire"
+  },
+  {
+    "skillId": "dodge_psy",
+    "labelKo": "염동 회피",
+    "descriptionKo": "염동 속성 공격에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Psy",
+    "ruleExampleId": "dodge_fire"
+  },
+  {
+    "skillId": "dodge_wind",
+    "labelKo": "질풍 회피",
+    "descriptionKo": "질풍 속성 공격에 대한 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Dodge Wind",
+    "ruleExampleId": "dodge_fire"
+  },
+  {
+    "skillId": "door_of_hades",
+    "labelKo": "저승의 문",
+    "descriptionKo": "적 전체에 만능 속성으로 큰 대미지를 입히고 중간 확률로 즉사 효과를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 50.9375
+  },
+  {
+    "skillId": "dormin_rush",
+    "labelKo": "도르민 러시",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다. 낮은 확률로 수면 부여",
+    "source": "rule",
+    "sourceNameEn": "Dormin Rush",
+    "ruleExampleId": "oni_kagura"
+  },
+  {
+    "skillId": "dormina",
+    "labelKo": "도르미나",
+    "descriptionKo": "적 1체에게 높은 확률로 수면 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 215.0625
+  },
+  {
+    "skillId": "double_fangs",
+    "labelKo": "이연아",
+    "descriptionKo": "적 1체에게 물리 속성으로 약한 대미지를 2번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Double Fangs",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "double_shot",
+    "labelKo": "더블 슛",
+    "descriptionKo": "적 1체에게 총격 속성으로 약한 대미지를 2번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Double Shot",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "dream_needle",
+    "labelKo": "몽견침",
+    "descriptionKo": "적 1체에게 총격 속성으로 약한 대미지를 입힌다. 중간 확률로 수면 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 254.1875
+  },
+  {
+    "skillId": "eiga",
+    "labelKo": "에이가",
+    "descriptionKo": "적 1체에게 주원 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Eiga",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "eigaon",
+    "labelKo": "에이가온",
+    "descriptionKo": "적 1체에게 주원 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 172.0625
+  },
+  {
+    "skillId": "eiha",
+    "labelKo": "에이하",
+    "descriptionKo": "적 1체에게 주원 속성으로 약한 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 243.9375
+  },
+  {
+    "skillId": "elec_amp",
+    "labelKo": "전격 하이부스터",
+    "descriptionKo": "전격 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 42.3125
+  },
+  {
+    "skillId": "elec_boost",
+    "labelKo": "전격 부스터",
+    "descriptionKo": "전격 속성 공격력이 자동으로 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 40.9375
+  },
+  {
+    "skillId": "elec_break",
+    "labelKo": "전격 가드킬",
+    "descriptionKo": "적 전체의 전격 내성을 해제한다. 방전의 벽은 해제되지 않는다",
+    "source": "rule",
+    "sourceNameEn": "Elec Break",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "elec_wall",
+    "labelKo": "방전의 벽",
+    "descriptionKo": "3턴 동안 아군 한 명에게 전격 내성을 부여한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 183.5625
+  },
+  {
+    "skillId": "endure",
+    "labelKo": "이 악물기",
+    "descriptionKo": "HP가 0이 되었을 때 자동으로 딱 한 번 HP 1로 복귀한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 185.6875
+  },
+  {
+    "skillId": "enduring_soul",
+    "labelKo": "불굴의 투지",
+    "descriptionKo": "HP가 0이 되었을 때 자동으로 딱 한 번 최대 HP로 복귀한다",
+    "source": "video",
+    "timeSeconds": 46,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "energy_drop",
+    "labelKo": "에너지 드롭",
+    "descriptionKo": "아군 한 명의 혼란 · 공포 · 절망 · 격노 · 세뇌 상태를 치료한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 50
+  },
+  {
+    "skillId": "energy_shower",
+    "labelKo": "에너지 샤워",
+    "descriptionKo": "아군 전체의 혼란 · 공포 · 절망 · 격노 · 세뇌 상태를 치료한다",
+    "source": "video",
+    "timeSeconds": 23,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "evade_bless",
+    "labelKo": "극 축복 회피",
+    "descriptionKo": "즉사를 제외한 축복 속성에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Bless",
+    "ruleExampleId": "dodge_curse",
+    "additionalExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_curse",
+    "labelKo": "극 주원 회피",
+    "descriptionKo": "즉사를 제외한 주원 속성에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Curse",
+    "ruleExampleId": "dodge_curse",
+    "additionalExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_elec",
+    "labelKo": "극 전격 회피",
+    "descriptionKo": "전격 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Elec",
+    "ruleExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_fire",
+    "labelKo": "극 화염 회피",
+    "descriptionKo": "화염 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Fire",
+    "ruleExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_ice",
+    "labelKo": "극 빙결 회피",
+    "descriptionKo": "빙결 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Ice",
+    "ruleExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_nuke",
+    "labelKo": "극 핵열 회피",
+    "descriptionKo": "핵열 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 45.0625
+  },
+  {
+    "skillId": "evade_phys",
+    "labelKo": "극 물리 회피",
+    "descriptionKo": "물리 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Phys",
+    "ruleExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_psy",
+    "labelKo": "극 염동 회피",
+    "descriptionKo": "염동 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Psy",
+    "ruleExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evade_wind",
+    "labelKo": "극 질풍 회피",
+    "descriptionKo": "질풍 속성 공격에 대한 회피율이 대폭 상승한다. 다른 회피 스킬과 누적 없음",
+    "source": "rule",
+    "sourceNameEn": "Evade Wind",
+    "ruleExampleId": "evade_nuke"
+  },
+  {
+    "skillId": "evil_smile",
+    "labelKo": "데빌 스마일",
+    "descriptionKo": "적 전체에 중간 확률로 공포 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 164.6875
+  },
+  {
+    "skillId": "evil_touch",
+    "labelKo": "데빌 터치",
+    "descriptionKo": "적 1체에게 높은 확률로 공포 부여",
+    "source": "rule",
+    "sourceNameEn": "Evil Touch",
+    "ruleExampleId": "dormina"
+  },
+  {
+    "skillId": "fast_heal",
+    "labelKo": "급속 회복",
+    "descriptionKo": "상태 이상 회복에 필요한 턴 수가 자동으로 반감된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 69.3125
+  },
+  {
+    "skillId": "fear_boost",
+    "labelKo": "공포율 UP",
+    "descriptionKo": "공포 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Fear Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "fire_amp",
+    "labelKo": "화염 하이부스터",
+    "descriptionKo": "화염 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 277.5625
+  },
+  {
+    "skillId": "fire_boost",
+    "labelKo": "화염 부스터",
+    "descriptionKo": "화염 속성 공격력이 자동으로 25% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Fire Boost",
+    "ruleExampleId": "elec_boost"
+  },
+  {
+    "skillId": "fire_break",
+    "labelKo": "화염 가드킬",
+    "descriptionKo": "적 전체의 화염 내성을 해제한다. 방염의 벽은 해제되지 않는다",
+    "source": "rule",
+    "sourceNameEn": "Fire Break",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "fire_wall",
+    "labelKo": "방염의 벽",
+    "descriptionKo": "3턴 동안 아군 한 명에게 화염 내성을 부여한다",
+    "source": "rule",
+    "sourceNameEn": "Fire Wall",
+    "ruleExampleId": "elec_wall"
+  },
+  {
+    "skillId": "firm_stance",
+    "labelKo": "인왕 자세",
+    "descriptionKo": "자동으로 적의 공격을 반드시 받게 되지만 대미지는 절반이 된다",
+    "source": "video",
+    "timeSeconds": 110,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "flash_bomb",
+    "labelKo": "플래시 봄",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다. 낮은 확률로 현기증 부여",
+    "source": "rule",
+    "sourceNameEn": "Flash Bomb",
+    "ruleExampleId": "oni_kagura"
+  },
+  {
+    "skillId": "forget_boost",
+    "labelKo": "망각률 UP",
+    "descriptionKo": "망각 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Forget Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "fortified_moxy",
+    "labelKo": "하이 볼티지",
+    "descriptionKo": "찬스 인카운트 시에 크리티컬 공격을 가할 확률이 자동으로 상승",
+    "source": "video",
+    "timeSeconds": 21,
+    "videoFile": "2026-12-30 19-32-35.mp4"
+  },
+  {
+    "skillId": "fortify_spirit",
+    "labelKo": "정신 내성",
+    "descriptionKo": "모든 상태 이상에 잘 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Fortify Spirit"
+  },
+  {
+    "skillId": "foul_breath",
+    "labelKo": "무거운 한숨",
+    "descriptionKo": "적 하나를 상태 이상에 걸리기 쉽게 만든다",
+    "source": "video",
+    "timeSeconds": 77,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "freeze_boost",
+    "labelKo": "동결률 UP",
+    "descriptionKo": "동결 부여율이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 82.4375
+  },
+  {
+    "skillId": "frei",
+    "labelKo": "프레이",
+    "descriptionKo": "적 1체에게 핵열 속성으로 약한 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 222.8125
+  },
+  {
+    "skillId": "freidyne",
+    "labelKo": "프레이다인",
+    "descriptionKo": "적 1체에게 핵열 속성으로 큰 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Freidyne",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "freila",
+    "labelKo": "프레이라",
+    "descriptionKo": "적 1체에게 핵열 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Freila",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "garu",
+    "labelKo": "갈",
+    "descriptionKo": "적 1체에게 질풍 속성으로 약한 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 211.4375
+  },
+  {
+    "skillId": "garudyne",
+    "labelKo": "갈다인",
+    "descriptionKo": "적 1체에게 질풍 속성으로 큰 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Garudyne",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "garula",
+    "labelKo": "갈라",
+    "descriptionKo": "적 1체에게 질풍 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Garula",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "gatling_blows",
+    "labelKo": "개틀링 블로",
+    "descriptionKo": "적 1체에게 물리 속성으로 약한 대미지를 3~4번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Gatling Blows",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "ghastly_wail",
+    "labelKo": "망자의 탄식",
+    "descriptionKo": "공포 상태인 적에게 즉사 효과를 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 83.0625
+  },
+  {
+    "skillId": "giant_slice",
+    "labelKo": "대절단",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 배턴 터치 시에 위력 상승",
+    "source": "rule",
+    "sourceNameEn": "Giant Slice",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "gigantomachia",
+    "labelKo": "기간토마키아",
+    "descriptionKo": "적 전체에 물리 속성으로 초특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 281.4375
+  },
+  {
+    "skillId": "god_s_hand",
+    "labelKo": "갓 핸드",
+    "descriptionKo": "적 1체에게 물리 속성으로 초특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 63.6875
+  },
+  {
+    "skillId": "growth_1",
+    "labelKo": "로우 그로우",
+    "descriptionKo": "전투에 참가하지 않아도 경험치를 1/4 획득한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 90
+  },
+  {
+    "skillId": "growth_2",
+    "labelKo": "미들 그로우",
+    "descriptionKo": "전투에 참가하지 않아도 경험치를 1/2 획득한다",
+    "source": "video",
+    "timeSeconds": 18,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "growth_3",
+    "labelKo": "하이 그로우",
+    "descriptionKo": "전투에 참가하지 않아도 동일한 경험치를 획득한다",
+    "source": "video",
+    "timeSeconds": 39,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "gun_amp",
+    "labelKo": "총격 하이부스터",
+    "descriptionKo": "총격 속성의 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 57.8125
+  },
+  {
+    "skillId": "gun_boost",
+    "labelKo": "총격 부스터",
+    "descriptionKo": "총격 속성의 공격력이 자동으로 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 54.1875
+  },
+  {
+    "skillId": "hama",
+    "labelKo": "하마",
+    "descriptionKo": "적 1체에게 축복 속성의 즉사 효과를 낮은 확률로 가한다",
+    "source": "rule",
+    "sourceNameEn": "Hama",
+    "ruleExampleId": "hamaon"
+  },
+  {
+    "skillId": "hama_boost",
+    "labelKo": "하마 성공률 UP",
+    "descriptionKo": "하마계 스킬의 성공률이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Hama Boost",
+    "ruleExampleId": "mudo_boost"
+  },
+  {
+    "skillId": "hamaon",
+    "labelKo": "하마온",
+    "descriptionKo": "적 1체에게 축복 속성의 즉사 효과를 중간 확률로 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 52.4375
+  },
+  {
+    "skillId": "hassou_tobi",
+    "labelKo": "팔척뛰기",
+    "descriptionKo": "적 전체에 물리 속성으로 약한 대미지를 8번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Hassou Tobi",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "headbutt",
+    "labelKo": "박치기",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 중간 확률로 망각 부여",
+    "source": "rule",
+    "sourceNameEn": "Headbutt",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "heat_riser",
+    "labelKo": "히트라이저",
+    "descriptionKo": "아군 한 명의 공격 · 방어력과 명중 · 회피율이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 143.8125
+  },
+  {
+    "skillId": "heat_up",
+    "labelKo": "히트 업",
+    "descriptionKo": "찬스 인카운트 시 행동 순서가 되었을 때 HP가 5% · SP가 10 회복된다",
+    "source": "video",
+    "timeSeconds": 10,
+    "videoFile": "2026-12-30 19-32-35.mp4"
+  },
+  {
+    "skillId": "heat_wave",
+    "labelKo": "히트 웨이브",
+    "descriptionKo": "적 전체에 물리 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 149.0625
+  },
+  {
+    "skillId": "high_counter",
+    "labelKo": "하이퍼 카운터",
+    "descriptionKo": "물리 공격을 20% 확률로 자동 반사한다. 다른 카운터와 효과 누적 없음",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 70.8125
+  },
+  {
+    "skillId": "holy_benevolence",
+    "labelKo": "성모의 자애",
+    "descriptionKo": "아군 전체의 전투 불능 상태를 HP 최대로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 133.8125
+  },
+  {
+    "skillId": "holy_embrace",
+    "labelKo": "성모의 포옹",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 HP를 25% 자동으로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 139.6875
+  },
+  {
+    "skillId": "holy_whisper",
+    "labelKo": "성모의 속삭임",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 HP를 15% · SP를 15 자동으로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 142.1875
+  },
+  {
+    "skillId": "hysterical_slap",
+    "labelKo": "히스테리 싸대기",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 중간 확률로 격노 부여",
+    "source": "rule",
+    "sourceNameEn": "Hysterical Slap",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "ice_age",
+    "labelKo": "대빙하기",
+    "descriptionKo": "적 전체에 빙결 속성으로 특대 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 69.8125
+  },
+  {
+    "skillId": "ice_amp",
+    "labelKo": "빙결 하이부스터",
+    "descriptionKo": "빙결 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 87.9375
+  },
+  {
+    "skillId": "ice_boost",
+    "labelKo": "빙결 부스터",
+    "descriptionKo": "빙결 속성의 공격력이 자동으로 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 84.8125
+  },
+  {
+    "skillId": "ice_break",
+    "labelKo": "빙결 가드킬",
+    "descriptionKo": "적 전체의 빙결 내성을 해제한다. 방빙의 벽은 해제되지 않는다",
+    "source": "rule",
+    "sourceNameEn": "Ice Break",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "ice_wall",
+    "labelKo": "방빙의 벽",
+    "descriptionKo": "3턴 동안 아군 한 명에게 빙결 내성을 부여한다",
+    "source": "rule",
+    "sourceNameEn": "Ice Wall",
+    "ruleExampleId": "elec_wall"
+  },
+  {
+    "skillId": "inferno",
+    "labelKo": "인페르노",
+    "descriptionKo": "적 1체에게 화염 속성으로 특대 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 25.4375
+  },
+  {
+    "skillId": "insta_heal",
+    "labelKo": "순간 회복",
+    "descriptionKo": "상태 이상 회복에 필요한 턴 수가 1턴이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 131.8125
+  },
+  {
+    "skillId": "invigorate_1",
+    "labelKo": "기공 소",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 자동으로 SP가 3 회복한다",
+    "source": "rule",
+    "sourceNameEn": "Invigorate 1",
+    "ruleExampleId": "invigorate_2"
+  },
+  {
+    "skillId": "invigorate_2",
+    "labelKo": "기공 중",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 자동으로 SP가 5 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 72.5625
+  },
+  {
+    "skillId": "invigorate_3",
+    "labelKo": "기공 대",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 자동으로 SP가 7 회복한다",
+    "source": "rule",
+    "sourceNameEn": "Invigorate 3",
+    "ruleExampleId": "invigorate_2"
+  },
+  {
+    "skillId": "kill_rush",
+    "labelKo": "킬 러시",
+    "descriptionKo": "적 1체에게 물리 속성으로 약한 대미지를 1~3번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Kill Rush",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "kouga",
+    "labelKo": "코우가",
+    "descriptionKo": "적 1체에게 축복 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Kouga",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "kougaon",
+    "labelKo": "코우가온",
+    "descriptionKo": "적 1체에게 축복 속성으로 큰 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Kougaon",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "kouha",
+    "labelKo": "코우하",
+    "descriptionKo": "적 1체에게 축복 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Kouha",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "last_stand",
+    "labelKo": "배수의 진",
+    "descriptionKo": "포위당했을 때 만능 속성을 제외한 나머지 공격의 명중률이 대폭 저하",
+    "source": "video",
+    "timeSeconds": 106,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "life_aid",
+    "labelKo": "승리의 숨결",
+    "descriptionKo": "전투 승리 후에 자신의 HP · SP가 8% 회복된다",
+    "source": "video",
+    "timeSeconds": 43,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "life_drain",
+    "labelKo": "흡혈",
+    "descriptionKo": "적의 HP를 빨아들여 자신의 HP로 삼는다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 100.5625
+  },
+  {
+    "skillId": "lucky_punch",
+    "labelKo": "럭키 펀치",
+    "descriptionKo": "적 1체에게 물리 속성으로 크리티컬 확률이 높은 극소 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 241.4375
+  },
+  {
+    "skillId": "lullaby",
+    "labelKo": "슬립 송",
+    "descriptionKo": "적 전체에 중간 확률로 수면 부여",
+    "source": "rule",
+    "sourceNameEn": "Lullaby",
+    "ruleExampleId": "brain_jack"
+  },
+  {
+    "skillId": "lunge",
+    "labelKo": "돌격",
+    "descriptionKo": "적 1체에게 물리 속성으로 약한 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 53
+  },
+  {
+    "skillId": "mabaisudi",
+    "labelKo": "마하바이스디",
+    "descriptionKo": "아군 전체의 화상 · 동결 · 감전 상태를 치료한다",
+    "source": "video",
+    "timeSeconds": 15,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "mabufu",
+    "labelKo": "마하부흐",
+    "descriptionKo": "적 전체에 빙결 속성으로 약한 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "rule",
+    "sourceNameEn": "Mabufu",
+    "ruleExampleId": "diamond_dust"
+  },
+  {
+    "skillId": "mabufudyne",
+    "labelKo": "마하부흐다인",
+    "descriptionKo": "적 전체에 빙결 속성으로 큰 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 99.6875
+  },
+  {
+    "skillId": "mabufula",
+    "labelKo": "마하부흐라",
+    "descriptionKo": "적 전체에 빙결 속성으로 중간 대미지를 입힌다. 드물게 적을 동결시킨다",
+    "source": "rule",
+    "sourceNameEn": "Mabufula",
+    "ruleExampleId": "diamond_dust"
+  },
+  {
+    "skillId": "maeiga",
+    "labelKo": "마하에이가",
+    "descriptionKo": "적 전체에 주원 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Maeiga",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "maeigaon",
+    "labelKo": "마하에이가온",
+    "descriptionKo": "적 전체에 주원 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 131.1875
+  },
+  {
+    "skillId": "maeiha",
+    "labelKo": "마하에이하",
+    "descriptionKo": "적 전체에 주원 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Maeiha",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "mafrei",
+    "labelKo": "마하프레이",
+    "descriptionKo": "적 전체에 핵열 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Mafrei",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "mafreidyne",
+    "labelKo": "마하프레이다인",
+    "descriptionKo": "적 전체에 핵열 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 134.5625
+  },
+  {
+    "skillId": "mafreila",
+    "labelKo": "마하프레이라",
+    "descriptionKo": "적 전체에 핵열 속성으로 중간 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 300.8125
+  },
+  {
+    "skillId": "magaru",
+    "labelKo": "마하갈",
+    "descriptionKo": "적 전체에 질풍 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Magaru",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "magarudyne",
+    "labelKo": "마하갈다인",
+    "descriptionKo": "적 전체에 질풍 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 127.8125
+  },
+  {
+    "skillId": "magarula",
+    "labelKo": "마하갈라",
+    "descriptionKo": "적 전체에 질풍 속성으로 중간 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 117.5625
+  },
+  {
+    "skillId": "magatsu_mandala",
+    "labelKo": "마가츠만다라",
+    "descriptionKo": "적 전체에 주원 속성으로 큰 대미지를 입히고 확률에 따라 혼란 · 공포 · 절망 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 76.5625
+  },
+  {
+    "skillId": "mahama",
+    "labelKo": "마한마",
+    "descriptionKo": "적 전체에 축복 속성의 즉사 효과를 낮은 확률로 가한다",
+    "source": "rule",
+    "sourceNameEn": "Mahama",
+    "ruleExampleId": "mamudo"
+  },
+  {
+    "skillId": "mahamaon",
+    "labelKo": "마한마온",
+    "descriptionKo": "적 전체에 축복 속성의 즉사 효과를 중간 확률로 가한다",
+    "source": "rule",
+    "sourceNameEn": "Mahamaon",
+    "ruleExampleId": "mamudoon"
+  },
+  {
+    "skillId": "makajam",
+    "labelKo": "마카쟈마",
+    "descriptionKo": "적 1체에게 높은 확률로 망각 부여",
+    "source": "rule",
+    "sourceNameEn": "Makajam",
+    "ruleExampleId": "dormina"
+  },
+  {
+    "skillId": "makajamaon",
+    "labelKo": "마카쟈마온",
+    "descriptionKo": "적 전체에 중간 확률로 망각 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 306.5625
+  },
+  {
+    "skillId": "makara_break",
+    "labelKo": "마카라 브레이크",
+    "descriptionKo": "적 전체에 걸린 마카라칸 효과를 해제한다",
+    "source": "rule",
+    "sourceNameEn": "Makara Break",
+    "ruleExampleId": "tetra_break"
+  },
+  {
+    "skillId": "makarakarn",
+    "labelKo": "마카라칸",
+    "descriptionKo": "아군 한 명에게 마법 공격을 1번 반사하는 배리어를 친다",
+    "source": "video",
+    "timeSeconds": 3,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "makouga",
+    "labelKo": "마하코우가",
+    "descriptionKo": "적 전체에 축복 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Makouga",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "makougaon",
+    "labelKo": "마하코우가온",
+    "descriptionKo": "적 전체에 축복 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 132.9375
+  },
+  {
+    "skillId": "makouha",
+    "labelKo": "마하코우하",
+    "descriptionKo": "적 전체에 축복 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Makouha",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "mamudo",
+    "labelKo": "마하무드",
+    "descriptionKo": "적 전체에 주원 속성의 즉사 효과를 낮은 확률로 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 115.5625
+  },
+  {
+    "skillId": "mamudoon",
+    "labelKo": "마하무드온",
+    "descriptionKo": "적 전체에 주원 속성의 즉사 효과를 중간 확률로 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 2.3125
+  },
+  {
+    "skillId": "mapsi",
+    "labelKo": "마하사이",
+    "descriptionKo": "적 전체에 염동 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Mapsi",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "mapsio",
+    "labelKo": "마하사이오",
+    "descriptionKo": "적 전체에 염동 속성으로 중간 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 94.5625
+  },
+  {
+    "skillId": "mapsiodyne",
+    "labelKo": "마하사이다인",
+    "descriptionKo": "적 전체에 염동 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 136.9375
+  },
+  {
+    "skillId": "maragi",
+    "labelKo": "마하라기",
+    "descriptionKo": "적 전체에 화염 속성으로 약한 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 232.4375
+  },
+  {
+    "skillId": "maragidyne",
+    "labelKo": "마하라기다인",
+    "descriptionKo": "적 전체에 화염 속성으로 큰 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 123.3125
+  },
+  {
+    "skillId": "maragion",
+    "labelKo": "마하라기온",
+    "descriptionKo": "적 전체에 화염 속성으로 중간 대미지를 입힌다. 드물게 적에게 화상",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 177.1875
+  },
+  {
+    "skillId": "marakukaja",
+    "labelKo": "마하라쿠카쟈",
+    "descriptionKo": "3턴 동안 아군 전체의 방어력이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Marakukaja",
+    "ruleExampleId": "rakukaja"
+  },
+  {
+    "skillId": "marakunda",
+    "labelKo": "마하라쿤다",
+    "descriptionKo": "3턴 동안 적 전체의 방어력이 저하한다",
+    "source": "rule",
+    "sourceNameEn": "Marakunda",
+    "ruleExampleId": "rakunda"
+  },
+  {
+    "skillId": "marin_karin",
+    "labelKo": "마린카린",
+    "descriptionKo": "적 1체에게 높은 확률로 세뇌 부여",
+    "source": "rule",
+    "sourceNameEn": "Marin Karin",
+    "ruleExampleId": "dormina"
+  },
+  {
+    "skillId": "masukukaja",
+    "labelKo": "마하스쿠카쟈",
+    "descriptionKo": "3턴 동안 아군 전체의 명중 · 회피율이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Masukukaja",
+    "ruleExampleId": "sukukaja"
+  },
+  {
+    "skillId": "masukunda",
+    "labelKo": "마하스쿤다",
+    "descriptionKo": "3턴 동안 적 전체의 명중 · 회피율이 저하한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 106.6875
+  },
+  {
+    "skillId": "matarukaja",
+    "labelKo": "마하타루카쟈",
+    "descriptionKo": "3턴 동안 아군 전체의 공격력이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 151.5625
+  },
+  {
+    "skillId": "matarunda",
+    "labelKo": "마하타룬다",
+    "descriptionKo": "3턴 동안 적 전체의 공격력이 저하한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 179.0625
+  },
+  {
+    "skillId": "mazio",
+    "labelKo": "마하지오",
+    "descriptionKo": "적 전체에 전격 속성으로 약한 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "rule",
+    "sourceNameEn": "Mazio",
+    "ruleExampleId": "zionga"
+  },
+  {
+    "skillId": "maziodyne",
+    "labelKo": "마하지오다인",
+    "descriptionKo": "적 전체에 전격 속성으로 큰 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 129.8125
+  },
+  {
+    "skillId": "mazionga",
+    "labelKo": "마하지온가",
+    "descriptionKo": "적 전체에 전격 속성으로 중간 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 302.0625
+  },
+  {
+    "skillId": "me_patra",
+    "labelKo": "메파트라",
+    "descriptionKo": "아군 전체의 현기증 · 망각 · 수면 · 공복 상태를 치료한다",
+    "source": "video",
+    "timeSeconds": 29,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "media",
+    "labelKo": "메디아",
+    "descriptionKo": "아군 전체의 HP를 조금 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 213.3125
+  },
+  {
+    "skillId": "mediarahan",
+    "labelKo": "메디아라한",
+    "descriptionKo": "아군 전체의 HP를 전부 회복한다",
+    "source": "rule",
+    "sourceNameEn": "Mediarahan",
+    "ruleExampleId": "diarahan"
+  },
+  {
+    "skillId": "mediarama",
+    "labelKo": "메디라마",
+    "descriptionKo": "아군 전체의 HP를 중간 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 107.9375
+  },
+  {
+    "skillId": "megaton_raid",
+    "labelKo": "메가톤 레이드",
+    "descriptionKo": "적 1체에게 물리 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 6.8125
+  },
+  {
+    "skillId": "megido",
+    "labelKo": "메기도",
+    "descriptionKo": "적 전체에 만능 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Megido",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "megidola",
+    "labelKo": "메기도라",
+    "descriptionKo": "적 전체에 만능 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 80.0625
+  },
+  {
+    "skillId": "megidolaon",
+    "labelKo": "메기도라온",
+    "descriptionKo": "적 전체에 만능 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 33.4375
+  },
+  {
+    "skillId": "memory_blow",
+    "labelKo": "망살 러시",
+    "descriptionKo": "적 전체에 물리 속성으로 약한 대미지를 입힌다. 낮은 확률로 망각 부여",
+    "source": "rule",
+    "sourceNameEn": "Memory Blow",
+    "ruleExampleId": "oni_kagura"
+  },
+  {
+    "skillId": "mind_slice",
+    "labelKo": "마인드 슬라이스",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다. 낮은 확률로 혼란 부여",
+    "source": "rule",
+    "sourceNameEn": "Mind Slice",
+    "ruleExampleId": "oni_kagura"
+  },
+  {
+    "skillId": "miracle_punch",
+    "labelKo": "미라클 펀치",
+    "descriptionKo": "적 1체에게 물리 속성으로 크리티컬 확률이 높은 중간 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 103.5625
+  },
+  {
+    "skillId": "morning_star",
+    "labelKo": "새벽의 명성",
+    "descriptionKo": "적 전체에 만능 속성으로 특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Morning Star",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "mudo",
+    "labelKo": "무드",
+    "descriptionKo": "적 1체에게 주원 속성의 즉사 효과를 낮은 확률로 가한다",
+    "source": "rule",
+    "sourceNameEn": "Mudo",
+    "ruleExampleId": "mamudo"
+  },
+  {
+    "skillId": "mudo_boost",
+    "labelKo": "무드 성공률 UP",
+    "descriptionKo": "무드계 스킬의 성공률이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 56.6875
+  },
+  {
+    "skillId": "mudoon",
+    "labelKo": "무드온",
+    "descriptionKo": "적 1체에게 주원 속성의 즉사 효과를 중간 확률로 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 299.0625
+  },
+  {
+    "skillId": "myriad_slashes",
+    "labelKo": "찰나 장대비 베기",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 2~3번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 99.3125
+  },
+  {
+    "skillId": "myriad_truths",
+    "labelKo": "기만의 진언",
+    "descriptionKo": "적 전체에 만능 속성으로 큰 대미지를 3번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 163.4375
+  },
+  {
+    "skillId": "negative_pile",
+    "labelKo": "네거티브 파일",
+    "descriptionKo": "적 1체에게 물리 속성으로 큰 대미지를 입힌다. 중간 확률로 절망 부여",
+    "source": "rule",
+    "sourceNameEn": "Negative Pile",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "neo_cadenza",
+    "labelKo": "네오 카덴차",
+    "descriptionKo": "아군 전체의 공격 · 방어력과 명중 · 회피율이 상승하고 HP를 50% 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 4.5625
+  },
+  {
+    "skillId": "nocturnal_flash",
+    "labelKo": "암야의 섬광",
+    "descriptionKo": "적 전체에 중간 확률로 현기증 부여",
+    "source": "rule",
+    "sourceNameEn": "Nocturnal Flash",
+    "ruleExampleId": "brain_jack"
+  },
+  {
+    "skillId": "nuke_amp",
+    "labelKo": "핵열 하이부스터",
+    "descriptionKo": "핵열 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 68.3125
+  },
+  {
+    "skillId": "nuke_boost",
+    "labelKo": "핵열 부스터",
+    "descriptionKo": "핵열 속성 공격력이 자동으로 25% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Nuke Boost",
+    "ruleExampleId": "elec_boost"
+  },
+  {
+    "skillId": "nuke_break",
+    "labelKo": "핵열 가드킬",
+    "descriptionKo": "적 전체의 핵열 내성을 해제한다",
+    "source": "rule",
+    "sourceNameEn": "Nuke Break",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "null_bless",
+    "labelKo": "축복 무효",
+    "descriptionKo": "축복 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Bless"
+  },
+  {
+    "skillId": "null_brainwash",
+    "labelKo": "세뇌 무효",
+    "descriptionKo": "세뇌에 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Null Brainwash"
+  },
+  {
+    "skillId": "null_confuse",
+    "labelKo": "혼란 무효",
+    "descriptionKo": "혼란에 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Null Confuse"
+  },
+  {
+    "skillId": "null_curse",
+    "labelKo": "주원 무효",
+    "descriptionKo": "주원 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Curse"
+  },
+  {
+    "skillId": "null_dizzy",
+    "labelKo": "현기증 무효",
+    "descriptionKo": "현기증에 걸리지 않게 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 169.3125
+  },
+  {
+    "skillId": "null_elec",
+    "labelKo": "전격 무효",
+    "descriptionKo": "전격 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Elec"
+  },
+  {
+    "skillId": "null_fire",
+    "labelKo": "화염 무효",
+    "descriptionKo": "화염 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Fire"
+  },
+  {
+    "skillId": "null_forget",
+    "labelKo": "망각 무효",
+    "descriptionKo": "망각에 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Null Forget"
+  },
+  {
+    "skillId": "null_ice",
+    "labelKo": "빙결 무효",
+    "descriptionKo": "빙결 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Ice"
+  },
+  {
+    "skillId": "null_nuke",
+    "labelKo": "핵열 무효",
+    "descriptionKo": "핵열 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Nuke"
+  },
+  {
+    "skillId": "null_phys",
+    "labelKo": "물리 무효",
+    "descriptionKo": "물리 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Phys"
+  },
+  {
+    "skillId": "null_rage",
+    "labelKo": "격노 무효",
+    "descriptionKo": "격노에 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Null Rage"
+  },
+  {
+    "skillId": "null_sleep",
+    "labelKo": "수면 무효",
+    "descriptionKo": "수면에 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Null Sleep"
+  },
+  {
+    "skillId": "null_wind",
+    "labelKo": "질풍 무효",
+    "descriptionKo": "질풍 속성 공격을 무효화한다",
+    "source": "rule",
+    "sourceNameEn": "Null Wind"
+  },
+  {
+    "skillId": "ominous_words",
+    "labelKo": "불길한 말",
+    "descriptionKo": "적 1체에게 높은 확률로 절망 부여",
+    "source": "rule",
+    "sourceNameEn": "Ominous Words",
+    "ruleExampleId": "dormina"
+  },
+  {
+    "skillId": "one_shot_kill",
+    "labelKo": "원 샷 킬",
+    "descriptionKo": "적 1체에게 총격 속성으로 크리티컬 확률이 높은 특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "One-shot Kill",
+    "ruleExampleId": "miracle_punch"
+  },
+  {
+    "skillId": "oni_kagura",
+    "labelKo": "귀신락",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다. 낮은 확률로 격노 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 139.3125
+  },
+  {
+    "skillId": "oratorio",
+    "labelKo": "오라토리오",
+    "descriptionKo": "아군 전체의 HP를 전부 회복하고 스테이터스 저하를 해제한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 122.0625
+  },
+  {
+    "skillId": "panta_rhei",
+    "labelKo": "만물유전",
+    "descriptionKo": "적 1체에게 질풍 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 27.6875
+  },
+  {
+    "skillId": "patra",
+    "labelKo": "파트라",
+    "descriptionKo": "아군 한 명의 현기증 · 망각 · 수면 · 공복 상태를 치료한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 28
+  },
+  {
+    "skillId": "phantom_show",
+    "labelKo": "팬텀 쇼",
+    "descriptionKo": "적 전체에 높은 확률로 수면을 부여한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 22.9375
+  },
+  {
+    "skillId": "power_slash",
+    "labelKo": "파워 슬래시",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Power Slash",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "psi",
+    "labelKo": "사이",
+    "descriptionKo": "적 1체에게 염동 속성으로 약한 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Psi",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "psio",
+    "labelKo": "사이오",
+    "descriptionKo": "적 1체에게 염동 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Psio",
+    "ruleExampleId": "eigaon"
+  },
+  {
+    "skillId": "psiodyne",
+    "labelKo": "사이다인",
+    "descriptionKo": "적 1체에게 염동 속성으로 큰 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 285.0625
+  },
+  {
+    "skillId": "psy_amp",
+    "labelKo": "염동 하이부스터",
+    "descriptionKo": "염동 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "rule",
+    "sourceNameEn": "Psy Amp",
+    "ruleExampleId": "elec_amp"
+  },
+  {
+    "skillId": "psy_boost",
+    "labelKo": "염동 부스터",
+    "descriptionKo": "염동 속성 공격력이 자동으로 25% 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Psy Boost",
+    "ruleExampleId": "elec_boost"
+  },
+  {
+    "skillId": "psy_break",
+    "labelKo": "염동 가드킬",
+    "descriptionKo": "적 전체의 염동 내성을 해제한다. 방념의 벽은 해제되지 않는다",
+    "source": "rule",
+    "sourceNameEn": "Psy Break",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "psy_wall",
+    "labelKo": "방념의 벽",
+    "descriptionKo": "3턴 동안 아군 한 명에게 염동 내성을 부여한다",
+    "source": "rule",
+    "sourceNameEn": "Psy Wall",
+    "ruleExampleId": "elec_wall"
+  },
+  {
+    "skillId": "psycho_blast",
+    "labelKo": "사이코 포스",
+    "descriptionKo": "적 전체에 염동 속성으로 특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Psycho Blast",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "psycho_force",
+    "labelKo": "사이코키네시스",
+    "descriptionKo": "적 1체에게 염동 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 161.3125
+  },
+  {
+    "skillId": "pulinpa",
+    "labelKo": "프린파",
+    "descriptionKo": "적 1체에게 높은 확률로 혼란 부여",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 47
+  },
+  {
+    "skillId": "rage_boost",
+    "labelKo": "격노율 UP",
+    "descriptionKo": "격노 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Rage Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "rakukaja",
+    "labelKo": "라쿠카쟈",
+    "descriptionKo": "3턴 동안 아군 한 명의 방어력이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 181.4375
+  },
+  {
+    "skillId": "rakunda",
+    "labelKo": "라쿤다",
+    "descriptionKo": "3턴 동안 적 하나의 방어력이 저하한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 23.3125
+  },
+  {
+    "skillId": "rampage",
+    "labelKo": "난동 부리기",
+    "descriptionKo": "적 전체에 물리 속성으로 약한 대미지를 1~3번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 107
+  },
+  {
+    "skillId": "rebellion",
+    "labelKo": "리벨리온",
+    "descriptionKo": "3턴 동안 아군 한 명의 크리티컬 확률이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 245.5625
+  },
+  {
+    "skillId": "recarm",
+    "labelKo": "리캄",
+    "descriptionKo": "아군 한 명의 전투 불능 상태를 HP 50%로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 20.5625
+  },
+  {
+    "skillId": "regenerate_1",
+    "labelKo": "치유 촉진 소",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 HP의 2%를 자동으로 회복한다",
+    "source": "rule",
+    "sourceNameEn": "Regenerate 1",
+    "ruleExampleId": "regenerate_2"
+  },
+  {
+    "skillId": "regenerate_2",
+    "labelKo": "치유 촉진 중",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 HP의 4%를 자동으로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 74.8125
+  },
+  {
+    "skillId": "regenerate_3",
+    "labelKo": "치유 촉진 대",
+    "descriptionKo": "전투 중 행동 순서가 되었을 때 HP의 6%를 자동으로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 260.0625
+  },
+  {
+    "skillId": "repel_bless",
+    "labelKo": "축복 반사",
+    "descriptionKo": "축복 속성 공격을 반사한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 4.5625
+  },
+  {
+    "skillId": "repel_curse",
+    "labelKo": "주원 반사",
+    "descriptionKo": "주원 속성 공격을 반사한다",
+    "source": "rule",
+    "sourceNameEn": "Repel Curse"
+  },
+  {
+    "skillId": "repel_elec",
+    "labelKo": "전격 반사",
+    "descriptionKo": "전격 속성 공격을 반사한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 18.5625
+  },
+  {
+    "skillId": "repel_fire",
+    "labelKo": "화염 반사",
+    "descriptionKo": "화염 속성 공격을 반사한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 80.1875
+  },
+  {
+    "skillId": "repel_ice",
+    "labelKo": "빙결 반사",
+    "descriptionKo": "빙결 속성 공격을 반사한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 28.9375
+  },
+  {
+    "skillId": "repel_nuke",
+    "labelKo": "핵열 반사",
+    "descriptionKo": "핵열 속성 공격을 반사한다",
+    "source": "rule",
+    "sourceNameEn": "Repel Nuke"
+  },
+  {
+    "skillId": "repel_phys",
+    "labelKo": "물리 반사",
+    "descriptionKo": "물리 속성 공격을 반사한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 41.4375
+  },
+  {
+    "skillId": "repel_psy",
+    "labelKo": "염동 반사",
+    "descriptionKo": "염동 속성 공격을 반사한다",
+    "source": "rule",
+    "sourceNameEn": "Repel Psy"
+  },
+  {
+    "skillId": "repel_wind",
+    "labelKo": "질풍 반사",
+    "descriptionKo": "질풍 속성 공격을 반사한다",
+    "source": "rule",
+    "sourceNameEn": "Repel Wind"
+  },
+  {
+    "skillId": "resist_bless",
+    "labelKo": "축복 내성",
+    "descriptionKo": "축복 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Bless"
+  },
+  {
+    "skillId": "resist_brainwash",
+    "labelKo": "세뇌 내성",
+    "descriptionKo": "세뇌에 잘 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Resist Brainwash"
+  },
+  {
+    "skillId": "resist_confuse",
+    "labelKo": "혼란 내성",
+    "descriptionKo": "혼란에 잘 걸리지 않게 된다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 35
+  },
+  {
+    "skillId": "resist_despair",
+    "labelKo": "절망 내성",
+    "descriptionKo": "절망에 잘 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Resist Despair"
+  },
+  {
+    "skillId": "resist_dizzy",
+    "labelKo": "현기증 내성",
+    "descriptionKo": "현기증에 잘 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Resist Dizzy"
+  },
+  {
+    "skillId": "resist_fear",
+    "labelKo": "공포 내성",
+    "descriptionKo": "공포에 잘 걸리지 않게 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 239.9375
+  },
+  {
+    "skillId": "resist_forget",
+    "labelKo": "망각 내성",
+    "descriptionKo": "망각에 잘 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Resist Forget"
+  },
+  {
+    "skillId": "resist_psy",
+    "labelKo": "염동 내성",
+    "descriptionKo": "염동 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Psy"
+  },
+  {
+    "skillId": "resist_sleep",
+    "labelKo": "수면 내성",
+    "descriptionKo": "수면에 잘 걸리지 않게 된다",
+    "source": "rule",
+    "sourceNameEn": "Resist Sleep"
+  },
+  {
+    "skillId": "resist_wind",
+    "labelKo": "질풍 내성",
+    "descriptionKo": "질풍 속성 공격으로 받는 대미지가 감소한다",
+    "source": "rule",
+    "sourceNameEn": "Resist Wind"
+  },
+  {
+    "skillId": "revolution",
+    "labelKo": "레볼루션",
+    "descriptionKo": "3턴 동안 적과 아군 전체의 크리티컬 확률이 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Revolution",
+    "ruleExampleId": "rebellion"
+  },
+  {
+    "skillId": "riot_gun",
+    "labelKo": "지고의 마탄",
+    "descriptionKo": "적 전체에 총격 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 46.9375
+  },
+  {
+    "skillId": "rising_slash",
+    "labelKo": "레이즈 슬래시",
+    "descriptionKo": "적 1체에게 물리 속성으로 큰 대미지를 입힌다. 배턴 터치 시에 위력 상승",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 205.3125
+  },
+  {
+    "skillId": "salvation",
+    "labelKo": "메시아라이저",
+    "descriptionKo": "아군 전체의 HP를 전부 회복하고 특수한 종류를 제외한 나머지 상태 이상도 치료한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 136.1875
+  },
+  {
+    "skillId": "samarecarm",
+    "labelKo": "사마리캄",
+    "descriptionKo": "아군 한 명의 전투 불능 상태를 HP 최대로 회복한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 112.0625
+  },
+  {
+    "skillId": "samsara",
+    "labelKo": "회전설법",
+    "descriptionKo": "적 전체에 축복 속성의 즉사 효과를 높은 확률로 가한다",
+    "source": "rule",
+    "sourceNameEn": "Samsara",
+    "ruleExampleId": "mamudoon"
+  },
+  {
+    "skillId": "sharp_student",
+    "labelKo": "코칭",
+    "descriptionKo": "크리티컬 공격을 받을 확률이 자동으로 저하된다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 44
+  },
+  {
+    "skillId": "shining_arrows",
+    "labelKo": "빛의 화살",
+    "descriptionKo": "적 전체에 축복 속성으로 약한 대미지를 4~8번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 104.0625
+  },
+  {
+    "skillId": "shock_boost",
+    "labelKo": "감전율 UP",
+    "descriptionKo": "감전 부여율이 자동으로 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 43.4375
+  },
+  {
+    "skillId": "skull_cracker",
+    "labelKo": "정수리 찍기",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 중간 확률로 혼란 부여",
+    "source": "rule",
+    "sourceNameEn": "Skull Cracker",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "sledgehammer",
+    "labelKo": "슬레지 해머",
+    "descriptionKo": "적 1체에게 물리 속성으로 중간 대미지를 입힌다. 중간 확률로 현기증 부여",
+    "source": "rule",
+    "sourceNameEn": "Sledgehammer",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "sleep_boost",
+    "labelKo": "수면율 UP",
+    "descriptionKo": "수면 부여율이 자동으로 상승한다",
+    "source": "rule",
+    "sourceNameEn": "Sleep Boost",
+    "ruleExampleId": "burn_boost"
+  },
+  {
+    "skillId": "snap",
+    "labelKo": "지탄",
+    "descriptionKo": "적 1체에게 총격 속성으로 중간 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 233.5625
+  },
+  {
+    "skillId": "speed_master",
+    "labelKo": "신속함의 마음가짐",
+    "descriptionKo": "전투 개시 시에 자동으로 스쿠카쟈가 발동한다",
+    "source": "rule",
+    "sourceNameEn": "Speed Master",
+    "ruleExampleId": "attack_master"
+  },
+  {
+    "skillId": "spell_master",
+    "labelKo": "마술의 소양",
+    "descriptionKo": "스킬 사용 시의 SP 소비량이 자동으로 절반이 된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 13.9375
+  },
+  {
+    "skillId": "spirit_drain",
+    "labelKo": "흡마",
+    "descriptionKo": "적의 SP를 빨아들여 자신의 SP로 삼는다",
+    "source": "rule",
+    "sourceNameEn": "Spirit Drain",
+    "ruleExampleId": "life_drain"
+  },
+  {
+    "skillId": "stagnant_air",
+    "labelKo": "무거운 공기",
+    "descriptionKo": "적 · 아군 전체를 상태 이상에 걸리기 쉽게 만든다",
+    "source": "video",
+    "timeSeconds": 102,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "sukukaja",
+    "labelKo": "스쿠카쟈",
+    "descriptionKo": "3턴 동안 아군 한 명의 명중 · 회피율이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 19.1875
+  },
+  {
+    "skillId": "sukunda",
+    "labelKo": "스쿤다",
+    "descriptionKo": "3턴 동안 적 하나의 명중 · 회피율이 저하한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 235.8125
+  },
+  {
+    "skillId": "survival_trick",
+    "labelKo": "생환 트릭",
+    "descriptionKo": "즉사 효과 공격을 맞았을 때 반드시 자동적으로 HP 1로 살아남는다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 291.0625
+  },
+  {
+    "skillId": "swift_strike",
+    "labelKo": "전광석화",
+    "descriptionKo": "적 전체에 물리 속성으로 극소 대미지를 2~4번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Swift Strike",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "sword_dance",
+    "labelKo": "검의 춤",
+    "descriptionKo": "적 1체에게 물리 속성으로 크리티컬 확률이 높은 초특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Sword Dance",
+    "ruleExampleId": "miracle_punch"
+  },
+  {
+    "skillId": "tarukaja",
+    "labelKo": "타루카쟈",
+    "descriptionKo": "3턴 동안 아군 한 명의 공격력이 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 238.5625
+  },
+  {
+    "skillId": "tarunda",
+    "labelKo": "타룬다",
+    "descriptionKo": "3턴 동안 적 하나의 공격력이 저하한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 198.9375
+  },
+  {
+    "skillId": "taunt",
+    "labelKo": "도발",
+    "descriptionKo": "적 1체에게 높은 확률로 격노 부여",
+    "source": "rule",
+    "sourceNameEn": "Taunt",
+    "ruleExampleId": "dormina"
+  },
+  {
+    "skillId": "tempest_slash",
+    "labelKo": "장대비 베기",
+    "descriptionKo": "적 1체에게 물리 속성으로 극소 대미지를 3~5번 가한다",
+    "source": "rule",
+    "sourceNameEn": "Tempest Slash",
+    "ruleExampleId": "agneyastra"
+  },
+  {
+    "skillId": "tentarafoo",
+    "labelKo": "텐타라후",
+    "descriptionKo": "적 전체에 중간 확률로 혼란 부여",
+    "source": "rule",
+    "sourceNameEn": "Tentarafoo",
+    "ruleExampleId": "brain_jack"
+  },
+  {
+    "skillId": "terror_claw",
+    "labelKo": "테라 클로우",
+    "descriptionKo": "적 1체에게 물리 속성으로 약한 대미지를 입힌다. 중간 확률로 공포 부여",
+    "source": "rule",
+    "sourceNameEn": "Terror Claw",
+    "ruleExampleId": "dream_needle"
+  },
+  {
+    "skillId": "tetra_break",
+    "labelKo": "테트라 브레이크",
+    "descriptionKo": "적 전체에 걸린 테트라칸 효과를 해제한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 161.8125
+  },
+  {
+    "skillId": "tetraja",
+    "labelKo": "테트라쟈",
+    "descriptionKo": "아군 전체에 즉사 효과를 1번 방어하는 배리어를 친다",
+    "source": "video",
+    "timeSeconds": 3,
+    "videoFile": "2026-12-30 19-32-35.mp4"
+  },
+  {
+    "skillId": "tetrakarn",
+    "labelKo": "테트라칸",
+    "descriptionKo": "아군 한 명에게 물리 공격을 1번 반사하는 배리어를 친다",
+    "source": "video",
+    "timeSeconds": 62,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "thermopylae",
+    "labelKo": "테르모필라이",
+    "descriptionKo": "아군 전체의 공격 · 방어력과 명중 · 회피율이 상승한다. 포위되었을 때만 유효",
+    "source": "video",
+    "timeSeconds": 11,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "thunder_reign",
+    "labelKo": "진리의 번개",
+    "descriptionKo": "적 1체에게 전격 속성으로 특대 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 36.5625
+  },
+  {
+    "skillId": "titanomachia",
+    "labelKo": "티타노마키아",
+    "descriptionKo": "적 전체에 화염 속성으로 특대 대미지를 가한다. 높은 확률로 공포 부여",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 22.3125
+  },
+  {
+    "skillId": "touch_n_go",
+    "labelKo": "터치 앤 고",
+    "descriptionKo": "배턴 터치로 행동 기회를 얻었을 때 스쿠카쟈가 발동한다",
+    "source": "video",
+    "timeSeconds": 122,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "trigger_happy",
+    "labelKo": "트리거 해피",
+    "descriptionKo": "총격 속성 스킬의 크리티컬 확률이 자동으로 상승한다",
+    "source": "video",
+    "timeSeconds": 86,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "triple_down",
+    "labelKo": "트리플 다운",
+    "descriptionKo": "적 전체에 총격 속성으로 약한 대미지를 3번 가한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 109.0625
+  },
+  {
+    "skillId": "tyrant_s_mind",
+    "labelKo": "마왕의 경지",
+    "descriptionKo": "모든 공격의 대미지가 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 52.0625
+  },
+  {
+    "skillId": "unshaken_will",
+    "labelKo": "부동심",
+    "descriptionKo": "혼란 · 공포 · 격노 · 절망에 잘 걸리지 않게 된다",
+    "source": "video",
+    "timeSeconds": 136,
+    "videoFile": "2026-12-30 19-37-51.mp4"
+  },
+  {
+    "skillId": "vacuum_wave",
+    "labelKo": "진공파",
+    "descriptionKo": "적 전체에 질풍 속성으로 특대 대미지를 입힌다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 91.0625
+  },
+  {
+    "skillId": "vajra_blast",
+    "labelKo": "금강발파",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Vajra Blast",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "vicious_strike",
+    "labelKo": "열풍파",
+    "descriptionKo": "적 전체에 물리 속성으로 중간 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Vicious Strike",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "victory_cry",
+    "labelKo": "승리의 포효",
+    "descriptionKo": "전투 승리 후에 자신의 HP · SP가 전부 회복된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 64.4375
+  },
+  {
+    "skillId": "vorpal_blade",
+    "labelKo": "공간살법",
+    "descriptionKo": "적 전체에 물리 속성으로 특대 대미지를 입힌다",
+    "source": "rule",
+    "sourceNameEn": "Vorpal Blade",
+    "ruleExampleId": "megidola"
+  },
+  {
+    "skillId": "wage_war",
+    "labelKo": "선전 포고",
+    "descriptionKo": "적 전체에 중간 확률로 격노 부여",
+    "source": "rule",
+    "sourceNameEn": "Wage War",
+    "ruleExampleId": "brain_jack"
+  },
+  {
+    "skillId": "wild_thunder",
+    "labelKo": "엘 지하드",
+    "descriptionKo": "적 전체에 전격 속성으로 특대 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 39.0625
+  },
+  {
+    "skillId": "wind_amp",
+    "labelKo": "질풍 하이부스터",
+    "descriptionKo": "질풍 속성의 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 33.8125
+  },
+  {
+    "skillId": "wind_boost",
+    "labelKo": "질풍 부스터",
+    "descriptionKo": "질풍 속성 공격력이 자동으로 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-14-52.mp4",
+    "timeSeconds": 31.6875
+  },
+  {
+    "skillId": "wind_break",
+    "labelKo": "질풍 가드킬",
+    "descriptionKo": "적 전체의 질풍 내성을 해제한다. 방람의 벽은 해제되지 않는다",
+    "source": "rule",
+    "sourceNameEn": "Wind Break",
+    "ruleExampleId": "dekaja"
+  },
+  {
+    "skillId": "wind_wall",
+    "labelKo": "방람의 벽",
+    "descriptionKo": "3턴 동안 아군 한 명에게 질풍 내성을 부여한다",
+    "source": "rule",
+    "sourceNameEn": "Wind Wall",
+    "ruleExampleId": "elec_wall"
+  },
+  {
+    "skillId": "zio",
+    "labelKo": "지오",
+    "descriptionKo": "적 1체에게 전격 속성으로 약한 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "video",
+    "videoFile": "2026-12-30 13-36-44.mp4",
+    "timeSeconds": 23
+  },
+  {
+    "skillId": "ziodyne",
+    "labelKo": "지오다인",
+    "descriptionKo": "적 1체에게 전격 속성으로 큰 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "rule",
+    "sourceNameEn": "Ziodyne",
+    "ruleExampleId": "zionga"
+  },
+  {
+    "skillId": "zionga",
+    "labelKo": "지온가",
+    "descriptionKo": "적 1체에게 전격 속성으로 중간 대미지를 입힌다. 드물게 적을 감전시킨다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 144.6875
+  },
+  {
+    "skillId": "almighty_amp",
+    "labelKo": "만능 하이부스터",
+    "descriptionKo": "만능 속성 공격력이 자동으로 50% 상승한다. 부스터 효과에 누적된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 174.5625
+  },
+  {
+    "skillId": "magic_ability",
+    "labelKo": "마도의 재능",
+    "descriptionKo": "모든 속성의 마법 공격력이 자동으로 25% 상승한다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-09-23.mp4",
+    "timeSeconds": 76.0625
+  },
+  {
+    "skillId": "soul_chain",
+    "labelKo": "소울 체인",
+    "descriptionKo": "배턴 터치로 행동 기회를 얻었을 때 SP가 20 회복된다",
+    "source": "video",
+    "videoFile": "2026-12-29 20-17-48.mp4",
+    "timeSeconds": 13.4375
+  }
+]

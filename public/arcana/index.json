@@ -1,0 +1,102 @@
+{
+  "arcana": {
+    "fool": {
+      "nameKo": "광대",
+      "image": "fool.png"
+    },
+    "magician": {
+      "nameKo": "마법사",
+      "image": "magician.png"
+    },
+    "priestess": {
+      "nameKo": "여법황",
+      "image": "priestess.png"
+    },
+    "empress": {
+      "nameKo": "여황제",
+      "image": "empress.png"
+    },
+    "emperor": {
+      "nameKo": "황제",
+      "image": "emperor.png"
+    },
+    "hierophant": {
+      "nameKo": "법황",
+      "image": "hierophant.png"
+    },
+    "lovers": {
+      "nameKo": "연인",
+      "image": "lovers.png"
+    },
+    "chariot": {
+      "nameKo": "전차",
+      "image": "chariot.png"
+    },
+    "justice": {
+      "nameKo": "정의",
+      "image": "justice.png"
+    },
+    "hermit": {
+      "nameKo": "은둔자",
+      "image": "hermit.png"
+    },
+    "fortune": {
+      "nameKo": "운명",
+      "image": "fortune.png"
+    },
+    "strength": {
+      "nameKo": "힘",
+      "image": "strength.png"
+    },
+    "hanged": {
+      "nameKo": "사형수",
+      "image": "hanged.png"
+    },
+    "death": {
+      "nameKo": "사신",
+      "image": "death.png"
+    },
+    "temperance": {
+      "nameKo": "절제",
+      "image": "temperance.png"
+    },
+    "devil": {
+      "nameKo": "악마",
+      "image": "devil.png"
+    },
+    "tower": {
+      "nameKo": "탑",
+      "image": "tower.png"
+    },
+    "star": {
+      "nameKo": "별",
+      "image": "star.png"
+    },
+    "moon": {
+      "nameKo": "달",
+      "image": "moon.png"
+    },
+    "sun": {
+      "nameKo": "태양",
+      "image": "sun.png"
+    },
+    "judgement": {
+      "nameKo": "심판",
+      "image": "judgement.png"
+    },
+    "world": {
+      "nameKo": "세계",
+      "image": "world.png"
+    },
+    "councillor": {
+      "nameKo": "고문관",
+      "image": "councillor.png"
+    },
+    "faith": {
+      "nameKo": "신념",
+      "image": "faith.png",
+      "tornImage": "faith-torn.png"
+    }
+  },
+  "back": "back.png"
+}

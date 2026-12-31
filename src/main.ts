@@ -1,11 +1,14 @@
 import './style.css'
+import { arcanaImage, personaImage, personaPortrait } from './persona_art'
 import { skillCardBadge, showSkillCard } from './skill_cards'
+import { abilityButton, showAbilityInfo } from './ability_info'
 import { personas, byId, nameOf, arcanaName, arcanaNames, groups, available, fuse, recipesFor, skills, traits, skillName, traitName, skillInfo, externalSkillSources } from './engine'
 import type { Persona, Recipe } from './engine'
 import { openGoalEditor } from './goal_editor'
 import type { GoalBuild } from './goal_recommend'
 import { normalizePlan } from './goal_recommend'
 import { normalizeSavedRecipes, makeSavedRecipe, isDuplicateRecipe, savedRecipesPage, goalProgressHtml, primaryRecipe, inventoryFromRecipe } from './saved_recipes'
+import { checklistDone, updateChecklist } from './fusion_checklist'
 import { normalizeInventory } from './inventory'
 import type { InventoryEntry } from './inventory'
 import { inventoryPage, inventoryCards, openInventoryEditor, exportInventory, importInventory } from './inventory_ui'
@@ -81,26 +84,25 @@ let openPicker = ''
 let currentQuery = ''
 let lastFocus: HTMLElement | null = null
 
-const art = `<svg class="hero-art" viewBox="0 0 500 280" aria-hidden="true">
-<defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#190f19" opacity=".55"/></pattern>
-<pattern id="lines" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v9" stroke="#f6d6b4" stroke-width="2" opacity=".22"/></pattern></defs>
-<path d="M0 260 115 0h385v280H0z" fill="#1e131c"/><path d="M28 280 155 0h345v280z" fill="url(#dots)"/>
-<g transform="translate(155 -17) rotate(13 120 145)"><rect x="9" y="10" width="216" height="286" rx="12" fill="#090b10"/><rect width="216" height="286" rx="12" fill="#f5e9d5" stroke="#0c0b10" stroke-width="5"/><rect x="11" y="11" width="194" height="264" rx="5" fill="#2a1923" stroke="#a74043" stroke-width="2"/><path d="m25 70 84-39 82 39-19 118-63 63-65-63z" fill="#e84947"/><path d="m29 75 79 28 79-28-26 87-53 61-53-61z" fill="#11121a"/><path d="m35 92 65 25-14 23-33-17zm146 0-65 25 14 23 33-17z" fill="#f9ebd4"/><path d="m49 102 43 17-11 7-23-10zm118 0-43 17 11 7 23-10z" fill="#f34b49"/><path d="m108 114-15 52 15 13 15-13z" fill="#d7333b"/><path d="m70 177 38 23 38-23-38 44z" fill="#f5e9d5"/><path d="m20 27 7-10 7 10-7 10zm162 232 7-10 7 10-7 10z" fill="#f5e9d5"/></g>
-<path d="m100 244 37-79 22-7-37 92zM385 21l42-21h25l-57 39z" fill="#f2d8bb"/><path d="m420 0 80 0v280H390z" fill="url(#lines)"/>
-</svg>`
+
 function hero() {
-  return `<section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="diamond"></span> PERSONA 5 ROYAL <span class="eyebrow-line"></span> FUSION TOOL</div>
-  <h1>페르소나 합체 검색</h1><p>원하는 페르소나의 합체 조합을 한눈에 찾아보세요.</p></div>${art}<span class="hero-index">P5R / 01</span></section>`
+  return `<section class="hero">
+    <div class="hero-copy"><h1>페르소나 합체 검색</h1>
+    <p>목표나 재료를 선택해 합체 조합을 찾아보세요.</p></div>
+    <div class="hero-art" aria-hidden="true">
+      <img src="${arcanaImage('back')}" alt="">
+      <img src="${arcanaImage('fool')}" alt="">
+    </div>
+  </section>`
 }
 function header() {
   const nav: [Page,string,string][] = [['fusion','fusion','합체 검색'],['compendium','cards','전서 탐색'],['inventory','cards','보유 페르소나'],['goals','bookmark','목표 목록']]
-  return `<header class="top"><div class="top-inner"><button class="brand" data-page="fusion" aria-label="아르카나 랩 홈"><span class="brand-mark">${icon('spark',25)}</span><span>ARCANA<span class="brand-light"> LAB</span><small>PERSONA TOOLKIT</small></span></button>
+  return `<header class="top"><div class="top-inner"><button class="brand" data-page="fusion" aria-label="아르카나 랩 홈"><span class="brand-mark">${icon('spark',25)}</span><span>ARCANA<span class="brand-light"> LAB</span></span></button>
   <nav aria-label="주 메뉴">${nav.map(([id,i,label]) => `<button data-page="${id}" class="nav-item ${page===id?'active':''}" ${page===id?'aria-current="page"':''}>${icon(i,18)}<span>${label}</span>${id==='goals'&&goals.size?`<b class="nav-count">${goals.size}</b>`:''}</button>`).join('')}</nav>
-  <div class="edition"><span class="live-dot"></span> ROYAL <span class="edition-sep">/</span> P5R</div></div></header>`
+  <div class="edition">Persona 5 Royal</div></div></header>`
 }
-function token(p: Persona, large=false) {
-  const hue = [...p.arcanaId].reduce((n,c)=>n+c.charCodeAt(0),0)%360
-  return `<span class="token ${large?'large':''}" style="--hue:${hue}"><span>${esc(arcanaName(p.arcanaId).slice(0,1))}</span></span>`
+function detailCard(p: Persona) {
+  return `<img class="token large" src="${arcanaImage(p.arcanaId)}" alt="" loading="lazy">`
 }
 function picker(key: string, label: string) {
   const p = byId.get(selections[key])
@@ -116,15 +118,15 @@ function settings() {
 function selectedPersona(p: Persona) {
   return `<div class="selected-persona">
     <button class="selected-main" data-detail="${p.id}" aria-label="${esc(nameOf(p))} 상세 정보">
-      ${token(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span>
+      ${personaPortrait(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span>
     </button>
     <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" title="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',19)}</button>
   </div>`
 }
 function searchPanel() {
   const p = byId.get(selections.target)!
-  return `<section class="panel controls"><div class="panel-heading"><span class="step">01</span><h2>검색 조건</h2></div>
-  <div class="segmented" role="group" aria-label="검색 방식"><button data-mode="target" class="${mode==='target'?'chosen':''}">결과로 검색</button><button data-mode="pair" class="${mode==='pair'?'chosen':''}">재료로 검색</button></div>
+  return `<section class="panel controls"><div class="panel-heading"><h2>검색 조건</h2></div>
+  <div class="segmented" role="group" aria-label="검색 방식"><button data-mode="target" aria-pressed="${mode==='target'}" class="${mode==='target'?'chosen':''}">결과로 검색</button><button data-mode="pair" aria-pressed="${mode==='pair'}" class="${mode==='pair'?'chosen':''}">재료로 검색</button></div>
   ${mode==='target' ? picker('target','목표 페르소나') : picker('first','첫 번째 재료')+
     `<label class="check-row pair-all"><input type="checkbox" id="pair-all" ${pairAll?'checked':''}> 두 번째 재료 전체 검색</label>`+
     (pairAll?'':picker('second','두 번째 재료'))+'<div id="level-controls">'+levelControls()+'</div>'}
@@ -154,8 +156,8 @@ function ingredientFilters() {
 function recipeCard(r: Recipe, i: number) {
   const isTreasure = r.ingredients.some(p=>p.treasureDemon)
   const label = isTreasure ? '보마 합체' : r.ingredients.length>2 || r.result.specialFusion ? '특수 합체' : '일반 합체'
-  return `<article class="recipe ${isTreasure?'treasure-recipe':''}"><div class="recipe-top"><span class="recipe-tag"><span></span>${label}</span><span class="recipe-number">RECIPE ${String(i+1).padStart(2,'0')}</span></div>
-  <div class="ingredients">${r.ingredients.map(p=>`<button class="ingredient" data-detail="${p.id}">${token(p)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span></button>`).join(`<span class="join">+</span>`)}</div></article>`
+  return `<article class="recipe ${r.ingredients.length > 2 ? 'multi-fusion' : ''} ${isTreasure?'treasure-recipe':''}"><div class="recipe-top"><span class="recipe-tag"><span></span>${label}</span><span class="recipe-number">#${String(i+1).padStart(2,'0')}</span></div>
+  <div class="ingredients" data-count="${r.ingredients.length}">${r.ingredients.map(p=>`<button class="ingredient" data-detail="${p.id}">${personaPortrait(p)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span></button>`).join(`<span class="join">+</span>`)}</div></article>`
 }
 function matchingRecipes() {
   const q=normalizeSearch(recipeQuery)
@@ -218,7 +220,7 @@ function pairListContent() {
     <article class="recipe ${pairTab==='treasure'?'treasure-recipe':''}">
       <div class="recipe-top"><span class="recipe-tag"><span></span>합체 결과</span></div>
       <button class="pair-result-main" data-detail="${result.id}">
-        ${token(result,true)}<span><small>합체 결과</small><strong>${esc(nameOf(result))}</strong><small>${esc(arcanaName(result.arcanaId))} · Lv. ${result.baseLevel}</small></span>
+        ${personaPortrait(result,true)}<span><small>합체 결과</small><strong>${esc(nameOf(result))}</strong><small>${esc(arcanaName(result.arcanaId))} · Lv. ${result.baseLevel}</small></span>
       </button>
       <div class="pair-materials"><span class="pair-material-label">재료</span>
         <button data-detail="${first.id}">${esc(nameOf(first))} <small>Lv. ${currentLevels[first.id] ?? first.baseLevel}</small></button>
@@ -239,7 +241,7 @@ function refreshPairList(resetScroll=false) {
   }
 }
 function pairBrowser() {
-  return `<section class="results pair-browser"><div class="section-head"><div><span class="kicker">FUSION RESULTS</span><h2>합체 결과 탐색 <span class="count">${pairCandidates.length}</span></h2></div></div>
+  return `<section class="results pair-browser"><div class="section-head"><div><h2>합체 결과 탐색 <span class="count">${pairCandidates.length}</span></h2></div></div>
     <p class="pair-description">첫 번째 재료 ${esc(nameOf(byId.get(searched.first)!))} 기준입니다. 결과와 두 번째 재료를 검색할 수 있습니다.</p>
     <div class="pair-tools"><div class="input-wrap">${icon('search',18)}<input id="pair-search" aria-label="합체 결과 또는 재료 검색" placeholder="결과·재료 페르소나 검색" value="${esc(pairQuery)}"></div>
       <select id="pair-order" aria-label="결과 레벨 정렬"><option value="asc" ${pairOrder==='asc'?'selected':''}>레벨 낮은 순</option><option value="desc" ${pairOrder==='desc'?'selected':''}>레벨 높은 순</option></select></div>
@@ -250,12 +252,12 @@ function fusionResults() {
   if (mode==='pair' && pairAll) return pairBrowser()
   if (mode==='pair') {
     const a=byId.get(searched.first)!, b=byId.get(searched.second)!
-    return `<section class="results"><div class="section-head"><div><span class="kicker">FUSION RESULT</span><h2>합체 결과</h2></div></div>
+    return `<section class="results"><div class="section-head"><div><h2>합체 결과</h2></div></div>
     <div class="recipe pair-output">${recipeCard({ingredients:[a,b],result:pairResult || a},0)}
     <div class="pair-answer">${icon('arrow')} ${pairResult ? `<button data-detail="${pairResult.id}" class="text-link">${esc(nameOf(pairResult))} · Lv. ${pairResult.baseLevel}</button>` : '이 조합은 합체할 수 없습니다.'}</div></div>
     <p class="hint">보마 합체는 일반 재료의 현재 레벨을 기준으로 계산합니다.</p></section>`
   }
-  return `<section class="results"><div class="section-head"><div><span class="kicker">FUSION RECIPES</span><h2>합체 레시피 <span class="count">${results.length}</span></h2></div>
+  return `<section class="results"><div class="section-head"><div><h2>${esc(nameOf(byId.get(searched.target)!))} 합체 레시피 <span class="count">${results.length}</span></h2></div>
   </div>
   <div class="pair-tools"><div class="input-wrap">${icon('search',18)}<input id="recipe-search" aria-label="레시피 재료 검색" placeholder="레시피 재료 페르소나 검색" value="${esc(recipeQuery)}"></div>
     <select id="recipe-order" aria-label="결과 레벨 정렬"><option value="asc" ${recipeOrder==='asc'?'selected':''}>결과 레벨 낮은 순</option><option value="desc" ${recipeOrder==='desc'?'selected':''}>결과 레벨 높은 순</option></select></div>
@@ -291,9 +293,9 @@ function libraryContent() {
   const unlinked = (filterField==='skill' || filterField==='name') && q && page==='compendium' ? Array.from(skillInfo.values()).filter(s=>
     !linkedSkills.has(s.id) && [s.nameEn,skillName(s.id)].some(n=>filterField==='name'?normalizeSearch(n)===q:normalizeSearch(n).includes(q))) : []
   const unlinkedHtml = unlinked.length ? `<div class="library-count">전서에 연결되지 않은 스킬</div>
-    <div class="skill-list">${unlinked.map(s=>`<span>${esc(skillName(s.id))} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small>${skillCardBadge(s.id)}</span>`).join('')}</div>` : ''
+    <div class="skill-list">${unlinked.map(s=>`<span>${abilityButton('skill',s.id)} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small>${skillCardBadge(s.id)}</span>`).join('')}</div>` : ''
   el.innerHTML=`<div class="library-count">페르소나 <b>${list.length}</b></div><div class="library-grid">${list.map(p=>`<article class="library-card">
-    <button class="library-main" data-detail="${p.id}">${token(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)}</small><em>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}${p.dlcGroupId?' · DLC':''}</em></span></button>
+    <button class="library-main" data-detail="${p.id}">${personaPortrait(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)}</small><em>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}${p.dlcGroupId?' · DLC':''}</em></span></button>
     <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`${goalProgressHtml(p,goalBuilds[p.id],savedRecipes,enabled)}<button class="goal-config" data-config-goal="${p.id}">목표 스킬·특성 설정 및 추천</button>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
 }
 function render() {
@@ -354,7 +356,7 @@ function showOptions(key: string, query: string) {
       pickerTerms(p,'name').some(s=>normalizeSearch(s).includes(q))?{rank:0,label:''}:undefined
   })).filter(x=>x.match!==undefined).sort((a,b)=>(a.match!.rank-b.match!.rank) || nameOf(a.p).localeCompare(nameOf(b.p),'ko'))
   list.innerHTML=matches.slice(0,60).map(({p,match})=>
-    `<button type="button" role="option" data-pick="${p.id}">${token(p)}<span>${esc(nameOf(p))}<small>${match?.label?esc(match.label)+' · ':''}${esc(p.nameEn)} · Lv. ${p.baseLevel}</small></span></button>`
+    `<button type="button" role="option" data-pick="${p.id}">${personaPortrait(p)}<span>${esc(nameOf(p))}<small>${match?.label?esc(match.label)+' · ':''}${esc(p.nameEn)} · Lv. ${p.baseLevel}</small></span></button>`
   ).join('') || `<div class="no-options">검색 결과가 없습니다.${key==='target' && q && [...externalSkillSources.keys()].some(id=>[skillName(id),skills.get(id)||id].some(n=>normalizeSearch(n).includes(q)))?' 네트워크 합체로 별도 획득하는 스킬은 기본 습득 페르소나가 없습니다.':''}</div>`
   if(matches.length>60) list.insertAdjacentHTML('beforeend','<div class="no-options">이름을 입력해 결과를 좁혀 주세요.</div>')
   list.hidden=false; document.querySelector('#pick-'+key)?.setAttribute('aria-expanded','true')
@@ -389,15 +391,27 @@ function detail(id: string) {
   const affinityNames: Record<string,string>={physical:'물리',gun:'총격',fire:'화염',ice:'빙결',electric:'전격',wind:'질풍',psy:'염동',nuclear:'핵열',bless:'축복',curse:'주원'}
   const affinityValues: Record<string,string>={wk:'약',rs:'내',nu:'무',rp:'반',ab:'흡','-':'—'}
   dialog.innerHTML=`<div class="dialog-content"><button class="dialog-close icon-button" id="close-dialog" aria-label="닫기">${icon('close')}</button>
-  <span class="kicker">PERSONA DETAILS</span><div class="detail-title">${token(p,true)}<div><h2>${esc(nameOf(p))}</h2><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></div></div>
+  <span class="kicker">PERSONA DETAILS</span><div class="detail-title">${detailCard(p)}<div><h2>${esc(nameOf(p))}</h2><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></div></div>
+  <button type="button" class="persona-art" aria-expanded="false">
+    <span class="art-viewport"><img src="${personaImage(p)}" alt="${esc(nameOf(p))} 전신 이미지"></span>
+    <span class="art-label">확대</span>
+  </button>
   <h3>기본 능력치</h3><div class="stat-grid">${Object.entries(p.stats).map(([k,v])=>`<span>${statNames[k]||k} <b>${v}</b></span>`).join('')}</div>
   <h3>속성 내성</h3><div class="affinity-grid">${Object.entries(p.affinities).map(([k,v])=>`<span class="aff-${esc(v)}">${affinityNames[k]||k} <b>${affinityValues[v]||esc(v)}</b></span>`).join('')}</div>
-  <h3>기본 특성</h3><p>${esc(traitName(p.traitId||'')||'정보 없음')}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>esc(traitName(id))).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
-  <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${esc(skillName(s.skillId))} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
+  <h3>기본 특성</h3><p>${p.traitId?abilityButton('trait',p.traitId):'정보 없음'}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>abilityButton('trait',id)).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
+  <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${abilityButton('skill',s.skillId)} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
   <button class="primary" data-goal="${p.id}">${icon(goals.has(p.id)?'check':'bookmark',18)} ${goals.has(p.id)?'목표 목록에서 제거':'목표 목록에 저장'}</button>
   <button class="more" data-register-inventory="${p.id}">보유 페르소나로 등록</button>
   <button class="more" data-config-goal="${p.id}">목표 스킬·특성 설정</button>
   <button class="more" data-find="${p.id}">이 페르소나 합체 검색 ${icon('arrow',17)}</button></div>`
+  const art = dialog.querySelector<HTMLButtonElement>('.persona-art')!
+  art.onclick = () => {
+    const expand = art.getAttribute('aria-expanded') !== 'true'
+    art.setAttribute('aria-expanded', String(expand))
+    const viewport = art.querySelector<HTMLElement>('.art-viewport')!
+    viewport.scrollLeft = (viewport.scrollWidth - viewport.clientWidth) / 2
+    art.querySelector('.art-label')!.textContent = expand ? '축소' : '확대'
+  }
   dialog.showModal()
   dialog.addEventListener('close',()=>lastFocus?.focus(),{once:true})
 }
@@ -406,6 +420,9 @@ function navigate(p: Page) { page=p; filterText=''; filterArcana=''; filterField
 document.addEventListener('click',e=>{
   const el=(e.target as HTMLElement).closest<HTMLElement>('button, summary, .picker')
   if(!el) { closePicker(); return }
+  if(el.dataset.abilityId && (el.dataset.abilityKind==='skill'||el.dataset.abilityKind==='trait')) {
+    showAbilityInfo(el.dataset.abilityKind,el.dataset.abilityId); return
+  }
   if(el.dataset.skillCard) { showSkillCard(el.dataset.skillCard); return }
   if(el.dataset.pick) { choose(el.dataset.pick); return }
   if(el.dataset.page) { navigate(el.dataset.page as Page); return }
@@ -585,6 +602,17 @@ document.addEventListener('change',e=>{
       entries.forEach(x=>merged.set(x.id,x)); inventory=[...merged.values()]
       persistInventory(); render(); toast('백업을 가져왔습니다.')
     })
+    return
+  }
+  if(input.dataset.checkRecipe && input.dataset.checkKey) {
+    const recipe=savedRecipes.find(r=>r.id===input.dataset.checkRecipe)
+    if(recipe) {
+      updateChecklist(recipe,input.dataset.checkKey,(input as HTMLInputElement).checked)
+      persistRecipes()
+      const count=input.closest('.fusion-checklist')?.querySelector<HTMLElement>('[data-check-count]')
+      const total=input.closest('.fusion-checklist')?.querySelectorAll('input[type="checkbox"]').length
+      if(count) count.textContent=checklistDone(recipe).size+' / '+total
+    }
     return
   }
   if(input.dataset.readyRecipe && input.dataset.readyMaterial) {

@@ -808,7 +808,7 @@
   {
     "skillId": "double_shot",
     "nameEn": "Double Shot",
-    "labelKo": "더블 숏",
+    "labelKo": "더블 슛",
     "negotiation": [
       "shiki_ouji"
     ],
@@ -2211,7 +2211,7 @@
   {
     "skillId": "marakukaja",
     "nameEn": "Marakukaja",
-    "labelKo": "마하라쿠카자",
+    "labelKo": "마하라쿠카쟈",
     "negotiation": [
       "sarasvati"
     ],
@@ -2249,7 +2249,7 @@
   {
     "skillId": "masukukaja",
     "nameEn": "Masukukaja",
-    "labelKo": "마하스쿠카자",
+    "labelKo": "마하스쿠카쟈",
     "negotiation": [],
     "itemization": [],
     "alarmItemization": [],
@@ -2275,7 +2275,7 @@
   {
     "skillId": "matarukaja",
     "nameEn": "Matarukaja",
-    "labelKo": "마하타루카자",
+    "labelKo": "마하타루카쟈",
     "negotiation": [
       "kushinada"
     ],
@@ -2893,7 +2893,7 @@
   {
     "skillId": "rakukaja",
     "nameEn": "Rakukaja",
-    "labelKo": "라쿠카자",
+    "labelKo": "라쿠카쟈",
     "negotiation": [
       "agathion"
     ],
@@ -3382,7 +3382,7 @@
   {
     "skillId": "stagnant_air",
     "nameEn": "Stagnant Air",
-    "labelKo": "무거운 항체",
+    "labelKo": "무거운 공기",
     "negotiation": [],
     "itemization": [],
     "alarmItemization": [
@@ -3394,7 +3394,7 @@
   {
     "skillId": "sukukaja",
     "nameEn": "Sukukaja",
-    "labelKo": "스쿠카자",
+    "labelKo": "스쿠카쟈",
     "negotiation": [
       "sudama"
     ],
@@ -3461,7 +3461,7 @@
   {
     "skillId": "tarukaja",
     "nameEn": "Tarukaja",
-    "labelKo": "타루카자",
+    "labelKo": "타루카쟈",
     "negotiation": [
       "eligor"
     ],

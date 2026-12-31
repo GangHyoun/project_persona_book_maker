@@ -2,6 +2,7 @@ import { skillInfo, traits, skillName, traitName, nameOf, byId, externalSkillSou
 import type { Persona } from './engine'
 import { recommend, uniqueTraitIds, normalizePlan, cardTeachSkills } from './goal_recommend'
 import { skillCardLabel } from './skill_cards'
+import { abilityButton } from './ability_info'
 import type { GoalBuild, Recommendation } from './goal_recommend'
 import { recommendMulti } from './multistep'
 import type { FusionStep, MultiRecommendation } from './multistep'
@@ -64,6 +65,8 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     if(input) { input.value=traitName(id); input.focus(); input.value=traitName(id) }
     const label=dialog.querySelector<HTMLElement>('#goal-current-trait')
     if(label) label.textContent='선택한 특성 · '+traitName(id)
+    const info=dialog.querySelector<HTMLElement>('#goal-trait-info')
+    if(info) info.innerHTML=abilityButton('trait',id,'설명')
     hideTraitOptions()
   }
   function affinitySummary() {
@@ -101,11 +104,12 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     const tabs='<div class="recipe-tabs"><button data-tab="edit" aria-selected="'+(tab==='edit')+'">목표 설정</button><button data-tab="recommend" aria-selected="'+(tab==='recommend')+'">1단계 추천</button><button data-tab="multi" aria-selected="'+(tab==='multi')+'">다단계 추천</button></div>'
     if(tab==='edit') {
       dialog.innerHTML=head+affinitySummary()+tabs+'<h3>목표 스킬 <small>'+draft.skills.length+' / 8</small></h3>'+
-        '<div class="goal-chips">'+(draft.skills.map(id=>'<button data-remove="'+esc(id)+'">'+esc(skillName(id))+' ×</button>').join('') || '<span class="hint">스킬을 추가해 주세요.</span>')+'</div>'+
+        '<div class="goal-chips">'+(draft.skills.map(id=>'<span class="ability-chip">'+abilityButton('skill',id)+'<button data-remove="'+esc(id)+'" aria-label="'+esc(skillName(id))+' 제거">×</button></span>').join('') || '<span class="hint">스킬을 추가해 주세요.</span>')+'</div>'+
         '<div class="goal-add"><input id="goal-skill-query" placeholder="스킬 이름 검색" value="'+esc(query)+'" aria-label="스킬 검색"><select id="goal-skill-select" aria-label="추가할 스킬">'+skillOptions()+'</select><button class="more" data-add '+(draft.skills.length>=8?'disabled':'')+'>추가</button></div>'+
         '<h3>목표 특성</h3><div class="goal-trait-picker"><input id="goal-trait-query" role="combobox" autocomplete="off" aria-expanded="false" aria-controls="goal-trait-options" placeholder="특성 이름 검색" aria-label="특성 검색" value="'+esc(traitQuery || (draft.trait?traitName(draft.trait):''))+'">'+
         '<div class="options" id="goal-trait-options" role="listbox" hidden></div></div>'+
         '<p class="hint" id="goal-current-trait">선택한 특성 · '+esc(draft.trait?traitName(draft.trait):'없음')+'</p>'+
+        '<span id="goal-trait-info">'+abilityButton('trait',draft.trait,'설명')+'</span>'+
         '<button class="text-link" data-clear-trait>특성 선택 해제</button>'+
         '<p class="hint">직접 습득할 수 있는 스킬은 추천에서 따로 표시합니다.</p>'+
         '<button class="primary" data-save>목표 설정 저장</button><p class="goal-save-status" role="status" aria-live="polite"></p>'
@@ -131,9 +135,9 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
             const entry=r.final.materialPlan?.inventoryMaterials[p.id]
             return esc(nameOf(p))+' · '+(entry?(entry.status==='owned'?'보유':'전서 소환')+' Lv. '+entry.level:'기본 전서 기준')
           }).join(' / ')+'</p>':'')+
-          '<div class="goal-match-list">'+r.final.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+
+          '<div class="goal-match-list">'+r.final.skills.map(s=>'<span class="match-'+s.status+'">'+abilityButton('skill',s.id)+' · '+
             esc(s.status==='native'?'직접 습득':s.status==='inherit'?'계승 · '+s.sources.map(nameOf).join(', '):s.status==='capacity'?'슬롯 부족':s.reason||'충족 불가')+'</span>').join('')+
-          (draft.trait?'<span>'+esc(traitName(draft.trait))+' · '+(r.final.trait==='missing'?'충족 불가':'충족')+'</span>':'')+'</div>'+
+          (draft.trait?'<span>'+abilityButton('trait',draft.trait)+' · '+(r.final.trait==='missing'?'충족 불가':'충족')+'</span>':'')+'</div>'+
           '<div class="saved-actions"><button class="more" data-save-multi="'+index+'">경로 저장</button><span class="recipe-save-status" role="status"></span></div></article>'
         ).join('')+'</div>'+(multiResults.length>visible?'<button class="more" data-more>10개 더 보기</button>':''):
           '<div class="empty">현재 조건에서 목표 충족 수를 높이는 2회 합체 경로를 찾지 못했습니다.</div>')+
@@ -154,8 +158,8 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
           }).join(' / ')+'</p>':'')+
           (r.treasureLevel?'<p class="hint">보마 합체 · 일반 재료 Lv. '+r.treasureLevel.min+'–'+r.treasureLevel.max+' 필요 · 계산 Lv. '+r.treasureLevel.chosen+'</p>':'')+
           '<div class="goal-recipe-materials">'+r.recipe.ingredients.map(p=>'<button data-persona="'+esc(p.id)+'">'+esc(nameOf(p))+' · Lv. '+p.baseLevel+'</button>').join(' + ')+'</div>'+
-          '<div class="goal-match-list">'+r.skills.map(s=>'<span class="match-'+s.status+'">'+esc(skillName(s.id))+' · '+esc(label(s))+'</span>').join('')+
-          (draft.trait?'<span class="match-'+r.trait+'">'+esc(traitName(draft.trait))+' · '+esc(traitLabel)+'</span>':'')+'</div>'+
+          '<div class="goal-match-list">'+r.skills.map(s=>'<span class="match-'+s.status+'">'+abilityButton('skill',s.id)+' · '+esc(label(s))+'</span>').join('')+
+          (draft.trait?'<span class="match-'+r.trait+'">'+abilityButton('trait',draft.trait)+' · '+esc(traitLabel)+'</span>':'')+'</div>'+
           '<details class="goal-material-settings" data-recipe-key="'+esc(r.recipe.ingredients.map(p=>p.id).join('|'))+'"><summary>재료 레벨·해금 조정</summary>'+
           r.recipe.ingredients.map(p=>{
             const entry=r.materialPlan?.inventoryMaterials[p.id]
