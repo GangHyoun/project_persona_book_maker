@@ -9,7 +9,7 @@
   --panel: #1b1c23;
   --line: #33343e;
   --muted: #aaa9b1;
-  --red: #ff5452;
+  --red: #ff5365;
   --cream: #f3e5cf;
 }
 * { box-sizing: border-box }
@@ -23,11 +23,10 @@ button:disabled { cursor: default; opacity: .5 }
 svg { flex-shrink: 0; vertical-align: middle }
 [hidden] { display: none !important }
 .top { border-bottom: 1px solid #303039; background: #15151b }
-.top-inner { max-width: 1280px; height: 76px; margin: auto; padding: 0 30px; display: flex; align-items: center; gap: 48px }
+.top-inner { max-width: 1280px; height: 68px; margin: auto; padding: 0 30px; display: flex; align-items: center; gap: 38px }
 .brand { display: flex; align-items: center; gap: 13px; padding: 0; text-align: left; font-weight: 900; font-size: 21px; letter-spacing: -.9px; line-height: 1 }
 .brand-mark { width: 38px; height: 38px; background: var(--red); color: #161319; display: grid; place-items: center; clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%) }
 .brand-light { color: var(--red) }
-.brand small { display: block; color: #a8a5ae; font-size: 8px; letter-spacing: 2px; font-weight: 700; margin-top: 5px }
 nav { display: flex; align-self: stretch; gap: 8px }
 .nav-item { position: relative; display: flex; align-items: center; gap: 8px; padding: 0 15px; color: #aaa8b2; font-size: 14px; font-weight: 700; white-space: nowrap }
 .nav-item:hover, .nav-item.active { color: #fff3e6 }
@@ -35,31 +34,33 @@ nav { display: flex; align-self: stretch; gap: 8px }
 .nav-item.active svg { color: var(--red) }
 .nav-count { font-size: 10px; color: var(--cream); background: #39313a; padding: 2px 5px; border-radius: 4px }
 .edition { margin-left: auto; color: #d1c9be; border: 1px solid #39343b; padding: 7px 10px; border-radius: 5px; letter-spacing: 1.5px; font-size: 10px; font-weight: 800; white-space: nowrap }
-.live-dot, .recipe-tag span { display: inline-block; width: 7px; height: 7px; background: var(--red); border-radius: 50%; margin-right: 4px }
-.edition-sep { color: #6a626a; padding: 0 3px }
-.container { max-width: 1280px; margin: 0 auto; padding: 26px 30px 52px; min-height: calc(100vh - 146px) }
-.hero { min-height: 244px; position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center; background: linear-gradient(105deg,#ec4b48 0%,#d63840 58%,#992c3a 100%); border: 1px solid #f2645c; clip-path: polygon(0 0,100% 0,100% 91%,98% 100%,0 100%); }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .23; background-image: radial-gradient(#54182a 1px,transparent 1.5px); background-size: 7px 7px; mask-image: linear-gradient(90deg,transparent 20%,#000 68%) }
-.hero::after { content: ""; position: absolute; z-index: -1; width: 30%; height: 160%; left: 49%; top: -36%; background: #8f2637; transform: skew(-27deg); opacity: .3 }
-.hero-copy { padding: 36px 42px; position: relative; z-index: 2; color: #fff1da; max-width: 72% }
-.eyebrow, .kicker, .hero-index, .recipe-number { font-family: "Segoe UI", sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 10px }
-.eyebrow { display: flex; align-items: center; gap: 10px; color: #26131b; letter-spacing: 2.2px }
-.diamond { width: 9px; height: 9px; background: #26131b; transform: rotate(45deg); margin-right: 2px }
-.eyebrow-line { width: 22px; height: 1px; background: currentColor; opacity: .6 }
+.recipe-tag span { display: inline-block; width: 7px; height: 7px; background: var(--red); border-radius: 50%; margin-right: 4px }
+.container { max-width: 1280px; margin: 0 auto; padding: 20px 30px 52px; min-height: calc(100vh - 146px) }
 h1, h2, h3, p { margin: 0 }
-.hero h1 { font-size: clamp(34px,4.4vw,62px); font-weight: 900; letter-spacing: -.075em; line-height: 1.16; margin: 17px 0 10px; text-shadow: 2px 3px 0 #982738 }
-.hero p { color: #fff0df; font-size: 16px; font-weight: 600; letter-spacing: -.035em }
-.hero-art { position: absolute; right: 0; top: 0; height: 100%; width: 44%; z-index: 0 }
-.hero-index { position: absolute; bottom: 13px; right: 18px; color: #efc1ad; z-index: 2; font-size: 9px; letter-spacing: 1.5px }
-.workspace { display: grid; grid-template-columns: minmax(280px, .85fr) minmax(0,1.7fr); gap: 26px; margin-top: 30px; align-items: start }
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; align-items: center; min-height: 190px;
+  background: linear-gradient(116deg,#e02843 48%,#b31036 60%,#100f14 60% 64%,#f8e8d9 64% 65%,#151419 65% 90%,#cd1938 90%);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(#0006 1px,transparent 1.4px) 0 0 / 6px 6px;
+  mask-image: linear-gradient(90deg,transparent 18%,black 70%);
+}
+.hero-copy { width: 60%; padding: 28px 3.5%; color: #fff; word-break: keep-all }
+.hero h1 { font-size: clamp(32px,4vw,56px); font-weight: 900; letter-spacing: -.065em; line-height: 1.2 }
+.hero p { margin-top: 12px; font-size: 16px; line-height: 1.55; font-weight: 600; letter-spacing: -.035em; text-wrap: balance }
+.hero-art { position: absolute; inset: 0 0 0 56%; pointer-events: none }
+.hero-art img { position: absolute; height: 92%; top: 5%; left: 50%; transform: translateX(-75%) rotate(-14deg); box-shadow: 5px 6px #07070a }
+.hero-art img:last-child { transform: translateX(-14%) rotate(12deg) }
+.workspace { display: grid; grid-template-columns: minmax(280px, .85fr) minmax(0,1.7fr); gap: 26px; margin-top: 24px; align-items: start }
 .panel, .recipe, .library-card { background: var(--panel); border: 1px solid var(--line); border-radius: 9px }
 .controls { padding: 22px; position: sticky; top: 16px }
 .panel-heading { display: flex; align-items: center; gap: 10px; margin-bottom: 19px }
-.step { background: var(--red); color: #1c151a; padding: 4px 7px; font-weight: 900; font-size: 12px; transform: skew(-8deg); border-radius: 2px }
 h2 { font-size: 23px; font-weight: 800; letter-spacing: -.055em; line-height: 1.3 }
 .segmented { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 4px; border: 1px solid #34333c; background: #111218; border-radius: 7px; margin-bottom: 21px }
 .segmented button { padding: 9px 4px; font-size: 13px; color: var(--muted); font-weight: 700; border-radius: 4px }
-.segmented button.chosen { background: #38303a; color: #ffe7d8; box-shadow: inset 0 0 0 1px #614049 }
+.segmented button.chosen { background: #f6eee7; color: #1b1920 }
 .picker { position: relative; margin-bottom: 15px }
 .picker label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 8px; color: #dcd4cb }
 .level-control { display: grid; gap: 6px; margin-bottom: 16px; color: #dcd4cb; font-size: 13px }
@@ -73,16 +74,16 @@ h2 { font-size: 23px; font-weight: 800; letter-spacing: -.055em; line-height: 1.
 .options { position: absolute; top: calc(100% + 5px); left: 0; right: 0; max-height: 290px; overflow: auto; border: 1px solid #51434b; border-radius: 7px; background: #22212a; box-shadow: 0 10px 30px #0009; z-index: 5; padding: 4px }
 .options button { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px; border-radius: 4px; font-size: 14px; font-weight: 700 }
 .options button:hover, .options button.highlight { background: #42313c }
-.options small, .selected-persona small, .ingredient small, .library-main small, .detail-title small { display: block; color: var(--muted); font-size: 11px; font-weight: 500; margin-top: 4px; line-height: 1.4 }
+.options small, .selected-persona small, .ingredient small, .library-main small, .detail-title small { display: block; color: var(--muted); font-size: 13px; font-weight: 500; margin-top: 4px; line-height: 1.4 }
 .no-options { padding: 12px; color: var(--muted); font-size: 12px }
 .selected-persona { display: flex; align-items: center; gap: 12px; background: #26222b; border: 1px solid #48343e; border-left: 3px solid var(--red); border-radius: 6px; padding: 12px; margin: 0 0 16px }
 .selected-persona strong, .ingredient strong, .library-main strong { display: block; font-size: 16px; letter-spacing: -.045em; line-height: 1.3 }
 .icon-button { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #49424b; border-radius: 5px; color: #bcb3ba; flex-shrink: 0 }
 .selected-persona .icon-button { margin-left: auto }
 .icon-button:hover, .icon-button.saved { color: var(--red); border-color: #b34b50; background: #40262f }
-.token { width: 34px; height: 40px; flex-shrink: 0; display: grid; place-items: center; background: hsl(var(--hue) 23% 24%); border: 1px solid hsl(var(--hue) 32% 44%); color: hsl(var(--hue) 55% 82%); clip-path: polygon(0 0,100% 0,100% 82%,50% 100%,0 82%); font-weight: 900; font-size: 17px; position: relative }
-.token::before { content: ""; position: absolute; inset: 4px; border: 1px solid currentColor; opacity: .3; clip-path: polygon(0 0,100% 0,100% 80%,50% 100%,0 80%) }
-.token.large { width: 45px; height: 54px; font-size: 23px }
+.token { width: 31px; aspect-ratio: 8/15; flex: none; object-fit: contain }
+.token.large { width: 37px }
+.options .token { width: 22px }
 .dlc-settings { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 3px 0 19px }
 .dlc-settings summary { list-style: none; display: flex; align-items: center; justify-content: space-between; cursor: pointer; padding: 14px 0; gap: 6px }
 .dlc-settings summary::-webkit-details-marker { display: none }
@@ -210,15 +211,13 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
   nav { width: 100%; height: 42px; justify-content: space-between; gap: 0 }
   .nav-item { font-size: 13px; padding: 0 7px }
   .container { padding: 14px 12px 35px }
-  .hero { min-height: 175px }
-  .hero-copy { padding: 20px 16px; max-width: 78% }
-  .hero-art { width: 36%; opacity: .75 }
-  .hero h1 { font-size: clamp(26px,6.5vw,40px); margin: 12px 0 7px }
-  .hero p { font-size: 13px }
-  .eyebrow { font-size: 8px; gap: 5px; letter-spacing: 1px }
-  .eyebrow-line { width: 10px }
-  .hero-index { display: none }
-  .workspace { display: block; margin-top: 16px }
+  .hero { min-height: 134px; background: linear-gradient(115deg,#df2441 48%,#b31036 65%,#151419 65%) }
+  .hero-copy { width: 64%; padding: 18px 0 18px 14px }
+  .hero h1 { font-size: clamp(19px,6vw,32px) }
+  .hero p { font-size: 13px; margin-top: 7px; width: 94% }
+  .hero-art img { height: auto; width: min(46%,62px); top: 50%; transform: translate(-73%,-47%) rotate(-14deg) }
+  .hero-art img:last-child { transform: translate(-19%,-50%) rotate(12deg) }
+.workspace { display: block; margin-top: 16px }
   .controls { position: static; margin-bottom: 23px }
   .library-filters { flex-wrap: wrap; padding: 10px }
   .library-filters .input-wrap { flex: 1 1 55% }
@@ -258,9 +257,9 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
   .recipe-scroll { height: clamp(280px, 60dvh, 600px); overscroll-behavior-y: auto; }
 }
 
-.recipe-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: 14px; background: #13141a; border: 1px solid var(--line); border-radius: 7px; }
+.recipe-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
 .recipe-tabs button { padding: 9px 5px; color: var(--muted); border-radius: 4px; font-size: 13px; font-weight: 700; }
-.recipe-tabs button[aria-selected="true"] { background: #38303a; color: var(--cream); box-shadow: inset 0 0 0 1px #614049; }
+.recipe-tabs button[aria-selected="true"] { color: white; box-shadow: inset 0 -3px var(--red); }
 .recipe-tabs button span { color: #e5a39a; font-size: 11px; margin-left: 3px; }
 
 .pair-all { margin: 0 0 14px; }
@@ -361,4 +360,109 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 @media (max-width: 650px) {
   nav { overflow-x: auto; }
   .nav-item { font-size: 12px; padding: 0 5px; gap: 4px; }
+}
+
+.edition { border: 0; font-size: 14px; letter-spacing: 0; color: var(--muted) }
+.input-wrap input { height: 100% }
+.recipe-tabs button { border-radius: 0; min-height: 44px; font-size: 14px }
+.recipe-tabs button span { font-size: 13px }
+.recipe-number { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums }
+.recipe-tag { font-size: 13px }
+.recipe-top { margin-bottom: 6px }
+.ingredient { background: transparent; border: 0; padding: 6px; gap: 14px }
+.ingredient strong { font-size: 17px }
+.ingredient small { font-size: 13px }
+.recipe .join { color: var(--cream) }
+.results h2 { word-break: keep-all; overflow-wrap: anywhere }
+@media (max-width: 750px) {
+  .nav-item svg { display: none }
+  .nav-item { padding: 0 4px }
+  .input-wrap input { font-size: 16px }
+}
+@media (max-width: 450px) {
+  .ingredients { gap: 5px }
+  .ingredient { flex-basis: 105px; gap: 7px; padding: 4px 0 }
+  .ingredient strong { font-size: 14px }
+  .ingredient small { font-size: 12px }
+  .ingredient .token { width: 24px }
+  .recipe { padding: 12px }
+}
+
+/* Keep the arcana visible beside the full silhouette. */
+.portrait {
+  position: relative; display: block; flex: none;
+  width: 76px; height: 64px;
+}
+.portrait.large { width: 88px; height: 78px }
+.portrait .token {
+  position: absolute; left: 4%; top: 14%; width: 31%;
+  transform: rotate(-9deg);
+}
+.persona-thumb {
+  position: absolute; inset: 0 0 0 auto; width: 82%; height: 100%;
+  object-fit: contain; filter: drop-shadow(1px 2px 2px #0009);
+}
+.options .portrait { width: 48px; height: 40px }
+.library-main > span:last-child, .selected-main > span:last-child,
+.pair-result-main > span:last-child { min-width: 0; overflow-wrap: anywhere }
+.persona-art {
+  display: grid; width: 100%; padding: 8px; gap: 4px;
+  background: radial-gradient(ellipse at center,#473040,#111218 80%);
+  border-radius: 6px; cursor: zoom-in;
+}
+.persona-art img { width: 100%; height: clamp(160px,26dvh,240px); object-fit: contain }
+.art-viewport { min-width: 0; overflow-x: auto }
+.persona-art .art-label { font-size: 13px; color: var(--cream); justify-self: end; padding: 2px 6px }
+.persona-art[aria-expanded="true"] { cursor: zoom-out }
+.persona-art[aria-expanded="true"] img { display: block; margin: auto; width: auto; height: 60dvh; max-width: 175% }
+@media (max-width: 850px) {
+  .portrait.large { width: 65px; height: 60px }
+  .ingredient .portrait { width: 48px; height: 46px }
+}
+@media (max-width: 450px) {
+  .ingredient .portrait .token { width: 31% }
+}
+
+/* Balance special fusions against the available recipe width. */
+.multi-fusion { container-type: inline-size }
+.multi-fusion .ingredients {
+  --columns: 2;
+  --space: 26px;
+  justify-content: center;
+  gap: 12px var(--space);
+}
+.multi-fusion .ingredient {
+  position: relative;
+  flex: 0 0 calc((100% + var(--space)) / var(--columns) - var(--space));
+  gap: 10px;
+}
+.multi-fusion .ingredient small { text-wrap: balance }
+.multi-fusion .join { display: none }
+.multi-fusion .ingredient::after {
+  content: "+";
+  position: absolute;
+  left: 100%;
+  width: var(--space);
+  text-align: center;
+  font-size: 18px;
+  color: var(--cream);
+  pointer-events: none;
+}
+.multi-fusion .ingredient:last-child::after,
+.multi-fusion .ingredient:nth-of-type(2n)::after { content: none }
+@container (min-width: 640px) {
+  .multi-fusion .ingredients:not([data-count="4"]) { --columns: 3 }
+  .multi-fusion .ingredients:not([data-count="4"]) .ingredient:nth-of-type(2n):not(:last-child)::after { content: "+" }
+  .multi-fusion .ingredients:not([data-count="4"]) .ingredient:nth-of-type(3n)::after { content: none }
+}
+@container (width < 640px) {
+  .multi-fusion .ingredients { --space: 18px }
+  .multi-fusion .ingredient { gap: 6px; padding: 5px 0 }
+  .multi-fusion .ingredient strong { font-size: 15px }
+  .multi-fusion .ingredient small { font-size: 12px }
+}
+@container (width < 420px) {
+  .multi-fusion .ingredient { flex-direction: column; text-align: center; align-self: stretch }
+  .multi-fusion .ingredient .portrait { width: 74px; height: 64px }
+  .multi-fusion .ingredient::after { top: 44px }
 }

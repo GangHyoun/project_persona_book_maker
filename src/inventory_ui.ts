@@ -4,6 +4,7 @@ import type { InventoryEntry } from './inventory'
 import { skillsAtLevel, uniqueTraitIds } from './goal_recommend'
 import { skillCardLabel } from './skill_cards'
 import { abilityButton } from './ability_info'
+import { personaPortrait } from './persona_art'
 
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const norm=(s:string)=>s.toLowerCase().replace(/[\s'’·-]/g,'')
@@ -15,7 +16,12 @@ export function inventoryCards(entries: InventoryEntry[], query='') {
   }).sort((a,b)=>Number(b.status==='owned')-Number(a.status==='owned') || nameOf(byId.get(a.personaId)!).localeCompare(nameOf(byId.get(b.personaId)!),'ko'))
   return list.map(e=>{
     const p=byId.get(e.personaId)!
-    return '<article class="recipe"><div class="recipe-top"><strong>'+esc(nameOf(p))+' · Lv. '+e.level+'</strong><small>'+(e.status==='owned'?'보유 중':'전서 등록')+'</small></div>'+
+    return `<article class="recipe"><div class="recipe-top">
+      <button type="button" class="library-main" data-detail="${p.id}">
+        ${personaPortrait(p,true)}
+        <span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${e.level}</small></span>
+      </button>
+      <small>${e.status==='owned'?'보유 중':'전서 등록'}</small></div>`+
       '<p class="hint">특성 · '+esc(e.trait?traitName(e.trait):'미설정')+'</p><div class="goal-match-list">'+e.skills.map(id=>'<span>'+esc(skillName(id))+'</span>').join('')+'</div>'+
       '<div class="saved-actions"><button class="more" data-edit-inventory="'+esc(e.id)+'">수정</button><button class="more" data-delete-inventory="'+esc(e.id)+'">삭제</button></div></article>'
   }).join('') || '<div class="empty">표시할 보유 기록이 없습니다.</div>'
