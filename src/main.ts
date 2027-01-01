@@ -529,7 +529,23 @@ document.addEventListener('click',e=>{
     savedRecipes=savedRecipes.filter(r=>r.id!==el.dataset.deleteRecipe)
     comparedRecipes.delete(el.dataset.deleteRecipe); persistRecipes(); render(); return
   }
-  if(el.hasAttribute('data-clear-compare')) { comparedRecipes.clear(); render(); return }
+  if(el.dataset.removeCompare) {
+    const buttons=Array.from(document.querySelectorAll('[data-remove-compare]'))
+    const next=Math.max(0,Math.min(buttons.indexOf(el),buttons.length-2))
+    comparedRecipes.delete(el.dataset.removeCompare)
+    render()
+    const focus=document.querySelectorAll<HTMLButtonElement>('[data-remove-compare]')[next] ??
+      document.querySelector<HTMLSelectElement>('#saved-target-filter')
+    focus?.focus({preventScroll:true})
+    focus?.scrollIntoView({block:'nearest'})
+    return
+  }
+  if(el.hasAttribute('data-clear-compare')) {
+    comparedRecipes.clear()
+    render()
+    document.querySelector<HTMLSelectElement>('#saved-target-filter')?.focus()
+    return
+  }
   if(el.dataset.mode) { mode=el.dataset.mode as typeof mode; calculate(); render(); return }
   if(el.dataset.configGoal) {
     const id=el.dataset.configGoal, p=byId.get(id)
@@ -699,9 +715,17 @@ document.addEventListener('change',e=>{
     return
   }
   if(input.dataset.compare) {
-    if((input as HTMLInputElement).checked && comparedRecipes.size<3) comparedRecipes.add(input.dataset.compare)
-    else comparedRecipes.delete(input.dataset.compare)
-    const top=window.scrollY; render(); window.scrollTo(0,top); return
+    const id=input.dataset.compare
+    const before=input.getBoundingClientRect().top
+    if((input as HTMLInputElement).checked && comparedRecipes.size<3) comparedRecipes.add(id)
+    else comparedRecipes.delete(id)
+    render()
+    const checkbox=document.querySelector<HTMLInputElement>(`[data-compare="${CSS.escape(id)}"]`)
+    if(checkbox) {
+      checkbox.focus({preventScroll:true})
+      window.scrollBy(0,checkbox.getBoundingClientRect().top-before)
+    }
+    return
   }
   if(input.id==='saved-target-filter') {
     savedTargetFilter=input.value; comparedRecipes.clear(); render(); return

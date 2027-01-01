@@ -346,7 +346,7 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .saved-recipe details { margin-top: 9px; }
 .saved-recipe summary { cursor: pointer; color: var(--muted); font-size: 15px; }
 .saved-comparison { margin: 18px 0; }
-.compare-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(200px,100%),1fr)); gap: 10px; margin-top: 10px; }
+.compare-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(290px,100%),1fr)); gap: 10px; margin-top: 10px; }
 .compare-grid .recipe p { margin: 8px 0; }
 
 .ability-sources { border-top: 1px solid var(--line); margin-top: 16px; }
@@ -569,8 +569,6 @@ button:has(> .portrait.large) { --portrait-width: 88px }
 .check-task { overflow-wrap: anywhere }
 .check-notes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px }
 .check-notes span { font-size: 14px; color: #ddd5de; padding: 3px 8px; border-radius: 4px; background: #13141a }
-.saved-recipe .goal-recipe-materials { align-items: center }
-.saved-recipe .goal-recipe-materials button { font-size: 15px; padding: 8px }
 .saved-recipe .recipe-top strong { font-size: 19px }
 .saved-recipe .saved-actions .more { min-height: 42px }
 
@@ -587,4 +585,77 @@ button:has(> .portrait.large) { --portrait-width: 88px }
 @media (max-width: 460px) {
   .affinity-grid { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 5px }
   .affinity-grid img, .affinity-grid b { width: 27px; height: 27px }
+}
+.saved-recipe, .compare-grid > .recipe { min-width: 0; container-type: inline-size }
+.saved-recipe h4 { margin: 14px 0 8px }
+.saved-persona {
+  display: flex; align-items: center; text-align: left; gap: 12px; min-width: 0;
+  padding: 6px; border-radius: 6px; overflow-wrap: anywhere;
+}
+.saved-persona:hover { background: #302a33 }
+.saved-persona small { display: block; margin-top: 5px; color: var(--muted); font-size: 14px }
+.saved-compare { flex: none }
+.saved-materials {
+  display: grid; grid-template-columns: minmax(0,1fr); gap: 8px;
+}
+@container (min-width: 456px) {
+  .saved-materials { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@container (min-width: 688px) {
+  .saved-materials:has(> :nth-child(3)):not(:has(> :nth-child(4):last-child)) {
+    grid-template-columns: repeat(3,minmax(0,1fr))
+  }
+}
+.saved-materials .saved-persona { background: #24242d; padding: 9px; border: 1px solid var(--line) }
+.saved-materials .saved-persona:hover { border-color: var(--red) }
+.material-checklist label { align-items: center; padding: 8px 12px }
+.check-portrait { width: 54px; height: 54px; flex: none; object-fit: contain }
+@container (width < 420px) {
+  .saved-persona { gap: 8px; padding: 3px 0 }
+  .saved-persona:has(> .portrait) { --portrait-width: 62px }
+  .saved-persona .portrait { height: 54px }
+  .material-checklist label { gap: 8px; padding: 9px }
+  .check-portrait { width: 42px; height: 46px }
+}
+
+.saved-stage { border-top: 1px solid var(--line); padding-block: 12px 4px }
+.saved-stage h4 { margin: 0 0 10px; font-size: 16px }
+.stage-flow { display: grid; grid-template-columns: minmax(0,2fr) 40px minmax(0,1fr); align-items: center }
+.stage-flow .saved-materials { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; row-gap: 8px }
+.stage-flow .saved-persona { width: 100%; min-height: 90px; position: relative }
+.stage-flow .saved-materials .saved-persona:nth-child(even)::before {
+  content: "+"; position: absolute; right: 100%; width: 24px; text-align: center; font-size: 20px; color: var(--cream)
+}
+.stage-arrow { color: var(--red); text-align: center; font-size: 26px; font-weight: 700 }
+.stage-result .saved-persona { background: #30232c; border: 1px solid #955061; padding: 5px 10px }
+.stage-result .saved-persona:hover { border-color: var(--red) }
+.stage-result strong { font-size: 18px }
+.saved-recipe .stage-transfer { margin: 6px 0 14px; color: #d6cbd1 }
+.compare-head { display: flex; align-items: center; gap: 8px; justify-content: space-between }
+.compare-head [data-remove-compare] {
+  flex: none; color: #ffaba6; font-weight: 700; font-size: 14px; padding: 9px;
+  border-radius: 5px; border: 1px solid #69404b;
+}
+.compare-head [data-remove-compare]:hover { background: #46252d; border-color: var(--red) }
+@container (width < 780px) {
+  .stage-flow { grid-template-columns: minmax(0,1fr); grid-template-rows: auto 32px auto }
+  .stage-arrow { transform: rotate(90deg); justify-self: center }
+  .stage-flow .saved-persona { min-height: 72px }
+}
+@container (width < 480px) {
+  .stage-flow .saved-materials { grid-template-columns: minmax(0,1fr); gap: 6px }
+  .stage-flow .saved-materials .saved-persona:nth-child(even)::before { content: none }
+  .compare-head { flex-wrap: wrap }
+  .compare-head [data-remove-compare] { margin-left: auto }
+}
+
+.compare-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px }
+.compare-heading [data-clear-compare] {
+  padding: 10px 14px; border: 1px solid #a24a56; border-radius: 6px;
+  background: #40232c; color: #ffb5b5; font-size: 15px; font-weight: 700;
+}
+.compare-heading [data-clear-compare]:hover { border-color: var(--red); background: #542931 }
+@media (max-width: 400px) {
+  .compare-heading h2 { font-size: 19px }
+  .compare-heading [data-clear-compare] { padding-inline: 8px; font-size: 14px }
 }
