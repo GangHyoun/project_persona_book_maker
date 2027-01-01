@@ -1,5 +1,6 @@
+import { affinityGrid } from './affinity_grid'
 import './style.css'
-import { arcanaImage, personaImage, personaPortrait } from './persona_art'
+import { arcanaImage, personaImage, personaPortrait, enablePortraitHover } from './persona_art'
 import { skillCardBadge, showSkillCard } from './skill_cards'
 import { abilityButton, showAbilityInfo } from './ability_info'
 import { personas, byId, nameOf, arcanaName, arcanaNames, groups, available, fuse, recipesFor, skills, traits, skillName, traitName, skillInfo, externalSkillSources } from './engine'
@@ -76,7 +77,25 @@ let recipeOrder: 'asc' | 'desc' = 'asc'
 let recipeTab: 'normal' | 'treasure' = 'normal'
 let filterText = '', filterArcana = '', filterField = 'name'
 let filterCategory = ''
-let ingredientSkill = '', ingredientTrait = ''
+function abilityFilter(label: string, names: Map<string,string>, display: (id:string)=>string) {
+  const items=Array.from(names,([id,en])=>{
+    const name=display(id)
+    return {id,name,en,terms:[normalizeSearch(name),normalizeSearch(en)]}
+  }).sort((a,b)=>a.name.localeCompare(b.name,'ko'))
+  return {label,items,display,selected:''}
+}
+const filters={
+  skill:abilityFilter('스킬',skills,skillName),
+  trait:abilityFilter('특성',traits,traitName)
+}
+function getFilter(key: string) {
+  return key==='skill'||key==='trait' ? filters[key] : undefined
+}
+function pickerValue(key: string) {
+  const filter=getFilter(key)
+  if(filter) return filter.selected ? filter.display(filter.selected) : ''
+  return nameOf(byId.get(selections[key])!)
+}
 const currentLevels: Record<string,number> = {}
 let toastTimer = 0
 let activeOption = -1
@@ -105,9 +124,10 @@ function detailCard(p: Persona) {
   return `<img class="token large" src="${arcanaImage(p.arcanaId)}" alt="" loading="lazy">`
 }
 function picker(key: string, label: string) {
-  const p = byId.get(selections[key])
+  const filter=getFilter(key)
+  const placeholder=filter ? '전체 '+filter.label+' · 한글/영문 검색' : key==='target'?'이름·스킬·특성 검색':'이름 검색'
   return `<div class="picker" data-picker="${key}"><label for="pick-${key}">${label}</label>
-  <div class="input-wrap">${icon('search',18)}<input id="pick-${key}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="options-${key}" placeholder="${key==='target'?'이름·스킬·특성 검색':'이름 검색'}" value="${esc(p?nameOf(p):'')}"><span class="drop-icon">${icon('chevron',16)}</span></div>
+  <div class="input-wrap">${icon('search',18)}<input id="pick-${key}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="options-${key}" aria-autocomplete="list" placeholder="${placeholder}" value="${esc(pickerValue(key))}"><span class="drop-icon">${icon('chevron',16)}</span></div>
   <div class="options" id="options-${key}" role="listbox" hidden></div></div>`
 }
 function settings() {
@@ -144,23 +164,25 @@ function levelControls() {
     <small>기본 Lv. ${normal.baseLevel} · 보마 합체에 적용</small></div>`
 }
 function ingredientFilters() {
-  const options = (items: Map<string,string>, selected: string, display: (id: string) => string) => Array.from(items.entries())
-    .sort((a,b)=>a[1].localeCompare(b[1]))
-    .map(([id,name])=>`<option value="${esc(id)}" ${id===selected?'selected':''}>${esc(display(id))}${display(id)!==name?' ('+esc(name)+')':''}</option>`).join('')
-  return `<details class="dlc-settings ingredient-settings" ${ingredientSkill||ingredientTrait?'open':''}>
+  return `<details class="dlc-settings ingredient-settings" ${filters.skill.selected||filters.trait.selected?'open':''}>
     <summary><span>${icon('sliders',17)} 재료 스킬·특성 필터</span>${icon('chevron',15)}</summary>
-    <div class="ingredient-filters"><label>재료의 습득 스킬<select id="ingredient-skill"><option value="">전체 스킬</option>${options(skills,ingredientSkill,skillName)}</select></label>
-    <label>재료 특성<select id="ingredient-trait"><option value="">전체 특성</option>${options(traits,ingredientTrait,traitName)}</select></label>
+    <div class="ingredient-filters">
+    ${picker('skill','재료의 습득 스킬')}
+    ${picker('trait','재료 특성')}
     <p>재료의 습득 스킬과 특성을 기준으로 찾습니다. 보마는 계승 후보 특성도 포함합니다.</p></div></details>`
 }
 function recipePersona(p: Persona) {
   return `<button class="ingredient" data-detail="${p.id}">${personaPortrait(p)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span></button>`
 }
+function displayIngredients(items: Persona[]) {
+  return items.length===2 && items[0].treasureDemon && !items[1].treasureDemon
+    ? [items[1],items[0]] : items
+}
 function recipeCard(r: Recipe, i: number) {
   const isTreasure = r.ingredients.some(p=>p.treasureDemon)
   const label = isTreasure ? '보마 합체' : r.ingredients.length>2 || r.result.specialFusion ? '특수 합체' : '일반 합체'
   return `<article class="recipe ${r.ingredients.length > 2 ? 'multi-fusion' : ''} ${isTreasure?'treasure-recipe':''}"><div class="recipe-top"><span class="recipe-tag"><span></span>${label}</span><span class="recipe-number">#${String(i+1).padStart(2,'0')}</span></div>
-  <div class="ingredients" data-count="${r.ingredients.length}">${r.ingredients.map(recipePersona).join(`<span class="join">+</span>`)}</div></article>`
+  <div class="ingredients" data-count="${r.ingredients.length}">${displayIngredients(r.ingredients).map(recipePersona).join(`<span class="join">+</span>`)}</div></article>`
 }
 function matchingRecipes() {
   const q=normalizeSearch(recipeQuery)
@@ -226,9 +248,10 @@ function pairListContent() {
         ${personaPortrait(result,true)}<span><small>합체 결과</small><strong>${esc(nameOf(result))}</strong><small>${esc(arcanaName(result.arcanaId))} · Lv. ${result.baseLevel}</small></span>
       </button>
       <div class="pair-materials"><span class="pair-material-label">재료</span>
-        <button data-detail="${first.id}">${esc(nameOf(first))} <small>Lv. ${currentLevels[first.id] ?? first.baseLevel}</small></button>
-        <span class="join">+</span>
-        <button data-detail="${second.id}">${esc(nameOf(second))} <small>Lv. ${second.baseLevel}</small></button>
+        ${displayIngredients([first,second]).map(p=>{
+          const level=p===first ? currentLevels[p.id] ?? p.baseLevel : p.baseLevel
+          return `<button data-detail="${p.id}">${esc(nameOf(p))} <small>Lv. ${level}</small></button>`
+        }).join('<span class="join">+</span>')}
       </div>
     </article>`).join('')}</div>
     ${entries.length>pairVisible?`<button class="more" id="pair-more">결과 더 보기 ${icon('chevron',17)} <small>${pairVisible} / ${entries.length}</small></button>`:''}`
@@ -297,9 +320,12 @@ function libraryContent() {
     !linkedSkills.has(s.id) && [s.nameEn,skillName(s.id)].some(n=>filterField==='name'?normalizeSearch(n)===q:normalizeSearch(n).includes(q))) : []
   const unlinkedHtml = unlinked.length ? `<div class="library-count">전서에 연결되지 않은 스킬</div>
     <div class="skill-list">${unlinked.map(s=>`<span>${abilityButton('skill',s.id)} <small>${esc(s.nameEn)}${s.uniqueToName?' · '+esc(s.uniqueToName)+' 전용':''}${externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':''}</small>${skillCardBadge(s.id)}</span>`).join('')}</div>` : ''
-  el.innerHTML=`<div class="library-count">페르소나 <b>${list.length}</b></div><div class="library-grid">${list.map(p=>`<article class="library-card">
+  el.innerHTML=`<div class="library-count">페르소나 <b>${list.length}</b></div><div class="library-grid ${page==='goals'?'goal-list':''}">${list.map(p=>`<article class="library-card">
     <button class="library-main" data-detail="${p.id}">${personaPortrait(p,true)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(p.nameEn)}</small><em>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}${p.dlcGroupId?' · DLC':''}</em></span></button>
-    <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`${goalProgressHtml(p,goalBuilds[p.id],savedRecipes,enabled)}<button class="goal-config" data-config-goal="${p.id}">목표 스킬·특성 설정 및 추천</button>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
+    <button class="icon-button ${goals.has(p.id)?'saved':''}" data-goal="${p.id}" aria-label="목표 목록 ${goals.has(p.id)?'에서 제거':'에 저장'}">${icon(goals.has(p.id)?'check':'bookmark',18)}</button>${page==='goals'?`${goalProgressHtml(p,goalBuilds[p.id],savedRecipes,enabled)}<div class="goal-actions">
+      <button class="goal-config" data-config-goal="${p.id}" aria-label="${esc(nameOf(p))} 목표 스킬·특성 설정 및 추천">목표 설정 및 추천</button>
+      ${primaryRecipe(savedRecipes,p.id)?`<button data-goal-recipes="${p.id}">저장 레시피 보기</button>`:''}
+    </div>`:''}</article>`).join('')||(unlinked.length?'':'<div class="empty">표시할 페르소나가 없습니다.</div>')}</div>`+unlinkedHtml
 }
 function render() {
   closePicker()
@@ -310,8 +336,8 @@ function render() {
 function calculate() {
   searched={...selections}; limit=10; treasureLimit=10; recipeQuery=''; recipeTab='normal'
   if(mode==='target') results=recipesFor(byId.get(searched.target)!,enabled).filter(r =>
-    (!ingredientSkill || r.ingredients.some(p=>p.skills.some(s=>s.skillId===ingredientSkill))) &&
-    (!ingredientTrait || r.ingredients.some(p=>p.traitId===ingredientTrait || p.inheritanceTraitIds?.includes(ingredientTrait))))
+    (!filters.skill.selected || r.ingredients.some(p=>p.skills.some(s=>s.skillId===filters.skill.selected))) &&
+    (!filters.trait.selected || r.ingredients.some(p=>p.traitId===filters.trait.selected || p.inheritanceTraitIds?.includes(filters.trait.selected))))
   else if(pairAll) {
     const first=byId.get(searched.first)!
     pairCandidates=[]
@@ -332,7 +358,7 @@ function toast(message: string) {
 function closePicker() {
   if(openPicker) {
     const input=document.querySelector<HTMLInputElement>('#pick-'+openPicker)
-    if(input) { input.value=nameOf(byId.get(selections[openPicker])!); input.setAttribute('aria-expanded','false') }
+    if(input) { input.value=pickerValue(openPicker); input.setAttribute('aria-expanded','false'); input.removeAttribute('aria-activedescendant') }
     const list=document.querySelector<HTMLElement>('#options-'+openPicker); if(list) list.hidden=true
   }
   openPicker=''; activeOption=-1
@@ -354,6 +380,26 @@ function showOptions(key: string, query: string) {
   openPicker=key; currentQuery=query; activeOption=-1
   const list=document.querySelector<HTMLElement>('#options-'+key)!
   const q=normalizeSearch(query)
+  const filter=getFilter(key)
+  if(filter) {
+    const matches=filter.items.filter(item=>item.terms.some(term=>term.includes(q)))
+    if(q) matches.sort((a,b)=>Number(b.terms.includes(q))-Number(a.terms.includes(q)))
+    const reset=`<button type="button" tabindex="-1" role="option" id="${key}-all" data-pick="">전체 ${filter.label}</button>`
+    list.innerHTML=(!q?reset:'')+matches.map(({id,name,en})=>
+      `<button type="button" tabindex="-1" role="option" id="${key}-${esc(id)}" data-pick="${esc(id)}"><span>${esc(name)}</span><small>${esc(en)}</small></button>`
+    ).join('') || '<div class="no-options">검색 결과가 없습니다.</div>'
+    const input=document.querySelector<HTMLInputElement>('#pick-'+key)!
+    const rect=input.getBoundingClientRect()
+    const below=window.innerHeight-rect.bottom
+    const above=below<300 && rect.top>below
+    list.classList.toggle('opens-up',above)
+    list.style.maxHeight=Math.max(80,Math.min(290,(above?rect.top:below)-18))+'px'
+    list.hidden=false
+    list.scrollTop=0
+    input.removeAttribute('aria-activedescendant')
+    input.setAttribute('aria-expanded','true')
+    return
+  }
   const matches=personas.filter(p=>available(p,enabled)).map(p=>({
     p, match:!q?{rank:0,label:''}:key==='target'?targetMatch(p,q):
       pickerTerms(p,'name').some(s=>normalizeSearch(s).includes(q))?{rank:0,label:''}:undefined
@@ -365,6 +411,12 @@ function showOptions(key: string, query: string) {
   list.hidden=false; document.querySelector('#pick-'+key)?.setAttribute('aria-expanded','true')
 }
 function choose(id: string) {
+  const filter=getFilter(openPicker)
+  if(filter) {
+    filter.selected=id
+    closePicker()
+    return
+  }
   if(!openPicker || !byId.has(id)) return
   const key=openPicker; selections[key]=id; closePicker()
   const levels=document.querySelector('#level-controls')
@@ -378,6 +430,14 @@ function commitPicker() {
   if(!openPicker) return true
   const input=document.querySelector<HTMLInputElement>('#pick-'+openPicker)
   const q=normalizeSearch(input?.value || '')
+  const filter=getFilter(openPicker)
+  if(filter) {
+    if(!q) { choose(''); return true }
+    const matches=filter.items.filter(item=>item.terms.includes(q))
+    if(matches.length===1) { choose(matches[0].id); return true }
+    toast('목록에서 '+filter.label+' 항목을 선택해 주세요.')
+    return false
+  }
   const selected=byId.get(selections[openPicker])!
   if(q===normalizeSearch(nameOf(selected)) || q===normalizeSearch(selected.nameEn)) { closePicker(); return true }
   const matches=personas.filter(p=>available(p,enabled) && q &&
@@ -391,8 +451,6 @@ function detail(id: string) {
   if(!p||!dialog) return
   lastFocus=document.activeElement as HTMLElement
   const statNames: Record<string,string>={strength:'힘',magic:'마',endurance:'내',agility:'속',luck:'운'}
-  const affinityNames: Record<string,string>={physical:'물리',gun:'총격',fire:'화염',ice:'빙결',electric:'전격',wind:'질풍',psy:'염동',nuclear:'핵열',bless:'축복',curse:'주원'}
-  const affinityValues: Record<string,string>={wk:'약',rs:'내',nu:'무',rp:'반',ab:'흡','-':'—'}
   dialog.innerHTML=`<div class="dialog-content"><button class="dialog-close icon-button" id="close-dialog" aria-label="닫기">${icon('close')}</button>
   <span class="kicker">PERSONA DETAILS</span><div class="detail-title">${detailCard(p)}<div><h2>${esc(nameOf(p))}</h2><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></div></div>
   <button type="button" class="persona-art" aria-expanded="false">
@@ -400,7 +458,7 @@ function detail(id: string) {
     <span class="art-label">확대</span>
   </button>
   <h3>기본 능력치</h3><div class="stat-grid">${Object.entries(p.stats).map(([k,v])=>`<span>${statNames[k]||k} <b>${v}</b></span>`).join('')}</div>
-  <h3>속성 내성</h3><div class="affinity-grid">${Object.entries(p.affinities).map(([k,v])=>`<span class="aff-${esc(v)}">${affinityNames[k]||k} <b>${affinityValues[v]||esc(v)}</b></span>`).join('')}</div>
+  <h3>속성 내성</h3>${affinityGrid(p)}
   <h3>기본 특성</h3><p>${p.traitId?abilityButton('trait',p.traitId):'정보 없음'}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>abilityButton('trait',id)).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
   <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${abilityButton('skill',s.skillId)} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
   <button class="primary" data-goal="${p.id}">${icon(goals.has(p.id)?'check':'bookmark',18)} ${goals.has(p.id)?'목표 목록에서 제거':'목표 목록에 저장'}</button>
@@ -427,7 +485,7 @@ document.addEventListener('click',e=>{
     showAbilityInfo(el.dataset.abilityKind,el.dataset.abilityId); return
   }
   if(el.dataset.skillCard) { showSkillCard(el.dataset.skillCard); return }
-  if(el.dataset.pick) { choose(el.dataset.pick); return }
+  if(el.dataset.pick!==undefined) { choose(el.dataset.pick); return }
   if(el.dataset.page) { navigate(el.dataset.page as Page); return }
   if(el.hasAttribute('data-add-inventory')) { editInventory(); return }
   if(el.dataset.recipeInventory) {
@@ -471,7 +529,23 @@ document.addEventListener('click',e=>{
     savedRecipes=savedRecipes.filter(r=>r.id!==el.dataset.deleteRecipe)
     comparedRecipes.delete(el.dataset.deleteRecipe); persistRecipes(); render(); return
   }
-  if(el.hasAttribute('data-clear-compare')) { comparedRecipes.clear(); render(); return }
+  if(el.dataset.removeCompare) {
+    const buttons=Array.from(document.querySelectorAll('[data-remove-compare]'))
+    const next=Math.max(0,Math.min(buttons.indexOf(el),buttons.length-2))
+    comparedRecipes.delete(el.dataset.removeCompare)
+    render()
+    const focus=document.querySelectorAll<HTMLButtonElement>('[data-remove-compare]')[next] ??
+      document.querySelector<HTMLSelectElement>('#saved-target-filter')
+    focus?.focus({preventScroll:true})
+    focus?.scrollIntoView({block:'nearest'})
+    return
+  }
+  if(el.hasAttribute('data-clear-compare')) {
+    comparedRecipes.clear()
+    render()
+    document.querySelector<HTMLSelectElement>('#saved-target-filter')?.focus()
+    return
+  }
   if(el.dataset.mode) { mode=el.dataset.mode as typeof mode; calculate(); render(); return }
   if(el.dataset.configGoal) {
     const id=el.dataset.configGoal, p=byId.get(id)
@@ -579,18 +653,25 @@ document.addEventListener('keydown',e=>{
     document.querySelector<HTMLElement>('#tab-'+recipeTab)?.focus({preventScroll:true})
     return
   }
+  if(e.isComposing) return
   if(!openPicker || (e.target as HTMLElement).id!=='pick-'+openPicker) return
+  if(e.key==='Tab' && getFilter(openPicker)) {
+    if(!commitPicker()) closePicker()
+    return
+  }
   const options=Array.from(document.querySelectorAll<HTMLButtonElement>('#options-'+openPicker+' [data-pick]'))
   if(e.key==='Escape') { closePicker(); e.preventDefault() }
   if(e.key==='ArrowDown'||e.key==='ArrowUp') {
     e.preventDefault(); if(!options.length) return
     activeOption=activeOption<0?(e.key==='ArrowDown'?0:options.length-1):(activeOption+(e.key==='ArrowDown'?1:-1)+options.length)%options.length
     options.forEach((o,i)=>o.classList.toggle('highlight',i===activeOption))
+    if(options[activeOption].id) (e.target as HTMLElement).setAttribute('aria-activedescendant',options[activeOption].id)
     options[activeOption].scrollIntoView({block:'nearest'})
   }
   if(e.key==='Enter' && options.length) {
     e.preventDefault()
     if(activeOption>=0 || currentQuery.trim()) choose(options[Math.max(0,activeOption)].dataset.pick!)
+    else if(getFilter(openPicker)) commitPicker()
     else closePicker()
   }
 })
@@ -634,9 +715,17 @@ document.addEventListener('change',e=>{
     return
   }
   if(input.dataset.compare) {
-    if((input as HTMLInputElement).checked && comparedRecipes.size<3) comparedRecipes.add(input.dataset.compare)
-    else comparedRecipes.delete(input.dataset.compare)
-    const top=window.scrollY; render(); window.scrollTo(0,top); return
+    const id=input.dataset.compare
+    const before=input.getBoundingClientRect().top
+    if((input as HTMLInputElement).checked && comparedRecipes.size<3) comparedRecipes.add(id)
+    else comparedRecipes.delete(id)
+    render()
+    const checkbox=document.querySelector<HTMLInputElement>(`[data-compare="${CSS.escape(id)}"]`)
+    if(checkbox) {
+      checkbox.focus({preventScroll:true})
+      window.scrollBy(0,checkbox.getBoundingClientRect().top-before)
+    }
+    return
   }
   if(input.id==='saved-target-filter') {
     savedTargetFilter=input.value; comparedRecipes.clear(); render(); return
@@ -657,8 +746,6 @@ document.addEventListener('change',e=>{
     const value=Math.max(p.baseLevel,Math.min(99,Math.floor(Number(input.value)||p.baseLevel)))
     currentLevels[p.id]=value; input.value=String(value); return
   }
-  if(el.id==='ingredient-skill') { ingredientSkill=el.value; return }
-  if(el.id==='ingredient-trait') { ingredientTrait=el.value; return }
   if(el.id==='field') { filterField=el.value; libraryContent(); return }
   if(el.id==='category-filter') { filterCategory=el.value; libraryContent(); return }
   if(el.id==='arcana-filter') { filterArcana=el.value; libraryContent(); return }
@@ -675,5 +762,6 @@ document.addEventListener('change',e=>{
     const details=document.querySelector<HTMLDetailsElement>('.dlc-settings'); if(details) details.open=true
   }
 })
+enablePortraitHover()
 calculate()
 render()
