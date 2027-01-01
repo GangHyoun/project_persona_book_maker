@@ -174,11 +174,15 @@ function ingredientFilters() {
 function recipePersona(p: Persona) {
   return `<button class="ingredient" data-detail="${p.id}">${personaPortrait(p)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span></button>`
 }
+function displayIngredients(items: Persona[]) {
+  return items.length===2 && items[0].treasureDemon && !items[1].treasureDemon
+    ? [items[1],items[0]] : items
+}
 function recipeCard(r: Recipe, i: number) {
   const isTreasure = r.ingredients.some(p=>p.treasureDemon)
   const label = isTreasure ? '보마 합체' : r.ingredients.length>2 || r.result.specialFusion ? '특수 합체' : '일반 합체'
   return `<article class="recipe ${r.ingredients.length > 2 ? 'multi-fusion' : ''} ${isTreasure?'treasure-recipe':''}"><div class="recipe-top"><span class="recipe-tag"><span></span>${label}</span><span class="recipe-number">#${String(i+1).padStart(2,'0')}</span></div>
-  <div class="ingredients" data-count="${r.ingredients.length}">${r.ingredients.map(recipePersona).join(`<span class="join">+</span>`)}</div></article>`
+  <div class="ingredients" data-count="${r.ingredients.length}">${displayIngredients(r.ingredients).map(recipePersona).join(`<span class="join">+</span>`)}</div></article>`
 }
 function matchingRecipes() {
   const q=normalizeSearch(recipeQuery)
@@ -244,9 +248,10 @@ function pairListContent() {
         ${personaPortrait(result,true)}<span><small>합체 결과</small><strong>${esc(nameOf(result))}</strong><small>${esc(arcanaName(result.arcanaId))} · Lv. ${result.baseLevel}</small></span>
       </button>
       <div class="pair-materials"><span class="pair-material-label">재료</span>
-        <button data-detail="${first.id}">${esc(nameOf(first))} <small>Lv. ${currentLevels[first.id] ?? first.baseLevel}</small></button>
-        <span class="join">+</span>
-        <button data-detail="${second.id}">${esc(nameOf(second))} <small>Lv. ${second.baseLevel}</small></button>
+        ${displayIngredients([first,second]).map(p=>{
+          const level=p===first ? currentLevels[p.id] ?? p.baseLevel : p.baseLevel
+          return `<button data-detail="${p.id}">${esc(nameOf(p))} <small>Lv. ${level}</small></button>`
+        }).join('<span class="join">+</span>')}
       </div>
     </article>`).join('')}</div>
     ${entries.length>pairVisible?`<button class="more" id="pair-more">결과 더 보기 ${icon('chevron',17)} <small>${pairVisible} / ${entries.length}</small></button>`:''}`
