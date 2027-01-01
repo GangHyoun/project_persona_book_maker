@@ -315,7 +315,7 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .goal-editor h3 small { color: var(--muted); font-size: 14px; }
 .goal-editor select, .goal-editor input { max-width: 100%; }
 .goal-add { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.goal-add input, .goal-add select { min-width: 0; flex: 1 1 150px; padding: 9px; background: #15151c; color: var(--cream); border: 1px solid var(--line); border-radius: 5px; }
+.goal-skill-picker { flex: 1; min-width: 0 }
 .goal-add .more { width: auto; margin: 0; }
 .goal-chips, .goal-match-list, .goal-recipe-materials { display: flex; flex-wrap: wrap; gap: 6px; }
 .goal-chips button, .goal-match-list span, .goal-recipe-materials button { padding: 5px 8px; border: 1px solid var(--line); border-radius: 5px; font-size: 14px; }
@@ -326,10 +326,10 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .goal-match-list .match-inherit { color: #e9c48b; }
 .goal-match-list .match-missing { color: #ed9995; }
 .goal-editor .primary { margin-top: 16px; }
-.goal-trait-picker { position: relative; }
-.goal-trait-picker input { width: 100%; padding: 10px 12px; background: #15151c; color: var(--cream); border: 1px solid var(--line); border-radius: 5px; }
-.goal-trait-picker .options button { justify-content: space-between; }
-.goal-trait-picker .options small { color: var(--muted); font-size: 14px; }
+:is(.goal-trait-picker, .goal-skill-picker) { position: relative; }
+:is(.goal-trait-picker, .goal-skill-picker) input { width: 100%; padding: 10px 12px; background: #15151c; color: var(--cream); border: 1px solid var(--line); border-radius: 5px; }
+:is(.goal-trait-picker, .goal-skill-picker) .options button { justify-content: space-between; }
+:is(.goal-trait-picker, .goal-skill-picker) .options small { color: var(--muted); font-size: 14px; }
 
 .goal-affinities { margin: 0 0 16px; }
 .goal-affinities h3 { margin-top: 0; }
@@ -488,21 +488,20 @@ button:has(> .portrait.large) { --portrait-width: 88px }
 /* Goal editor */
 .goal-editor .recipe-tabs { grid-template-columns: repeat(3,minmax(0,1fr)) }
 .goal-editor .hint { margin: 8px 0 }
-.goal-trait-picker .options { overscroll-behavior: contain }
-.goal-trait-picker .options.opens-up { top: auto; bottom: calc(100% + 5px) }
-.goal-trait-picker .options button { min-height: 42px; font-size: 16px; text-align: left }
-.goal-trait-picker .options small { text-align: right; margin: 0 }
-.goal-trait-picker .options button.highlight { background: #5a3040 }
-.goal-add select { font-size: 16px }
+:is(.goal-trait-picker, .goal-skill-picker) .options { overscroll-behavior: contain }
+:is(.goal-trait-picker, .goal-skill-picker) .options.opens-up { top: auto; bottom: calc(100% + 5px) }
+:is(.goal-trait-picker, .goal-skill-picker) .options button { min-height: 42px; font-size: 16px; text-align: left }
+:is(.goal-trait-picker, .goal-skill-picker) .options small { text-align: right; margin: 0 }
+:is(.goal-trait-picker, .goal-skill-picker) .options button.highlight { background: #5a3040 }
+.goal-skill-picker .options button { flex-wrap: wrap; gap: 3px 8px }
 #goal-trait-info:not(:empty) { margin-right: 16px }
 .goal-editor .goal-chips .hint { margin: 0 }
 @media (max-width: 540px) {
   .goal-editor { padding: 14px }
   .goal-editor .recipe-tabs button { font-size: 14px; padding-inline: 0; word-break: keep-all }
-  .goal-editor .affinity-grid span { flex-direction: column; text-align: center; padding: 5px 0; font-size: 14px }
-  .goal-editor .affinity-grid b { margin: 0 }
-  .goal-add input { flex-basis: 100% }
-  .goal-trait-picker .options button { flex-wrap: wrap; gap: 2px 8px }
+  .goal-add { position: relative }
+  .goal-add .goal-skill-picker { position: static }
+  :is(.goal-trait-picker, .goal-skill-picker) .options button { flex-wrap: wrap; gap: 2px 8px }
 }
 
 /* Goal progress */

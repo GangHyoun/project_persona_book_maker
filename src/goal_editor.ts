@@ -23,13 +23,101 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   let useInventory=true
   let currentRecommendations:Recommendation[]=[]
   let multiResults:MultiRecommendation[]=[], multiKey=''
-  function skillOptions() {
-    const q=norm(query)
-    return [...skillInfo.values()].filter(s=>!draft.skills.includes(s.id) &&
-      (!s.uniqueToName || target.skills.some(t=>t.skillId===s.id)) &&
-      (!q || [skillName(s.id),s.nameEn].some(n=>norm(n).includes(q))))
-      .sort((a,b)=>skillName(a.id).localeCompare(skillName(b.id),'ko'))
-      .slice(0,100).map(s=>'<option value="'+esc(s.id)+'">'+esc(skillName(s.id))+' · '+esc(s.nameEn)+skillCardLabel(s.id)+(externalSkillSources.get(s.id)==='Network Fusion'?' · 네트워크 합체':'')+'</option>').join('')
+  const allowedSkills=[...skillInfo.values()]
+    .filter(s=>!s.uniqueToName || target.skills.some(t=>t.skillId===s.id))
+    .map(s=>({...s,name:skillName(s.id),terms:[norm(skillName(s.id)),norm(s.nameEn)]}))
+    .sort((a,b)=>a.name.localeCompare(b.name,'ko'))
+  let selectedSkill=''
+  function skillMatches(value: string) {
+    const q=norm(value)
+    const matches=allowedSkills.filter(s=>!draft.skills.includes(s.id) && s.terms.some(term=>term.includes(q)))
+    return q?matches.sort((a,b)=>Number(b.terms.includes(q))-Number(a.terms.includes(q))):matches
+  }
+  function skillPicker() {
+    const full=draft.skills.length>=8
+    return `<div class="goal-add"><div class="goal-skill-picker">
+      <input id="goal-skill-query" role="combobox" aria-autocomplete="list" aria-expanded="false"
+        aria-controls="goal-skill-options" autocomplete="off" aria-label="목표 스킬 검색"
+        placeholder="${full?'최대 8개까지 추가 가능':'스킬 이름 검색'}" value="${esc(query)}" ${full?'disabled':''}>
+      <div class="options" id="goal-skill-options" role="listbox" hidden></div>
+    </div><button type="button" class="more" data-add ${full||(!selectedSkill&&!norm(query))?'disabled':''}>추가</button></div>`
+  }
+  function bindSkillPicker() {
+    const input=dialog.querySelector<HTMLInputElement>('#goal-skill-query')!
+    const list=dialog.querySelector<HTMLElement>('#goal-skill-options')!
+    const add=dialog.querySelector<HTMLButtonElement>('[data-add]')!
+    let active=-1
+    function close() {
+      list.hidden=true
+      input.setAttribute('aria-expanded','false')
+      input.removeAttribute('aria-activedescendant')
+      active=-1
+    }
+    function show() {
+      const matches=skillMatches(selectedSkill?'':query)
+      list.innerHTML=matches.map(({id,name,nameEn})=>{
+        const info=skillCardLabel(id)+(externalSkillSources.get(id)==='Network Fusion'?' · 네트워크 합체':'')
+        return `<button type="button" role="option" tabindex="-1" id="goal-option-${esc(id)}"
+          data-skill-option="${esc(id)}" aria-selected="${id===selectedSkill}">
+          <span>${esc(name+info)}</span><small>${esc(nameEn)}</small></button>`
+      }).join('') || '<div class="no-options">검색 결과가 없습니다.</div>'
+      active=-1
+      list.hidden=false
+      positionOptions()
+      list.scrollTop=0
+      input.setAttribute('aria-expanded','true')
+      input.removeAttribute('aria-activedescendant')
+      add.disabled=!selectedSkill && (!norm(query)||!matches.length)
+    }
+    function select(id:string) {
+      selectedSkill=id
+      input.value=query=skillName(id)
+      add.disabled=false
+      close()
+    }
+    input.onfocus=()=>{ input.select(); show() }
+    input.onclick=()=>{ if(list.hidden) { input.select(); show() } }
+    input.oninput=()=>{ selectedSkill=''; query=input.value; show() }
+    input.onblur=close
+    list.onmousedown=e=>{ if((e.target as Element).closest('button')) e.preventDefault() }
+    list.onclick=e=>{
+      const id=(e.target as Element).closest('button')?.dataset.skillOption
+      if(id) select(id)
+    }
+    input.onkeydown=e=>{
+      if(e.isComposing) return
+      if(e.key==='Escape' && !list.hidden) {
+        e.preventDefault(); e.stopPropagation(); close(); return
+      }
+      if(e.key==='Enter') {
+        e.preventDefault()
+        if(list.hidden) { add.click(); return }
+        const id=list.querySelectorAll('button')[Math.max(active,0)]?.dataset.skillOption
+        if(id) select(id)
+        return
+      }
+      if(e.key!=='ArrowDown' && e.key!=='ArrowUp') return
+      e.preventDefault()
+      if(list.hidden) show()
+      const options=list.querySelectorAll('button')
+      if(!options.length) return
+      options[active]?.classList.remove('highlight')
+      const step=e.key==='ArrowDown'?1:-1
+      active=active<0?(step===1?0:options.length-1):(active+step+options.length)%options.length
+      const option=options[active]
+      option.classList.add('highlight')
+      input.setAttribute('aria-activedescendant',option.id)
+      if(option.offsetTop<list.scrollTop) list.scrollTop=option.offsetTop
+      else if(option.offsetTop+option.offsetHeight>list.scrollTop+list.clientHeight)
+        list.scrollTop=option.offsetTop+option.offsetHeight-list.clientHeight
+    }
+    add.onclick=()=>{
+      const id=selectedSkill || (norm(query) && skillMatches(query)[0]?.id)
+      if(!id || draft.skills.length>=8 || draft.skills.includes(id)) return
+      draft.skills.push(id)
+      query=selectedSkill=''
+      render()
+    }
   }
   function traitMatches() {
     const q=norm(traitQuery)
@@ -37,8 +125,8 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
       (!q || [traitName(id),traits.get(id)||id].some(n=>norm(n).includes(q))))
       .sort((a,b)=>traitName(a).localeCompare(traitName(b),'ko'))
   }
-  function positionTraits() {
-    const list=dialog.querySelector<HTMLElement>('#goal-trait-options')
+  function positionOptions() {
+    const list=dialog.querySelector<HTMLElement>('.options:not([hidden])')
     if(!list || list.hidden) return
     const bounds=dialog.getBoundingClientRect()
     const field=list.parentElement!.getBoundingClientRect()
@@ -50,12 +138,12 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     list.classList.toggle('opens-up',up)
     list.style.maxHeight=Math.max(0,Math.min(280,up?above:below))+'px'
   }
-  dialog.addEventListener('scroll',positionTraits)
+  dialog.addEventListener('scroll',positionOptions)
   const controller=new AbortController()
   for(const viewport of [window,window.visualViewport]) {
-    viewport?.addEventListener('resize',positionTraits,{signal:controller.signal})
+    viewport?.addEventListener('resize',positionOptions,{signal:controller.signal})
   }
-  window.visualViewport?.addEventListener('scroll',positionTraits,{signal:controller.signal})
+  window.visualViewport?.addEventListener('scroll',positionOptions,{signal:controller.signal})
   function showTraitOptions() {
     const list=dialog.querySelector<HTMLElement>('#goal-trait-options')
     const input=dialog.querySelector<HTMLInputElement>('#goal-trait-query')
@@ -64,7 +152,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     if(activeTrait>=ids.length) activeTrait=ids.length-1
     list.innerHTML=ids.map((id,i)=>'<button type="button" role="option" id="goal-trait-option-'+i+'" data-trait-option="'+esc(id)+'" aria-selected="'+(i===activeTrait)+'" class="'+(i===activeTrait?'highlight':'')+'">'+esc(traitName(id))+' <small>'+esc(traits.get(id)||id)+'</small></button>').join('') || '<div class="no-options">검색 결과가 없습니다.</div>'
     list.hidden=false
-    positionTraits()
+    positionOptions()
     input.setAttribute('aria-expanded','true')
     if(activeTrait>=0) {
       input.setAttribute('aria-activedescendant','goal-trait-option-'+activeTrait)
@@ -129,7 +217,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     if(tab==='edit') {
       dialog.innerHTML=head+affinitySummary()+tabs+'<h3>목표 스킬 <small>'+draft.skills.length+' / 8</small></h3>'+
         '<div class="goal-chips">'+(draft.skills.map(id=>'<span class="ability-chip">'+abilityButton('skill',id)+'<button data-remove="'+esc(id)+'" aria-label="'+esc(skillName(id))+' 제거">×</button></span>').join('') || '<span class="hint">스킬을 추가해 주세요.</span>')+'</div>'+
-        '<div class="goal-add"><input id="goal-skill-query" placeholder="스킬 이름 검색" value="'+esc(query)+'" aria-label="스킬 검색"><select id="goal-skill-select" aria-label="추가할 스킬">'+skillOptions()+'</select><button class="more" data-add '+(draft.skills.length>=8?'disabled':'')+'>추가</button></div>'+
+        skillPicker()+
         '<h3>목표 특성</h3><div class="goal-trait-picker"><input id="goal-trait-query" role="combobox" autocomplete="off" aria-expanded="false" aria-controls="goal-trait-options" placeholder="특성 이름 검색" aria-label="특성 검색" value="'+esc(traitQuery || (draft.trait?traitName(draft.trait):''))+'">'+
         '<div class="options" id="goal-trait-options" role="listbox" hidden></div></div>'+
         '<p class="hint" id="goal-current-trait">선택한 특성 · '+esc(draft.trait?traitName(draft.trait):'없음')+'</p>'+
@@ -137,6 +225,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
         '<button class="text-link" data-clear-trait>특성 선택 해제</button>'+
         '<p class="hint">직접 습득할 수 있는 스킬은 추천에서 따로 표시합니다.</p>'+
         '<button class="primary" data-save>목표 설정 저장</button><p class="goal-save-status" role="status" aria-live="polite"></p>'
+      bindSkillPicker()
     } else if(tab==='multi') {
       const key=JSON.stringify([draft.skills,draft.trait,plan,useInventory])
       if(key!==multiKey) { multiResults=recommendMulti(target,draft,enabled,useInventory?inventory:[]); multiKey=key }
@@ -203,11 +292,6 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
   }
   dialog.addEventListener('input',e=>{
     const el=e.target as HTMLInputElement
-    if(el.id==='goal-skill-query') {
-      query=el.value
-      const select=dialog.querySelector<HTMLSelectElement>('#goal-skill-select')
-      if(select) select.innerHTML=skillOptions()
-    }
     if(el.id==='goal-trait-query') {
       traitQuery=el.value
       activeTrait=-1; showTraitOptions()
@@ -291,11 +375,6 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     if(el.hasAttribute('data-reset-levels')) { plan.materialLevels={}; refreshPlan(); return }
     if(el.dataset.tab) { tab=el.dataset.tab==='edit'?'edit':el.dataset.tab==='multi'?'multi':'recommend'; visible=10; render(); return }
     if(el.dataset.remove) { draft.skills=draft.skills.filter(id=>id!==el.dataset.remove); render(); return }
-    if(el.hasAttribute('data-add')) {
-      const id=dialog.querySelector<HTMLSelectElement>('#goal-skill-select')?.value
-      if(id && draft.skills.length<8 && !draft.skills.includes(id)) { draft.skills.push(id); query=''; render() }
-      return
-    }
     if(el.dataset.saveRecipe!==undefined) {
       const rec=currentRecommendations[Number(el.dataset.saveRecipe)]
       if(rec) {
