@@ -13,6 +13,25 @@
   --cream: #f3e5cf;
 }
 * { box-sizing: border-box }
+@media (forced-colors: none) {
+  @supports selector(::-webkit-scrollbar) {
+    ::-webkit-scrollbar { width: 10px; height: 10px }
+    ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent }
+    ::-webkit-scrollbar-button { display: none; width: 0; height: 0 }
+    ::-webkit-scrollbar-thumb {
+      background: #777581;
+      background-clip: padding-box;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      min-height: 32px;
+    }
+    ::-webkit-scrollbar-thumb:hover { background-color: var(--red) }
+    ::-webkit-scrollbar-thumb:active { background-color: #ff8895 }
+  }
+  @supports not selector(::-webkit-scrollbar) {
+    * { scrollbar-width: thin; scrollbar-color: #777581 transparent }
+  }
+}
 body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 85% 40%, #211a24 0, transparent 48%), var(--bg) }
 button, input, select { font: inherit }
 button { cursor: pointer; color: inherit }
@@ -380,9 +399,10 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 /* Keep the arcana visible beside the full silhouette. */
 .portrait {
   position: relative; display: block; flex: none;
-  width: 76px; height: 64px;
+  width: var(--portrait-width); height: 64px;
 }
-.portrait.large { width: 88px; height: 78px }
+button:has(> .portrait.large) { --portrait-width: 88px }
+.portrait.large { height: 78px }
 .portrait .token {
   position: absolute; left: 4%; top: 14%; width: 31%;
   transform: rotate(-9deg);
@@ -391,7 +411,8 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
   position: absolute; inset: 0 0 0 auto; width: 82%; height: 100%;
   object-fit: contain; filter: drop-shadow(1px 2px 2px #0009);
 }
-.options .portrait { width: 48px; height: 40px }
+.options button { --portrait-width: 48px }
+.options .portrait { height: 40px }
 .library-main > span:last-child, .selected-main > span:last-child,
 .pair-result-main > span:last-child { min-width: 0; overflow-wrap: anywhere }
 .persona-art {
@@ -405,8 +426,10 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .persona-art[aria-expanded="true"] { cursor: zoom-out }
 .persona-art[aria-expanded="true"] img { display: block; margin: auto; width: auto; height: 60dvh; max-width: 175% }
 @media (max-width: 850px) {
-  .portrait.large { width: 65px; height: 60px }
-  .ingredient .portrait { width: 48px; height: 46px }
+  button:has(> .portrait.large) { --portrait-width: 65px }
+  .portrait.large { height: 60px }
+  .ingredient { --portrait-width: 48px }
+  .ingredient .portrait { height: 46px }
 }
 @media (max-width: 450px) {
   .ingredient .portrait .token { width: 31% }
@@ -452,7 +475,8 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 }
 @container (width < 420px) {
   .multi-fusion .ingredient { flex-direction: column; text-align: center; align-self: stretch }
-  .multi-fusion .ingredient .portrait { width: 74px; height: 64px }
+  .multi-fusion .ingredient { --portrait-width: 74px }
+  .multi-fusion .ingredient .portrait { height: 64px }
   .multi-fusion .ingredient::after { top: 44px }
 }
 

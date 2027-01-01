@@ -1,6 +1,6 @@
 import { affinityGrid } from './affinity_grid'
 import './style.css'
-import { arcanaImage, personaImage, personaPortrait } from './persona_art'
+import { arcanaImage, personaImage, personaPortrait, enablePortraitHover } from './persona_art'
 import { skillCardBadge, showSkillCard } from './skill_cards'
 import { abilityButton, showAbilityInfo } from './ability_info'
 import { personas, byId, nameOf, arcanaName, arcanaNames, groups, available, fuse, recipesFor, skills, traits, skillName, traitName, skillInfo, externalSkillSources } from './engine'
@@ -674,5 +674,6 @@ document.addEventListener('change',e=>{
     const details=document.querySelector<HTMLDetailsElement>('.dlc-settings'); if(details) details.open=true
   }
 })
+enablePortraitHover()
 calculate()
 render()

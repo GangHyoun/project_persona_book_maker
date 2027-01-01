@@ -1,8 +1,9 @@
+import { personaImage } from './persona_art'
 import { byId, nameOf, skillName, traitName } from './engine'
 import type { SavedRecipe } from './saved_recipes'
 import { normalizePlan } from './goal_recommend'
 
-type Item = { key: string; label: string; materialId?: string; notes?: string[] }
+type Item = { key: string; label: string; personaId: string; materialId?: string; notes?: string[] }
 type Stage = { title: string; items: Item[] }
 const esc=(s:string)=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 
@@ -15,17 +16,17 @@ export function checklistStages(recipe: SavedRecipe): Stage[] {
     for(const id of ids) {
       const p=byId.get(id)!
       const required=plan.materialLevels[id]??p.baseLevel
-      items.push({key:prefix+':material:'+id,label:nameOf(p)+' 준비 · Lv. '+required,materialId:id})
+      items.push({personaId:id,key:prefix+':material:'+id,label:nameOf(p)+' 준비 · Lv. '+required,materialId:id})
       if(required>p.baseLevel && !plan.inventoryMaterials[id]) {
-        items.push({key:prefix+':level:'+id,label:nameOf(p)+' Lv. '+required+'까지 육성'})
+        items.push({personaId:id,key:prefix+':level:'+id,label:nameOf(p)+' Lv. '+required+'까지 육성'})
       }
       for(const skill of plan.cardSkills[id]||[]) {
-        items.push({key:prefix+':card:'+id+':'+skill,label:nameOf(p)+'에 '+skillName(skill)+' 카드 부여'})
+        items.push({personaId:id,key:prefix+':card:'+id+':'+skill,label:nameOf(p)+'에 '+skillName(skill)+' 카드 부여'})
       }
     }
-    items.push({key:prefix+':fusion',label:nameOf(target)+' 합체 및 계승 확인',
+    items.push({personaId:targetId,key:prefix+':fusion',label:nameOf(target)+' 합체 및 계승 확인',
       notes:[...build.skills.map(skillName),...(build.trait?['특성 · '+traitName(build.trait)]:[])]})
-    if(level && level>target.baseLevel) items.push({key:prefix+':result-level',label:nameOf(target)+' Lv. '+level+'까지 육성'})
+    if(level && level>target.baseLevel) items.push({personaId:targetId,key:prefix+':result-level',label:nameOf(target)+' Lv. '+level+'까지 육성'})
     stages.push({title:(stages.length+1)+'단계 · '+nameOf(target),items})
   }
   if(recipe.step) add(recipe.step.targetId,recipe.step.ingredientIds,recipe.step.build,'step',recipe.step.level)
@@ -50,6 +51,7 @@ export function checklistHtml(recipe: SavedRecipe) {
     <progress aria-label="합체 진행률" value="${done.size}" max="${total}"></progress>
     ${stages.map(stage=>`<section><h4>${esc(stage.title)}</h4><div class="material-checklist">
       ${stage.items.map(item=>`<label><input type="checkbox" data-check-recipe="${esc(recipe.id)}" data-check-key="${esc(item.key)}" ${done.has(item.key)?'checked':''}>
+        <img class="check-portrait" src="${personaImage(byId.get(item.personaId)!)}" alt="" loading="lazy">
         <span class="check-task">${esc(item.label)}${item.notes?.length?
           `<span class="check-notes">${item.notes.map(note=>`<span>${esc(note)}</span>`).join('')}</span>`:''}</span></label>`).join('')}
     </div></section>`).join('')}</details>`
