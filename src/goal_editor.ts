@@ -1,3 +1,4 @@
+import { affinityGrid } from './affinity_grid'
 import { skillInfo, traits, skillName, traitName, nameOf, byId, externalSkillSources } from './engine'
 import type { Persona } from './engine'
 import { recommend, uniqueTraitIds, normalizePlan, cardTeachSkills } from './goal_recommend'
@@ -96,10 +97,7 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     hideTraitOptions()
   }
   function affinitySummary() {
-    const names: Record<string,string>={physical:'물리',gun:'총격',fire:'화염',ice:'빙결',electric:'전격',wind:'질풍',psy:'염동',nuclear:'핵열',bless:'축복',curse:'주원'}
-    const values: Record<string,string>={wk:'약',rs:'내',nu:'무',rp:'반',ab:'흡','-':'—'}
-    return '<section class="goal-affinities"><h3>기본 상성</h3><div class="affinity-grid">'+Object.entries(target.affinities).map(([key,value])=>
-      '<span class="aff-'+esc(value)+'">'+esc(names[key]||key)+' <b>'+esc(values[value]||value)+'</b></span>').join('')+'</div></section>'
+    return '<section class="goal-affinities"><h3>기본 상성</h3>'+affinityGrid(target)+'</section>'
   }
   function planSettings() {
     return '<details class="goal-plan-settings" id="goal-plan-settings"><summary>추천 조건 설정</summary>'+

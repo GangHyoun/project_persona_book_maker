@@ -151,10 +151,9 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .detail-title { display: flex; align-items: center; gap: 13px; margin: 12px 0 20px }
 .dialog-content h3 { font-size: 14px; margin: 17px 0 8px; color: #e5d6c6 }
 .dialog-content p { font-size: 14px; color: #c5bbc1 }
-.stat-grid, .affinity-grid, .skill-list { display: flex; flex-wrap: wrap; gap: 5px }
-.stat-grid span, .affinity-grid span, .skill-list span { background: #292730; border: 1px solid #3c3943; border-radius: 4px; padding: 6px 8px; font-size: 14px; color: #c9c2c9 }
-.stat-grid b, .affinity-grid b { color: var(--cream); margin-left: 3px }
-.aff-wk b { color: #ff7772 }.aff-rp b,.aff-ab b { color: #86d3c2 }
+.stat-grid, .skill-list { display: flex; flex-wrap: wrap; gap: 5px }
+.stat-grid span, .skill-list span { background: #292730; border: 1px solid #3c3943; border-radius: 4px; padding: 6px 8px; font-size: 14px; color: #c9c2c9 }
+.stat-grid b { color: var(--cream); margin-left: 3px }
 .skill-list small { color: #a69aa4; margin-left: 3px }
 .skill-card-tag {
   display: inline-block;
@@ -311,8 +310,6 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .goal-affinities { margin: 0 0 16px; }
 .goal-affinities h3 { margin-top: 0; }
 .goal-save-status { color: #9fd6af; font-size: 15px; margin-top: 8px; }
-.goal-editor .aff-wk { border-color: #9a5353; }
-.goal-editor .aff-rs, .goal-editor .aff-nu, .goal-editor .aff-rp, .goal-editor .aff-ab { border-color: #527765; }
 
 .goal-plan-settings, .goal-material-settings { border: 1px solid var(--line); border-radius: 5px; padding: 10px; margin: 10px 0; }
 .goal-plan-settings summary, .goal-material-settings summary { cursor: pointer; color: var(--cream); font-size: 15px; }
@@ -461,8 +458,6 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 
 /* Goal editor */
 .goal-editor .recipe-tabs { grid-template-columns: repeat(3,minmax(0,1fr)) }
-.goal-editor .affinity-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)) }
-.goal-editor .affinity-grid span { display: flex; justify-content: space-between; font-size: 15px }
 .goal-editor .hint { margin: 8px 0 }
 .goal-trait-picker .options { overscroll-behavior: contain }
 .goal-trait-picker .options.opens-up { top: auto; bottom: calc(100% + 5px) }
@@ -519,3 +514,18 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .saved-recipe .goal-recipe-materials button { font-size: 15px; padding: 8px }
 .saved-recipe .recipe-top strong { font-size: 19px }
 .saved-recipe .saved-actions .more { min-height: 42px }
+
+.affinity-grid {
+  display: grid; grid-template-columns: repeat(10,minmax(0,1fr)); gap: 3px;
+}
+.affinity-grid span {
+  display: grid; justify-items: center; align-items: center;
+  background: #14141b; padding: 5px 0; border-radius: 5px; gap: 4px;
+}
+.affinity-grid img { max-width: 100%; height: auto; object-fit: contain }
+.affinity-grid .affinity-icon { filter: brightness(0) invert(1) }
+.affinity-grid b { display: grid; place-items: center; height: 32px; color: var(--muted) }
+@media (max-width: 460px) {
+  .affinity-grid { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 5px }
+  .affinity-grid img, .affinity-grid b { width: 27px; height: 27px }
+}

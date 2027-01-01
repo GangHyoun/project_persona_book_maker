@@ -1,3 +1,4 @@
+import { affinityGrid } from './affinity_grid'
 import './style.css'
 import { arcanaImage, personaImage, personaPortrait } from './persona_art'
 import { skillCardBadge, showSkillCard } from './skill_cards'
@@ -391,8 +392,6 @@ function detail(id: string) {
   if(!p||!dialog) return
   lastFocus=document.activeElement as HTMLElement
   const statNames: Record<string,string>={strength:'힘',magic:'마',endurance:'내',agility:'속',luck:'운'}
-  const affinityNames: Record<string,string>={physical:'물리',gun:'총격',fire:'화염',ice:'빙결',electric:'전격',wind:'질풍',psy:'염동',nuclear:'핵열',bless:'축복',curse:'주원'}
-  const affinityValues: Record<string,string>={wk:'약',rs:'내',nu:'무',rp:'반',ab:'흡','-':'—'}
   dialog.innerHTML=`<div class="dialog-content"><button class="dialog-close icon-button" id="close-dialog" aria-label="닫기">${icon('close')}</button>
   <span class="kicker">PERSONA DETAILS</span><div class="detail-title">${detailCard(p)}<div><h2>${esc(nameOf(p))}</h2><small>${esc(p.nameEn)} · ${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></div></div>
   <button type="button" class="persona-art" aria-expanded="false">
@@ -400,7 +399,7 @@ function detail(id: string) {
     <span class="art-label">확대</span>
   </button>
   <h3>기본 능력치</h3><div class="stat-grid">${Object.entries(p.stats).map(([k,v])=>`<span>${statNames[k]||k} <b>${v}</b></span>`).join('')}</div>
-  <h3>속성 내성</h3><div class="affinity-grid">${Object.entries(p.affinities).map(([k,v])=>`<span class="aff-${esc(v)}">${affinityNames[k]||k} <b>${affinityValues[v]||esc(v)}</b></span>`).join('')}</div>
+  <h3>속성 내성</h3>${affinityGrid(p)}
   <h3>기본 특성</h3><p>${p.traitId?abilityButton('trait',p.traitId):'정보 없음'}</p>${p.inheritanceTraitIds?.length ? `<h3>계승 후보 특성</h3><p>${p.inheritanceTraitIds.map(id=>abilityButton('trait',id)).join(' · ')}</p>` : ''}<h3>습득 스킬</h3>
   <div class="skill-list">${p.skills.map(s=>`<span title="${esc(skills.get(s.skillId)||s.skillId)}">${abilityButton('skill',s.skillId)} <small>${s.initial?'초기':s.learnLevel?'Lv. '+s.learnLevel:'—'}</small>${skillCardBadge(s.skillId)}</span>`).join('')}</div>
   <button class="primary" data-goal="${p.id}">${icon(goals.has(p.id)?'check':'bookmark',18)} ${goals.has(p.id)?'목표 목록에서 제거':'목표 목록에 저장'}</button>
