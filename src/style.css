@@ -125,7 +125,8 @@ input[type=checkbox] { accent-color: var(--red) }
 .hint { display: flex; align-items: start; gap: 6px; color: #9e98a2; font-size: 11px; line-height: 1.65; margin: 13px 2px }
 .hint svg { color: #e16a67; margin-top: 2px }
 .empty { padding: 25px; color: var(--muted); border: 1px dashed var(--line); border-radius: 7px; font-size: 14px }
-.pair-output { padding: 0 }
+.recipe.pair-output { padding: 0 }
+.pair-answer .ingredient { color: #f3eee6; flex: 0 1 auto }
 .pair-output > .recipe { border: 0 }
 .pair-answer { display: flex; gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 12px 17px; font-size: 14px; color: var(--red) }
 .text-link { color: #ffe5d3; font-weight: 700; text-decoration: underline; text-underline-offset: 3px }
