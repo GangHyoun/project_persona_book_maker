@@ -77,7 +77,25 @@ let recipeOrder: 'asc' | 'desc' = 'asc'
 let recipeTab: 'normal' | 'treasure' = 'normal'
 let filterText = '', filterArcana = '', filterField = 'name'
 let filterCategory = ''
-let ingredientSkill = '', ingredientTrait = ''
+function abilityFilter(label: string, names: Map<string,string>, display: (id:string)=>string) {
+  const items=Array.from(names,([id,en])=>{
+    const name=display(id)
+    return {id,name,en,terms:[normalizeSearch(name),normalizeSearch(en)]}
+  }).sort((a,b)=>a.name.localeCompare(b.name,'ko'))
+  return {label,items,display,selected:''}
+}
+const filters={
+  skill:abilityFilter('스킬',skills,skillName),
+  trait:abilityFilter('특성',traits,traitName)
+}
+function getFilter(key: string) {
+  return key==='skill'||key==='trait' ? filters[key] : undefined
+}
+function pickerValue(key: string) {
+  const filter=getFilter(key)
+  if(filter) return filter.selected ? filter.display(filter.selected) : ''
+  return nameOf(byId.get(selections[key])!)
+}
 const currentLevels: Record<string,number> = {}
 let toastTimer = 0
 let activeOption = -1
@@ -106,9 +124,10 @@ function detailCard(p: Persona) {
   return `<img class="token large" src="${arcanaImage(p.arcanaId)}" alt="" loading="lazy">`
 }
 function picker(key: string, label: string) {
-  const p = byId.get(selections[key])
+  const filter=getFilter(key)
+  const placeholder=filter ? '전체 '+filter.label+' · 한글/영문 검색' : key==='target'?'이름·스킬·특성 검색':'이름 검색'
   return `<div class="picker" data-picker="${key}"><label for="pick-${key}">${label}</label>
-  <div class="input-wrap">${icon('search',18)}<input id="pick-${key}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="options-${key}" placeholder="${key==='target'?'이름·스킬·특성 검색':'이름 검색'}" value="${esc(p?nameOf(p):'')}"><span class="drop-icon">${icon('chevron',16)}</span></div>
+  <div class="input-wrap">${icon('search',18)}<input id="pick-${key}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="options-${key}" aria-autocomplete="list" placeholder="${placeholder}" value="${esc(pickerValue(key))}"><span class="drop-icon">${icon('chevron',16)}</span></div>
   <div class="options" id="options-${key}" role="listbox" hidden></div></div>`
 }
 function settings() {
@@ -145,13 +164,11 @@ function levelControls() {
     <small>기본 Lv. ${normal.baseLevel} · 보마 합체에 적용</small></div>`
 }
 function ingredientFilters() {
-  const options = (items: Map<string,string>, selected: string, display: (id: string) => string) => Array.from(items.entries())
-    .sort((a,b)=>a[1].localeCompare(b[1]))
-    .map(([id,name])=>`<option value="${esc(id)}" ${id===selected?'selected':''}>${esc(display(id))}${display(id)!==name?' ('+esc(name)+')':''}</option>`).join('')
-  return `<details class="dlc-settings ingredient-settings" ${ingredientSkill||ingredientTrait?'open':''}>
+  return `<details class="dlc-settings ingredient-settings" ${filters.skill.selected||filters.trait.selected?'open':''}>
     <summary><span>${icon('sliders',17)} 재료 스킬·특성 필터</span>${icon('chevron',15)}</summary>
-    <div class="ingredient-filters"><label>재료의 습득 스킬<select id="ingredient-skill"><option value="">전체 스킬</option>${options(skills,ingredientSkill,skillName)}</select></label>
-    <label>재료 특성<select id="ingredient-trait"><option value="">전체 특성</option>${options(traits,ingredientTrait,traitName)}</select></label>
+    <div class="ingredient-filters">
+    ${picker('skill','재료의 습득 스킬')}
+    ${picker('trait','재료 특성')}
     <p>재료의 습득 스킬과 특성을 기준으로 찾습니다. 보마는 계승 후보 특성도 포함합니다.</p></div></details>`
 }
 function recipePersona(p: Persona) {
@@ -311,8 +328,8 @@ function render() {
 function calculate() {
   searched={...selections}; limit=10; treasureLimit=10; recipeQuery=''; recipeTab='normal'
   if(mode==='target') results=recipesFor(byId.get(searched.target)!,enabled).filter(r =>
-    (!ingredientSkill || r.ingredients.some(p=>p.skills.some(s=>s.skillId===ingredientSkill))) &&
-    (!ingredientTrait || r.ingredients.some(p=>p.traitId===ingredientTrait || p.inheritanceTraitIds?.includes(ingredientTrait))))
+    (!filters.skill.selected || r.ingredients.some(p=>p.skills.some(s=>s.skillId===filters.skill.selected))) &&
+    (!filters.trait.selected || r.ingredients.some(p=>p.traitId===filters.trait.selected || p.inheritanceTraitIds?.includes(filters.trait.selected))))
   else if(pairAll) {
     const first=byId.get(searched.first)!
     pairCandidates=[]
@@ -333,7 +350,7 @@ function toast(message: string) {
 function closePicker() {
   if(openPicker) {
     const input=document.querySelector<HTMLInputElement>('#pick-'+openPicker)
-    if(input) { input.value=nameOf(byId.get(selections[openPicker])!); input.setAttribute('aria-expanded','false') }
+    if(input) { input.value=pickerValue(openPicker); input.setAttribute('aria-expanded','false'); input.removeAttribute('aria-activedescendant') }
     const list=document.querySelector<HTMLElement>('#options-'+openPicker); if(list) list.hidden=true
   }
   openPicker=''; activeOption=-1
@@ -355,6 +372,26 @@ function showOptions(key: string, query: string) {
   openPicker=key; currentQuery=query; activeOption=-1
   const list=document.querySelector<HTMLElement>('#options-'+key)!
   const q=normalizeSearch(query)
+  const filter=getFilter(key)
+  if(filter) {
+    const matches=filter.items.filter(item=>item.terms.some(term=>term.includes(q)))
+    if(q) matches.sort((a,b)=>Number(b.terms.includes(q))-Number(a.terms.includes(q)))
+    const reset=`<button type="button" tabindex="-1" role="option" id="${key}-all" data-pick="">전체 ${filter.label}</button>`
+    list.innerHTML=(!q?reset:'')+matches.map(({id,name,en})=>
+      `<button type="button" tabindex="-1" role="option" id="${key}-${esc(id)}" data-pick="${esc(id)}"><span>${esc(name)}</span><small>${esc(en)}</small></button>`
+    ).join('') || '<div class="no-options">검색 결과가 없습니다.</div>'
+    const input=document.querySelector<HTMLInputElement>('#pick-'+key)!
+    const rect=input.getBoundingClientRect()
+    const below=window.innerHeight-rect.bottom
+    const above=below<300 && rect.top>below
+    list.classList.toggle('opens-up',above)
+    list.style.maxHeight=Math.max(80,Math.min(290,(above?rect.top:below)-18))+'px'
+    list.hidden=false
+    list.scrollTop=0
+    input.removeAttribute('aria-activedescendant')
+    input.setAttribute('aria-expanded','true')
+    return
+  }
   const matches=personas.filter(p=>available(p,enabled)).map(p=>({
     p, match:!q?{rank:0,label:''}:key==='target'?targetMatch(p,q):
       pickerTerms(p,'name').some(s=>normalizeSearch(s).includes(q))?{rank:0,label:''}:undefined
@@ -366,6 +403,12 @@ function showOptions(key: string, query: string) {
   list.hidden=false; document.querySelector('#pick-'+key)?.setAttribute('aria-expanded','true')
 }
 function choose(id: string) {
+  const filter=getFilter(openPicker)
+  if(filter) {
+    filter.selected=id
+    closePicker()
+    return
+  }
   if(!openPicker || !byId.has(id)) return
   const key=openPicker; selections[key]=id; closePicker()
   const levels=document.querySelector('#level-controls')
@@ -379,6 +422,14 @@ function commitPicker() {
   if(!openPicker) return true
   const input=document.querySelector<HTMLInputElement>('#pick-'+openPicker)
   const q=normalizeSearch(input?.value || '')
+  const filter=getFilter(openPicker)
+  if(filter) {
+    if(!q) { choose(''); return true }
+    const matches=filter.items.filter(item=>item.terms.includes(q))
+    if(matches.length===1) { choose(matches[0].id); return true }
+    toast('목록에서 '+filter.label+' 항목을 선택해 주세요.')
+    return false
+  }
   const selected=byId.get(selections[openPicker])!
   if(q===normalizeSearch(nameOf(selected)) || q===normalizeSearch(selected.nameEn)) { closePicker(); return true }
   const matches=personas.filter(p=>available(p,enabled) && q &&
@@ -426,7 +477,7 @@ document.addEventListener('click',e=>{
     showAbilityInfo(el.dataset.abilityKind,el.dataset.abilityId); return
   }
   if(el.dataset.skillCard) { showSkillCard(el.dataset.skillCard); return }
-  if(el.dataset.pick) { choose(el.dataset.pick); return }
+  if(el.dataset.pick!==undefined) { choose(el.dataset.pick); return }
   if(el.dataset.page) { navigate(el.dataset.page as Page); return }
   if(el.hasAttribute('data-add-inventory')) { editInventory(); return }
   if(el.dataset.recipeInventory) {
@@ -578,18 +629,25 @@ document.addEventListener('keydown',e=>{
     document.querySelector<HTMLElement>('#tab-'+recipeTab)?.focus({preventScroll:true})
     return
   }
+  if(e.isComposing) return
   if(!openPicker || (e.target as HTMLElement).id!=='pick-'+openPicker) return
+  if(e.key==='Tab' && getFilter(openPicker)) {
+    if(!commitPicker()) closePicker()
+    return
+  }
   const options=Array.from(document.querySelectorAll<HTMLButtonElement>('#options-'+openPicker+' [data-pick]'))
   if(e.key==='Escape') { closePicker(); e.preventDefault() }
   if(e.key==='ArrowDown'||e.key==='ArrowUp') {
     e.preventDefault(); if(!options.length) return
     activeOption=activeOption<0?(e.key==='ArrowDown'?0:options.length-1):(activeOption+(e.key==='ArrowDown'?1:-1)+options.length)%options.length
     options.forEach((o,i)=>o.classList.toggle('highlight',i===activeOption))
+    if(options[activeOption].id) (e.target as HTMLElement).setAttribute('aria-activedescendant',options[activeOption].id)
     options[activeOption].scrollIntoView({block:'nearest'})
   }
   if(e.key==='Enter' && options.length) {
     e.preventDefault()
     if(activeOption>=0 || currentQuery.trim()) choose(options[Math.max(0,activeOption)].dataset.pick!)
+    else if(getFilter(openPicker)) commitPicker()
     else closePicker()
   }
 })
@@ -656,8 +714,6 @@ document.addEventListener('change',e=>{
     const value=Math.max(p.baseLevel,Math.min(99,Math.floor(Number(input.value)||p.baseLevel)))
     currentLevels[p.id]=value; input.value=String(value); return
   }
-  if(el.id==='ingredient-skill') { ingredientSkill=el.value; return }
-  if(el.id==='ingredient-trait') { ingredientTrait=el.value; return }
   if(el.id==='field') { filterField=el.value; libraryContent(); return }
   if(el.id==='category-filter') { filterCategory=el.value; libraryContent(); return }
   if(el.id==='arcana-filter') { filterArcana=el.value; libraryContent(); return }

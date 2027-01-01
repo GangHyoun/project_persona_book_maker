@@ -112,7 +112,12 @@ h2 { font-size: 23px; font-weight: 800; letter-spacing: -.055em; line-height: 1.
 .dlc-body { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 0 0 14px }
 .ingredient-filters { display: grid; gap: 10px; padding-bottom: 14px }
 .ingredient-filters label { display: grid; gap: 5px; color: #c9c1c6; font-size: 14px }
-.ingredient-filters select { width: 100%; min-width: 0 }
+.ingredient-filters .picker { min-width: 0; margin: 0 }
+.ingredient-filters .options { overscroll-behavior: contain }
+.ingredient-filters .options.opens-up { top: auto; bottom: calc(100% + 5px) }
+.ingredient-filters .options button { min-height: 42px; justify-content: space-between; flex-wrap: wrap; gap: 3px 8px; font-size: 15px }
+.ingredient-filters .options small { margin: 0; font-size: 13px }
+.ingredient-filters [data-pick=""] { color: var(--cream); border-bottom: 1px solid var(--line) }
 .ingredient-filters p { color: var(--muted); font-size: 14px; line-height: 1.5 }
 .check-row { display: flex; gap: 6px; align-items: center; color: #c9c1c6; font-size: 14px }
 .check-row:first-child { grid-column: 1/-1; color: var(--cream) }
