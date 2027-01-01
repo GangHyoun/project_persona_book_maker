@@ -2,7 +2,7 @@ import { byId, nameOf, skillName, traitName } from './engine'
 import type { SavedRecipe } from './saved_recipes'
 import { normalizePlan } from './goal_recommend'
 
-type Item = { key: string; label: string; materialId?: string }
+type Item = { key: string; label: string; materialId?: string; notes?: string[] }
 type Stage = { title: string; items: Item[] }
 const esc=(s:string)=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 
@@ -23,9 +23,8 @@ export function checklistStages(recipe: SavedRecipe): Stage[] {
         items.push({key:prefix+':card:'+id+':'+skill,label:nameOf(p)+'에 '+skillName(skill)+' 카드 부여'})
       }
     }
-    items.push({key:prefix+':fusion',label:nameOf(target)+' 합체 및 계승 확인'+
-      (build.skills.length?' · '+build.skills.map(skillName).join(', '):'')+
-      (build.trait?' · '+traitName(build.trait):'')})
+    items.push({key:prefix+':fusion',label:nameOf(target)+' 합체 및 계승 확인',
+      notes:[...build.skills.map(skillName),...(build.trait?['특성 · '+traitName(build.trait)]:[])]})
     if(level && level>target.baseLevel) items.push({key:prefix+':result-level',label:nameOf(target)+' Lv. '+level+'까지 육성'})
     stages.push({title:(stages.length+1)+'단계 · '+nameOf(target),items})
   }
@@ -47,9 +46,12 @@ export function checklistHtml(recipe: SavedRecipe) {
   const stages=checklistStages(recipe)
   const done=checklistDone(recipe)
   const total=stages.reduce((n,s)=>n+s.items.length,0)
-  return `<details class="fusion-checklist" open><summary>합체 과정 체크리스트 <span data-check-count>${done.size} / ${total}</span></summary>
+  return `<details class="fusion-checklist" open><summary>합체 과정 체크리스트 <span data-check-count aria-live="polite">${done.size} / ${total}</span></summary>
+    <progress aria-label="합체 진행률" value="${done.size}" max="${total}"></progress>
     ${stages.map(stage=>`<section><h4>${esc(stage.title)}</h4><div class="material-checklist">
-      ${stage.items.map(item=>`<label><input type="checkbox" data-check-recipe="${esc(recipe.id)}" data-check-key="${esc(item.key)}" ${done.has(item.key)?'checked':''}> ${esc(item.label)}</label>`).join('')}
+      ${stage.items.map(item=>`<label><input type="checkbox" data-check-recipe="${esc(recipe.id)}" data-check-key="${esc(item.key)}" ${done.has(item.key)?'checked':''}>
+        <span class="check-task">${esc(item.label)}${item.notes?.length?
+          `<span class="check-notes">${item.notes.map(note=>`<span>${esc(note)}</span>`).join('')}</span>`:''}</span></label>`).join('')}
     </div></section>`).join('')}</details>`
 }
 

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "physical",
+    "type": "element",
+    "labelKo": "물리",
+    "symbol": "물",
+    "imagePath": "/images/affinities/physical.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "gun",
+    "type": "element",
+    "labelKo": "총격",
+    "symbol": "총",
+    "imagePath": "/images/affinities/gun.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "fire",
+    "type": "element",
+    "labelKo": "화염",
+    "symbol": "화",
+    "imagePath": "/images/affinities/fire.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 80
+  },
+  {
+    "id": "ice",
+    "type": "element",
+    "labelKo": "빙결",
+    "symbol": "빙",
+    "imagePath": "/images/affinities/ice.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 12
+  },
+  {
+    "id": "electric",
+    "type": "element",
+    "labelKo": "전격",
+    "symbol": "전",
+    "imagePath": "/images/affinities/electric.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "wind",
+    "type": "element",
+    "labelKo": "질풍",
+    "symbol": "풍",
+    "imagePath": "/images/affinities/wind.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 17
+  },
+  {
+    "id": "psy",
+    "type": "element",
+    "labelKo": "염동",
+    "symbol": "염",
+    "imagePath": "/images/affinities/psy.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "nuclear",
+    "type": "element",
+    "labelKo": "핵열",
+    "symbol": "핵",
+    "imagePath": "/images/affinities/nuclear.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "bless",
+    "type": "element",
+    "labelKo": "축복",
+    "symbol": "축",
+    "imagePath": "/images/affinities/bless.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "curse",
+    "type": "element",
+    "labelKo": "주원",
+    "symbol": "주",
+    "imagePath": "/images/affinities/curse.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "wk",
+    "type": "affinity",
+    "labelKo": "약점",
+    "symbol": "弱",
+    "imagePath": "/images/affinities/wk.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "rs",
+    "type": "affinity",
+    "labelKo": "내성",
+    "symbol": "耐",
+    "imagePath": "/images/affinities/rs.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "nu",
+    "type": "affinity",
+    "labelKo": "무효",
+    "symbol": "無",
+    "imagePath": "/images/affinities/nu.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 77
+  },
+  {
+    "id": "rp",
+    "type": "affinity",
+    "labelKo": "반사",
+    "symbol": "反",
+    "imagePath": "/images/affinities/rp.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 3
+  },
+  {
+    "id": "ab",
+    "type": "affinity",
+    "labelKo": "흡수",
+    "symbol": "吸",
+    "imagePath": "/images/affinities/ab.webp",
+    "width": 64,
+    "height": 64,
+    "videoFile": "2026-12-30 19-37-51.mp4",
+    "timeSeconds": 77
+  }
+]

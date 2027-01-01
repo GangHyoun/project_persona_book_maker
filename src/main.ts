@@ -153,11 +153,14 @@ function ingredientFilters() {
     <label>재료 특성<select id="ingredient-trait"><option value="">전체 특성</option>${options(traits,ingredientTrait,traitName)}</select></label>
     <p>재료의 습득 스킬과 특성을 기준으로 찾습니다. 보마는 계승 후보 특성도 포함합니다.</p></div></details>`
 }
+function recipePersona(p: Persona) {
+  return `<button class="ingredient" data-detail="${p.id}">${personaPortrait(p)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span></button>`
+}
 function recipeCard(r: Recipe, i: number) {
   const isTreasure = r.ingredients.some(p=>p.treasureDemon)
   const label = isTreasure ? '보마 합체' : r.ingredients.length>2 || r.result.specialFusion ? '특수 합체' : '일반 합체'
   return `<article class="recipe ${r.ingredients.length > 2 ? 'multi-fusion' : ''} ${isTreasure?'treasure-recipe':''}"><div class="recipe-top"><span class="recipe-tag"><span></span>${label}</span><span class="recipe-number">#${String(i+1).padStart(2,'0')}</span></div>
-  <div class="ingredients" data-count="${r.ingredients.length}">${r.ingredients.map(p=>`<button class="ingredient" data-detail="${p.id}">${personaPortrait(p)}<span><strong>${esc(nameOf(p))}</strong><small>${esc(arcanaName(p.arcanaId))} · Lv. ${p.baseLevel}</small></span></button>`).join(`<span class="join">+</span>`)}</div></article>`
+  <div class="ingredients" data-count="${r.ingredients.length}">${r.ingredients.map(recipePersona).join(`<span class="join">+</span>`)}</div></article>`
 }
 function matchingRecipes() {
   const q=normalizeSearch(recipeQuery)
@@ -254,7 +257,7 @@ function fusionResults() {
     const a=byId.get(searched.first)!, b=byId.get(searched.second)!
     return `<section class="results"><div class="section-head"><div><h2>합체 결과</h2></div></div>
     <div class="recipe pair-output">${recipeCard({ingredients:[a,b],result:pairResult || a},0)}
-    <div class="pair-answer">${icon('arrow')} ${pairResult ? `<button data-detail="${pairResult.id}" class="text-link">${esc(nameOf(pairResult))} · Lv. ${pairResult.baseLevel}</button>` : '이 조합은 합체할 수 없습니다.'}</div></div>
+    <div class="pair-answer">${icon('arrow')} ${pairResult ? recipePersona(pairResult) : '이 조합은 합체할 수 없습니다.'}</div></div>
     <p class="hint">보마 합체는 일반 재료의 현재 레벨을 기준으로 계산합니다.</p></section>`
   }
   return `<section class="results"><div class="section-head"><div><h2>${esc(nameOf(byId.get(searched.target)!))} 합체 레시피 <span class="count">${results.length}</span></h2></div>
@@ -609,9 +612,13 @@ document.addEventListener('change',e=>{
     if(recipe) {
       updateChecklist(recipe,input.dataset.checkKey,(input as HTMLInputElement).checked)
       persistRecipes()
-      const count=input.closest('.fusion-checklist')?.querySelector<HTMLElement>('[data-check-count]')
-      const total=input.closest('.fusion-checklist')?.querySelectorAll('input[type="checkbox"]').length
-      if(count) count.textContent=checklistDone(recipe).size+' / '+total
+      const checklist=input.closest('.fusion-checklist')
+      const count=checklist?.querySelector('[data-check-count]')
+      const progress=checklist?.querySelector('progress')
+      if(count && progress) {
+        progress.value=checklistDone(recipe).size
+        count.textContent=progress.value+' / '+progress.max
+      }
     }
     return
   }

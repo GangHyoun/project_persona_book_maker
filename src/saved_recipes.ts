@@ -117,13 +117,15 @@ export function goalProgressHtml(target: Persona, build: GoalBuild | undefined, 
   currentPlan.cardSkills=plan.cardSkills
   currentPlan.inventoryMaterials=plan.inventoryMaterials
   const result=scoreRecipe(target,{...build,plan:currentPlan},{result:target,ingredients},saved.treasureLevel)
-  const missing=result.skills.filter(s=>s.status==='missing'||s.status==='capacity').map(s=>skillName(s.id)+' · '+skillLabel(s))
-  if(result.trait==='missing') missing.push(traitName(build.trait)+' · 특성')
+  const missing=result.skills.filter(s=>s.status==='missing'||s.status==='capacity')
+    .map(s=>({link:abilityButton('skill',s.id),reason:skillLabel(s)}))
+  if(result.trait==='missing') missing.push({link:abilityButton('trait',build.trait),reason:'특성 계승 불가'})
   const ready=ingredients.filter(p=>saved.preparedIds?.includes(p.id)).length
   return '<div class="goal-progress"><div class="goal-progress-head"><strong>예상 목표 충족 '+result.matched+' / '+total+'</strong>'+
     '<span>재료 준비 '+ready+' / '+ingredients.length+'</span></div>'+
     (!valid||result.blocked.length?'<p class="goal-blocked">합체 조건 확인 필요'+(result.blocked.length?' · '+esc(result.blocked.join(' · ')):'')+'</p>':'')+
-    (missing.length?'<p class="goal-blocked">부족한 항목 · '+esc(missing.join(', '))+'</p>':total?'<p class="hint">설정한 목표 항목을 충족할 수 있습니다.</p>':'<p class="hint">설정한 목표 항목이 없습니다.</p>')+
+    (missing.length?`<details open class="goal-missing"><summary>부족한 항목 ${missing.length}개</summary>
+      <ul>${missing.map(item=>`<li>${item.link}<span>${esc(item.reason)}</span></li>`).join('')}</ul></details>`:total?'<p class="hint">설정한 목표 항목을 충족할 수 있습니다.</p>':'<p class="hint">설정한 목표 항목이 없습니다.</p>')+
     '<button class="text-link" data-goal-recipes="'+esc(target.id)+'">저장 레시피·재료 준비 보기</button></div>'
 }
 export function savedRecipesPage(list: SavedRecipe[], enabled: Set<string>, selected: Set<string>, targetFilter: string) {
