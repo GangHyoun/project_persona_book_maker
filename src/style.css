@@ -305,9 +305,6 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .pair-materials button { padding: 5px 8px; border: 1px solid var(--line); border-radius: 5px; font-size: 15px; }
 .pair-materials button:hover { border-color: var(--red); }
 
-.library-card:has(.goal-config) { flex-wrap: wrap; }
-.goal-config { width: 100%; text-align: left; padding: 8px 10px; margin-top: 5px; border: 1px solid var(--line); border-radius: 5px; color: var(--cream); font-size: 15px; }
-.goal-config:hover { border-color: var(--red); }
 .goal-editor { width: min(680px, calc(100% - 24px)); padding: 22px; overflow-y: auto; }
 .goal-editor-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
 .goal-editor h2 { margin: 4px 0 0; }
@@ -352,12 +349,6 @@ dialog::backdrop { background: #08080dbb; backdrop-filter: blur(3px) }
 .compare-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(200px,100%),1fr)); gap: 10px; margin-top: 10px; }
 .compare-grid .recipe p { margin: 8px 0; }
 
-.goal-progress { width: 100%; border-top: 1px solid var(--line); padding-top: 9px; font-size: 15px; }
-.goal-progress-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px 12px; }
-.goal-progress-head strong { color: #9fd6af; }
-.goal-progress-head span { color: var(--muted); }
-.goal-progress p { margin: 6px 0; overflow-wrap: anywhere; }
-.goal-progress .text-link { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
 .ability-sources { border-top: 1px solid var(--line); margin-top: 16px; }
 .ability-sources .source-row { display: grid; grid-template-columns: 100px 1fr; gap: 8px; margin: 10px 0; font-size: 15px; line-height: 1.6; }
 .ability-sources .source-row strong { color: var(--cream); }
@@ -505,12 +496,54 @@ button:has(> .portrait.large) { --portrait-width: 88px }
 }
 
 /* Goal progress */
-.library-grid:has(.goal-progress) { align-items: start; grid-template-columns: repeat(auto-fill,minmax(min(355px,100%),1fr)) }
-.library-card:has(.goal-progress) { padding: 16px; gap: 10px }
-.goal-progress { min-width: 0; line-height: 1.55; padding-top: 14px }
-.goal-progress-head { font-variant-numeric: tabular-nums }
-.goal-missing { margin: 12px 0 6px; background: #15151c; border-radius: 6px; padding: 0 12px }
-.goal-missing summary { cursor: pointer; color: #ffaba6; font-weight: 700; padding: 10px 0 }
+.library-grid.goal-list { grid-template-columns: minmax(0,1fr); gap: 12px }
+.goal-list .library-card {
+  display: grid; grid-template-columns: minmax(270px, 1fr) minmax(300px, 1.5fr) 170px 34px;
+  grid-template-areas: "persona progress actions toggle";
+  gap: clamp(16px,2vw,32px); padding: 16px 20px;
+}
+.goal-list .library-main { grid-area: persona; align-self: start; min-height: 86px }
+.goal-list .library-main strong { font-size: 19px }
+.goal-list .icon-button { grid-area: toggle }
+.goal-progress { grid-area: progress; min-width: 0; font-size: 15px; line-height: 1.5 }
+.goal-progress p { margin: 6px 0; overflow-wrap: anywhere }
+.goal-progress > .hint:only-child { font-size: 15px }
+.goal-progress-head { display: grid; grid-template-columns: 1fr 1fr; gap: 22px }
+.goal-meter span { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 5px; color: #d3cfd6 }
+.goal-meter b { color: var(--cream); font-variant-numeric: tabular-nums; white-space: nowrap }
+.goal-meter progress {
+  width: 100%; display: block; height: 5px; margin: 7px 0 3px; border: 0;
+  border-radius: 5px; overflow: hidden; background: #393943; color: #87dac0; appearance: none;
+}
+.goal-meter:last-child progress { color: #efbc84 }
+.goal-meter progress::-webkit-progress-bar { background: #393943 }
+.goal-meter progress::-webkit-progress-value { background: currentColor }
+.goal-meter progress::-moz-progress-bar { background: currentColor }
+.goal-actions { grid-area: actions; display: grid; gap: 6px }
+.goal-actions button {
+  border: 1px solid #46434e; border-radius: 6px; color: var(--cream);
+  min-height: 40px; font-size: 15px; font-weight: 700; padding: 6px 8px;
+}
+.goal-actions .goal-config { background: #302e38 }
+.goal-actions button:hover { border-color: var(--red) }
+.goal-missing { margin-top: 4px }
+.goal-missing summary { cursor: pointer; color: #ffaba6; font-weight: 700; padding: 8px 0 }
+.goal-list .library-card:has(.goal-missing[open]) { align-items: start }
+.goal-list .library-card:has(.goal-missing[open]) .icon-button { margin-top: 26px }
+@media (max-width: 960px) {
+  .goal-list .library-card {
+    grid-template-areas: "persona toggle" "progress progress" "actions actions";
+    grid-template-columns: minmax(0,1fr) 34px;
+    gap: 12px; padding: 14px;
+  }
+  .goal-actions { grid-auto-flow: column; grid-auto-columns: 1fr }
+  .goal-progress { border-top: 1px solid var(--line); padding-top: 12px }
+  .goal-progress-head { gap: 14px }
+}
+@media (max-width: 420px) {
+  .goal-meter span { flex-direction: column; gap: 0 }
+  .goal-actions button { font-size: 14px; padding-inline: 3px }
+}
 .goal-missing ul { list-style: none; margin: 0; padding: 0 }
 .goal-missing li {
   display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline;
@@ -518,8 +551,6 @@ button:has(> .portrait.large) { --portrait-width: 88px }
 }
 .goal-missing button { font-weight: 700; text-align: left }
 .goal-missing li span { color: #c3bdc6; font-size: 14px; word-break: keep-all }
-.goal-config, .goal-progress .text-link { min-height: 42px }
-.goal-config { text-align: center; font-weight: 700; background: #292730 }
 
 /* Saved recipe steps */
 .fusion-checklist { margin: 18px 0; border-block: 1px solid var(--line); padding: 4px 0 }

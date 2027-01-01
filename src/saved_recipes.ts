@@ -121,12 +121,17 @@ export function goalProgressHtml(target: Persona, build: GoalBuild | undefined, 
     .map(s=>({link:abilityButton('skill',s.id),reason:skillLabel(s)}))
   if(result.trait==='missing') missing.push({link:abilityButton('trait',build.trait),reason:'특성 계승 불가'})
   const ready=ingredients.filter(p=>saved.preparedIds?.includes(p.id)).length
-  return '<div class="goal-progress"><div class="goal-progress-head"><strong>예상 목표 충족 '+result.matched+' / '+total+'</strong>'+
-    '<span>재료 준비 '+ready+' / '+ingredients.length+'</span></div>'+
-    (!valid||result.blocked.length?'<p class="goal-blocked">합체 조건 확인 필요'+(result.blocked.length?' · '+esc(result.blocked.join(' · ')):'')+'</p>':'')+
-    (missing.length?`<details open class="goal-missing"><summary>부족한 항목 ${missing.length}개</summary>
-      <ul>${missing.map(item=>`<li>${item.link}<span>${esc(item.reason)}</span></li>`).join('')}</ul></details>`:total?'<p class="hint">설정한 목표 항목을 충족할 수 있습니다.</p>':'<p class="hint">설정한 목표 항목이 없습니다.</p>')+
-    '<button class="text-link" data-goal-recipes="'+esc(target.id)+'">저장 레시피·재료 준비 보기</button></div>'
+  const meter=(label:string,value:number,max:number)=>`<div class="goal-meter">
+    <span>${label} <b>${value} / ${max}</b></span>
+    <progress aria-label="${label}" value="${value}" max="${max||1}"></progress>
+  </div>`
+  return `<div class="goal-progress">
+    <div class="goal-progress-head">${meter('예상 목표 충족',result.matched,total)}${meter('재료 준비',ready,ingredients.length)}</div>
+    ${!valid||result.blocked.length?`<p class="goal-blocked">합체 조건 확인 필요${result.blocked.length?' · '+esc(result.blocked.join(' · ')):''}</p>`:''}
+    ${missing.length?`<details class="goal-missing"><summary>부족한 항목 ${missing.length}개</summary>
+      <ul>${missing.map(item=>`<li>${item.link}<span>${esc(item.reason)}</span></li>`).join('')}</ul></details>`:
+      `<p class="hint">${total?'설정한 목표 항목을 충족할 수 있습니다.':'설정한 목표 항목이 없습니다.'}</p>`}
+  </div>`
 }
 export function savedRecipesPage(list: SavedRecipe[], enabled: Set<string>, selected: Set<string>, targetFilter: string) {
   const filtered=list.filter(r=>!targetFilter || r.targetId===targetFilter).sort((a,b)=>b.savedAt-a.savedAt)
