@@ -36,6 +36,25 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
       (!q || [traitName(id),traits.get(id)||id].some(n=>norm(n).includes(q))))
       .sort((a,b)=>traitName(a).localeCompare(traitName(b),'ko'))
   }
+  function positionTraits() {
+    const list=dialog.querySelector<HTMLElement>('#goal-trait-options')
+    if(!list || list.hidden) return
+    const bounds=dialog.getBoundingClientRect()
+    const field=list.parentElement!.getBoundingClientRect()
+    const view=window.visualViewport
+    const top=view?.offsetTop??0
+    const above=field.top-Math.max(bounds.top,top)-12
+    const below=Math.min(bounds.bottom,top+(view?.height??innerHeight))-field.bottom-12
+    const up=below<280 && above>below
+    list.classList.toggle('opens-up',up)
+    list.style.maxHeight=Math.max(0,Math.min(280,up?above:below))+'px'
+  }
+  dialog.addEventListener('scroll',positionTraits)
+  const controller=new AbortController()
+  for(const viewport of [window,window.visualViewport]) {
+    viewport?.addEventListener('resize',positionTraits,{signal:controller.signal})
+  }
+  window.visualViewport?.addEventListener('scroll',positionTraits,{signal:controller.signal})
   function showTraitOptions() {
     const list=dialog.querySelector<HTMLElement>('#goal-trait-options')
     const input=dialog.querySelector<HTMLInputElement>('#goal-trait-query')
@@ -44,11 +63,18 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
     if(activeTrait>=ids.length) activeTrait=ids.length-1
     list.innerHTML=ids.map((id,i)=>'<button type="button" role="option" id="goal-trait-option-'+i+'" data-trait-option="'+esc(id)+'" aria-selected="'+(i===activeTrait)+'" class="'+(i===activeTrait?'highlight':'')+'">'+esc(traitName(id))+' <small>'+esc(traits.get(id)||id)+'</small></button>').join('') || '<div class="no-options">검색 결과가 없습니다.</div>'
     list.hidden=false
+    positionTraits()
     input.setAttribute('aria-expanded','true')
     if(activeTrait>=0) {
       input.setAttribute('aria-activedescendant','goal-trait-option-'+activeTrait)
-      list.querySelector<HTMLElement>('.highlight')?.scrollIntoView({block:'nearest'})
-    } else input.removeAttribute('aria-activedescendant')
+      const option=list.querySelector<HTMLElement>('.highlight')!
+      if(option.offsetTop<list.scrollTop) list.scrollTop=option.offsetTop
+      else if(option.offsetTop+option.offsetHeight>list.scrollTop+list.clientHeight)
+        list.scrollTop=option.offsetTop+option.offsetHeight-list.clientHeight
+    } else {
+      list.scrollTop=0
+      input.removeAttribute('aria-activedescendant')
+    }
   }
   function hideTraitOptions() {
     const list=dialog.querySelector<HTMLElement>('#goal-trait-options')
@@ -301,6 +327,6 @@ export function openGoalEditor(target: Persona, initial: GoalBuild | undefined, 
       if(status) status.textContent='목표 설정을 저장했습니다.'
     }
   })
-  dialog.addEventListener('close',()=>dialog.remove(),{once:true})
+  dialog.addEventListener('close',()=>{ controller.abort(); dialog.remove() },{once:true})
   render(); dialog.showModal()
 }

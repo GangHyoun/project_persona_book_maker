@@ -612,9 +612,13 @@ document.addEventListener('change',e=>{
     if(recipe) {
       updateChecklist(recipe,input.dataset.checkKey,(input as HTMLInputElement).checked)
       persistRecipes()
-      const count=input.closest('.fusion-checklist')?.querySelector<HTMLElement>('[data-check-count]')
-      const total=input.closest('.fusion-checklist')?.querySelectorAll('input[type="checkbox"]').length
-      if(count) count.textContent=checklistDone(recipe).size+' / '+total
+      const checklist=input.closest('.fusion-checklist')
+      const count=checklist?.querySelector('[data-check-count]')
+      const progress=checklist?.querySelector('progress')
+      if(count && progress) {
+        progress.value=checklistDone(recipe).size
+        count.textContent=progress.value+' / '+progress.max
+      }
     }
     return
   }
